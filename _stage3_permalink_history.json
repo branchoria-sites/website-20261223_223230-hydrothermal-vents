@@ -1,0 +1,31 @@
+{
+  "contract_version": "SLUG_PERMALINK_HISTORY_V1",
+  "lifecycle_contract_version": "SLUG_LIFECYCLE_CONTRACT_V1",
+  "pages": {
+    "Deep-sea_hydrothermal_vents_and_ch_cfb13d": {
+      "permalink": "/deep-sea-hydrothermal-vents/",
+      "title": "How Deep Sea Vents Turn Chemicals Into Sunless Ecosystems"
+    },
+    "Deep-sea_hydrothermal_vents_and_ch_cfb13d_index": {
+      "permalink": "/deep-sea-hydrothermal-vents-and-chemosynthesis/contents/",
+      "title": "Deep sea hydrothermal vents and chemosynthesis: All Topics"
+    },
+    "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_biogeography_evolution_c40cc8": {
+      "permalink": "/why-vent-species-differ-across-oceans/",
+      "title": "Why Vent Species Differ Across Oceans and Recolonise New Fields"
+    },
+    "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_chemosynthesis_symbiosis_59b636": {
+      "permalink": "/how-tubeworms-clams-and-yeti-crabs-live/",
+      "title": "How Tubeworms, Clams and Yeti Crabs Live on Chemical Energy"
+    },
+    "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_chimneys_smokers_d0e284": {
+      "permalink": "/why-black-and-white-smokers-build/",
+      "title": "Why Black and White Smokers Build Such Different Chimneys"
+    },
+    "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_mining_conservation_a924f1": {
+      "permalink": "/mining-and-protection/",
+      "title": "Can Deep Sea Mining Be Regulated Without Losing Vent Ecosystems?"
+    }
+  },
+  "records": []
+}

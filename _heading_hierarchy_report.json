@@ -1,0 +1,663 @@
+{
+  "site_id": "captain-20261222-hydrothermal-vents",
+  "status": "measured",
+  "pages_read": 6,
+  "pages_with_violations": 0,
+  "total_violations": 0,
+  "pages": [
+    {
+      "path": "Deep-sea_hydrothermal_vents_and_ch_cfb13d.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "How Deep Sea Vents Turn Chemicals Into Sunless Ecosystems",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The 1977 find—and the date that gets muddled",
+            "position": 682,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 3586,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 3731,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Where the heat and chemicals come from",
+            "position": 5320,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Black smokers, white smokers and the chimney factory",
+            "position": 12813,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Chemosynthesis: the microbial engine",
+            "position": 16576,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Symbioses: tubeworms, clams, yeti crabs and scaly-foot snails",
+            "position": 26318,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Vent biogeography : island chains with a short memory",
+            "position": 33715,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Cold seeps and serpentinisation: the wider chemosynthetic family",
+            "position": 40788,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Mining, protection and the international rulebook",
+            "position": 45907,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Reading the evidence: what is measured, inferred or disputed",
+            "position": 53805,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Visuals that would make the mechanisms legible",
+            "position": 65514,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Primary and further reading worth opening",
+            "position": 66535,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Marketplace Samples",
+            "position": 72026,
+            "id": "merchant-block-title"
+          },
+          {
+            "level": 3,
+            "text": "Covered Wagon 1968 Model Republic Steel Print Ad Deep-Sea Submersible AD MOD",
+            "position": 77836,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "NAUTILE New Marking 1/144 Deep Sea Submersible Miniature Model Ifremer Yellow",
+            "position": 83261,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "1:20 Chinese Unmanned Submersible Deep-sea Exploration Alloy Model No.2/ NEW",
+            "position": 88616,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Wange Military Equipment Deep-Sea Manned Submersible Set 3521 412pcs",
+            "position": 93581,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 97009,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 20,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_index.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Deep sea hydrothermal vents and chemosynthesis: All Topics",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Explore Topics in Deep sea hydrothermal vents and chemosynthesis",
+            "position": 68,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 2,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_biogeography_evolution_c40cc8.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Why Vent Species Differ Across Oceans and Recolonise New Fields",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 923,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 1068,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 2670,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Vent fields as temporary islands on the seafloor",
+            "position": 5805,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What separates ocean basins?",
+            "position": 8991,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Regional provinces and stepping stones",
+            "position": 12480,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Evolution, ancient lineages and uncertain clocks",
+            "position": 20715,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Microbes and viruses: a parallel, poorly settled geography",
+            "position": 28249,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Evidence, inference and uncertainty",
+            "position": 33398,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Visual material and further reading",
+            "position": 40743,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Marketplace Samples",
+            "position": 50573,
+            "id": "merchant-block-title"
+          },
+          {
+            "level": 3,
+            "text": "Hasegawa 1/72 Shinkai 6500 Deep Sea Research Submersible Model Kit JAPAN Y860828",
+            "position": 56375,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Covered Wagon 1968 Model Republic Steel Print Ad Deep-Sea Submersible AD MOD",
+            "position": 61757,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "1:20 Chinese Unmanned Submersible Deep-sea Exploration Alloy Model No.2/ NEW",
+            "position": 67188,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Wange Military Equipment Deep-Sea Manned Submersible Set 3521 412pcs",
+            "position": 72153,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 75581,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 17,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_chemosynthesis_symbiosis_59b636.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "How Tubeworms, Clams and Yeti Crabs Live on Chemical Energy",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 1068,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 1213,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 2820,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Chemolithoautotrophy is the engine behind the animals",
+            "position": 5599,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "How tubeworms outsource digestion",
+            "position": 13858,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Clams, crabs and the spectrum from farming to grazing",
+            "position": 17957,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Mixotrophy and other cases that blur the categories",
+            "position": 25978,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What is measured, inferred or disputed",
+            "position": 31487,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Visual material and further reading",
+            "position": 40830,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Marketplace Samples",
+            "position": 49221,
+            "id": "merchant-block-title"
+          },
+          {
+            "level": 3,
+            "text": "1:20 Chinese Unmanned Submersible Deep-sea Exploration Alloy Model No.2/ NEW",
+            "position": 55019,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Wange Military Equipment Deep-Sea Manned Submersible Set 3521 412pcs",
+            "position": 59984,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "NAUTILE New Marking 1/144 Deep Sea Submersible Miniature Model Ifremer Yellow",
+            "position": 64588,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Covered Wagon 1968 Model Republic Steel Print Ad Deep-Sea Submersible AD MOD",
+            "position": 69955,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 74204,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 16,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_chimneys_smokers_d0e284.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Why Black and White Smokers Build Such Different Chimneys",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 901,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 1046,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 2662,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The practical comparison: what plume colour tells you",
+            "position": 6315,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Where the heat and chemicals come from",
+            "position": 11015,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Black, white and in between: the precipitation mechanism",
+            "position": 18120,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "How chimneys grow, seal themselves and collapse",
+            "position": 25199,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What is measured, inferred or disputed",
+            "position": 30919,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Visual material that makes the mechanism legible",
+            "position": 40555,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Marketplace Samples",
+            "position": 43400,
+            "id": "merchant-block-title"
+          },
+          {
+            "level": 3,
+            "text": "NAUTILE New Marking 1/144 Deep Sea Submersible Miniature Model Ifremer Yellow",
+            "position": 49192,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Wange Military Equipment Deep-Sea Manned Submersible Set 3521 412pcs",
+            "position": 54139,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Covered Wagon 1968 Model Republic Steel Print Ad Deep-Sea Submersible AD MOD",
+            "position": 58761,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Hasegawa 1/72 Shinkai 6500 Deep Sea Research Submersible Model Kit JAPAN Y860828",
+            "position": 64196,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 68384,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 16,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_mining_conservation_a924f1.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Can Deep Sea Mining Be Regulated Without Losing Vent Ecosystems?",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 1091,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 1236,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 2849,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What mining would remove and disturb",
+            "position": 7213,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Why vent ecosystems are an awkward test case",
+            "position": 15232,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The International Seabed Authority and exploration contracts",
+            "position": 19820,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The Nautilus Minerals case and the commercial reality",
+            "position": 25529,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Protected areas, moratorium calls and contested evidence",
+            "position": 29385,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What would change the assessment",
+            "position": 39693,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Visual material and further reading",
+            "position": 43242,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Marketplace Samples",
+            "position": 54514,
+            "id": "merchant-block-title"
+          },
+          {
+            "level": 3,
+            "text": "Hasegawa 1/72 Shinkai 6500 Deep Sea Research Submersible Model Kit JAPAN Y860828",
+            "position": 60316,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "NAUTILE New Marking 1/144 Deep Sea Submersible Miniature Model Ifremer Yellow",
+            "position": 65680,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Covered Wagon 1968 Model Republic Steel Print Ad Deep-Sea Submersible AD MOD",
+            "position": 71047,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "1:20 Chinese Unmanned Submersible Deep-sea Exploration Alloy Model No.2/ NEW",
+            "position": 76478,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 80669,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 17,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    }
+  ]
+}

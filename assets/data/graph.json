@@ -1,0 +1,136 @@
+{
+ "nodes": [
+  {
+   "id": "/deep-sea-hydrothermal-vents/",
+   "label": "How Deep Sea Vents Turn Chemicals Into Sunless Ecosystems",
+   "kind": "page",
+   "words": 2065
+  },
+  {
+   "id": "/why-vent-species-differ-across-oceans/",
+   "label": "Why Vent Species Differ Across Oceans and Recolonise New Fields",
+   "kind": "page",
+   "words": 1424
+  },
+  {
+   "id": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "label": "How Tubeworms, Clams and Yeti Crabs Live on Chemical Energy",
+   "kind": "page",
+   "words": 1235
+  },
+  {
+   "id": "/why-black-and-white-smokers-build/",
+   "label": "Why Black and White Smokers Build Such Different Chimneys",
+   "kind": "page",
+   "words": 1375
+  },
+  {
+   "id": "/mining-and-protection/",
+   "label": "Can Deep Sea Mining Be Regulated Without Losing Vent Ecosystems?",
+   "kind": "page",
+   "words": 1281
+  }
+ ],
+ "edges": [
+  {
+   "source": "/deep-sea-hydrothermal-vents/",
+   "target": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/deep-sea-hydrothermal-vents/",
+   "target": "/mining-and-protection/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/deep-sea-hydrothermal-vents/",
+   "target": "/why-black-and-white-smokers-build/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/deep-sea-hydrothermal-vents/",
+   "target": "/why-vent-species-differ-across-oceans/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/why-vent-species-differ-across-oceans/",
+   "target": "/deep-sea-hydrothermal-vents/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/why-vent-species-differ-across-oceans/",
+   "target": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/why-vent-species-differ-across-oceans/",
+   "target": "/mining-and-protection/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/why-vent-species-differ-across-oceans/",
+   "target": "/why-black-and-white-smokers-build/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "target": "/deep-sea-hydrothermal-vents/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "target": "/mining-and-protection/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "target": "/why-black-and-white-smokers-build/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "target": "/why-vent-species-differ-across-oceans/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/why-black-and-white-smokers-build/",
+   "target": "/deep-sea-hydrothermal-vents/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/why-black-and-white-smokers-build/",
+   "target": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/why-black-and-white-smokers-build/",
+   "target": "/mining-and-protection/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/why-black-and-white-smokers-build/",
+   "target": "/why-vent-species-differ-across-oceans/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/mining-and-protection/",
+   "target": "/deep-sea-hydrothermal-vents/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/mining-and-protection/",
+   "target": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/mining-and-protection/",
+   "target": "/why-black-and-white-smokers-build/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/mining-and-protection/",
+   "target": "/why-vent-species-differ-across-oceans/",
+   "kind": "links_to"
+  }
+ ]
+}

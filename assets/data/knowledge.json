@@ -1,0 +1,2025 @@
+{
+ "schema": "phoenix-knowledge/1",
+ "page_count": 5,
+ "source_count": 0,
+ "pages": [
+  {
+   "url": "/deep-sea-hydrothermal-vents/",
+   "title": "How Deep Sea Vents Turn Chemicals Into Sunless Ecosystems",
+   "description": "Deep-sea hydrothermal vents are openings in the ocean floor where seawater, heated by magma or by reactions in hot rock, returns carrying hydrogen sulphide,...",
+   "word_count": 2065,
+   "section_count": 12,
+   "sections": [
+    {
+     "level": 2,
+     "text": "The 1977 find—and the date that gets muddled"
+    },
+    {
+     "level": 2,
+     "text": "Where the heat and chemicals come from"
+    },
+    {
+     "level": 2,
+     "text": "Black smokers, white smokers and the chimney factory"
+    },
+    {
+     "level": 2,
+     "text": "Chemosynthesis: the microbial engine"
+    },
+    {
+     "level": 2,
+     "text": "Symbioses: tubeworms, clams, yeti crabs and scaly-foot snails"
+    },
+    {
+     "level": 2,
+     "text": "[Vent biogeography]({{ 'why-vent-species-differ-across-oceans/' | relative_url }}): island chains with a short memory"
+    },
+    {
+     "level": 2,
+     "text": "Cold seeps and serpentinisation: the wider chemosynthetic family"
+    },
+    {
+     "level": 2,
+     "text": "Mining, protection and the international rulebook"
+    },
+    {
+     "level": 2,
+     "text": "Reading the evidence: what is measured, inferred or disputed"
+    },
+    {
+     "level": 2,
+     "text": "Visuals that would make the mechanisms legible"
+    },
+    {
+     "level": 2,
+     "text": "Primary and further reading worth opening"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 0,
+   "unique_sources": 0,
+   "modality_counts": {
+    "inference": 7,
+    "reported_fact": 5,
+    "statement": 70,
+    "speculation": 4,
+    "disputed": 3
+   }
+  },
+  {
+   "url": "/why-vent-species-differ-across-oceans/",
+   "title": "Why Vent Species Differ Across Oceans and Recolonise New Fields",
+   "description": "Vent fields are patchy, short-lived islands, so species differ by ocean basin and must disperse far to recolonise new chimneys.",
+   "word_count": 1424,
+   "section_count": 9,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "Vent fields as temporary islands on the seafloor"
+    },
+    {
+     "level": 2,
+     "text": "What separates ocean basins?"
+    },
+    {
+     "level": 2,
+     "text": "Regional provinces and stepping stones"
+    },
+    {
+     "level": 2,
+     "text": "Evolution, ancient lineages and uncertain clocks"
+    },
+    {
+     "level": 2,
+     "text": "Microbes and viruses: a parallel, poorly settled geography"
+    },
+    {
+     "level": 2,
+     "text": "Evidence, inference and uncertainty"
+    },
+    {
+     "level": 2,
+     "text": "Visual material and further reading"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 0,
+   "unique_sources": 0,
+   "modality_counts": {
+    "statement": 47,
+    "inference": 6,
+    "speculation": 2,
+    "reported_fact": 4,
+    "disputed": 1
+   }
+  },
+  {
+   "url": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "title": "How Tubeworms, Clams and Yeti Crabs Live on Chemical Energy",
+   "description": "Tubeworms, clams and yeti crabs depend on chemosynthetic microbes, though the mix of symbiosis, farming and feeding differs by animal.",
+   "word_count": 1235,
+   "section_count": 8,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "Chemolithoautotrophy is the engine behind the animals"
+    },
+    {
+     "level": 2,
+     "text": "How tubeworms outsource digestion"
+    },
+    {
+     "level": 2,
+     "text": "Clams, crabs and the spectrum from farming to grazing"
+    },
+    {
+     "level": 2,
+     "text": "Mixotrophy and other cases that blur the categories"
+    },
+    {
+     "level": 2,
+     "text": "What is measured, inferred or disputed"
+    },
+    {
+     "level": 2,
+     "text": "Visual material and further reading"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 0,
+   "unique_sources": 0,
+   "modality_counts": {
+    "statement": 43,
+    "disputed": 2,
+    "inference": 4,
+    "reported_fact": 1
+   }
+  },
+  {
+   "url": "/why-black-and-white-smokers-build/",
+   "title": "Why Black and White Smokers Build Such Different Chimneys",
+   "description": "Hot, metal-rich fluid and cooler, pale fluid build different mineral chimneys, but plume colour alone does not reliably reveal temperature.",
+   "word_count": 1375,
+   "section_count": 8,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "The practical comparison: what plume colour tells you"
+    },
+    {
+     "level": 2,
+     "text": "Where the heat and chemicals come from"
+    },
+    {
+     "level": 2,
+     "text": "Black, white and in between: the precipitation mechanism"
+    },
+    {
+     "level": 2,
+     "text": "How chimneys grow, seal themselves and collapse"
+    },
+    {
+     "level": 2,
+     "text": "What is measured, inferred or disputed"
+    },
+    {
+     "level": 2,
+     "text": "Visual material that makes the mechanism legible"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 0,
+   "unique_sources": 0,
+   "modality_counts": {
+    "statement": 51,
+    "inference": 5,
+    "reported_fact": 3,
+    "disputed": 1
+   }
+  },
+  {
+   "url": "/mining-and-protection/",
+   "title": "Can Deep Sea Mining Be Regulated Without Losing Vent Ecosystems?",
+   "description": "Vent chimneys host metal-rich deposits, but mining could destroy slow-recovering habitats and the international rules are still contested.",
+   "word_count": 1281,
+   "section_count": 9,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "What mining would remove and disturb"
+    },
+    {
+     "level": 2,
+     "text": "Why vent ecosystems are an awkward test case"
+    },
+    {
+     "level": 2,
+     "text": "The International Seabed Authority and exploration contracts"
+    },
+    {
+     "level": 2,
+     "text": "The Nautilus Minerals case and the commercial reality"
+    },
+    {
+     "level": 2,
+     "text": "Protected areas, moratorium calls and contested evidence"
+    },
+    {
+     "level": 2,
+     "text": "What would change the assessment"
+    },
+    {
+     "level": 2,
+     "text": "Visual material and further reading"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 0,
+   "unique_sources": 0,
+   "modality_counts": {
+    "statement": 41,
+    "reported_fact": 4,
+    "inference": 3,
+    "speculation": 1,
+    "disputed": 3
+   }
+  }
+ ],
+ "sources": [],
+ "claims": [
+  {
+   "page": "/deep-sea-hydrothermal-vents/",
+   "text": "Two years later, the same broad research effort documented the first black smokers—chimneys venting dark, metal-rich fluid at about 21°N on the East Pacific Rise .",
+   "modality": "inference",
+   "markers": [
+    1,
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/deep-sea-hydrothermal-vents/",
+   "text": "The first observation changed biology; the second supplied a vivid physical model of how vent fluids mix with seawater and build mineral structures .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/deep-sea-hydrothermal-vents/",
+   "text": "The water is heated, reacts with rock, leaches metals and returns to the seafloor through focused outlets .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/deep-sea-hydrothermal-vents/",
+   "text": "Vent fields also occur at subduction zones and in back-arc basins, where fluids expelled from descending plates and reactions in the overlying mantle and crust can create localised venting .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/deep-sea-hydrothermal-vents/",
+   "text": "Most of these sites are kilometres below the surface, well below the sunlit zone .",
+   "modality": "statement",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/deep-sea-hydrothermal-vents/",
+   "text": "Ridges, continental margins, abyssal plains and fracture zones offer different routes for fluid flow and different rock types to react with seawater .",
+   "modality": "statement",
+   "markers": [
+    12,
+    14
+   ],
+   "refs": []
+  },
+  {
+   "page": "/deep-sea-hydrothermal-vents/",
+   "text": "Temperatures, fluid chemistry and chimney minerals at the seabed are measured directly; the geometry and residence time of the subsurface circulation are inferred from models, drilling and geophysical data .",
+   "modality": "reported_fact",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/deep-sea-hydrothermal-vents/",
+   "text": "Serpentinisation—the reaction of seawater with olivine-rich rock—can generate hydrogen and methane, supporting chemosynthetic life even where the venting is not driven by a shallow magma chamber .",
+   "modality": "statement",
+   "markers": [
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/deep-sea-hydrothermal-vents/",
+   "text": "The Lost City field on the Mid-Atlantic Ridge is the best-known serpentinisation-hosted example, with alkaline fluids and carbonate chimneys that contrast sharply with black smokers .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/deep-sea-hydrothermal-vents/",
+   "text": "Measured exit temperatures can reach about 300–400°C in high-temperature systems .",
+   "modality": "inference",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/deep-sea-hydrothermal-vents/",
+   "text": "The chimney itself is built from minerals such as anhydrite, barite and iron, copper and zinc sulphides, with a porous, zoned interior through which seawater and vent fluid continue to mix .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/deep-sea-hydrothermal-vents/",
+   "text": "Anhydrite, barite, silica and other light-coloured minerals can dominate the plume, giving a white or grey appearance .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/deep-sea-hydrothermal-vents/",
+   "text": "They grow, collapse, become sealed and reopen as the plumbing shifts, which makes vent fields dynamic habitats rather than fixed monuments .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/deep-sea-hydrothermal-vents/",
+   "text": "Chemosynthesis is the production of organic matter using energy from chemical reactions rather than sunlight .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/deep-sea-hydrothermal-vents/",
+   "text": "At vents, the key microbes are chemolithoautotrophs: organisms that use inorganic electron donors such as hydrogen sulphide, methane, hydrogen or ferrous iron, and use carbon dioxide as their carbon source .",
+   "modality": "statement",
+   "markers": [
+    5,
+    18
+   ],
+   "refs": []
+  },
+  {
+   "page": "/deep-sea-hydrothermal-vents/",
+   "text": "Hydrogen sulphide chemosynthesis, for example, couples the oxidation of sulphide to the reduction of carbon dioxide, producing organic carbon and oxidised sulphur compounds .",
+   "modality": "statement",
+   "markers": [
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/deep-sea-hydrothermal-vents/",
+   "text": "Different organisms use different carbon-fixation pathways, including the Calvin–Benson–Bassham cycle and other routes that are common in anaerobic or microaerophilic settings .",
+   "modality": "statement",
+   "markers": [
+    5,
+    18
+   ],
+   "refs": []
+  },
+  {
+   "page": "/deep-sea-hydrothermal-vents/",
+   "text": "Viral lysis and grazing recycle microbial matter back into the dissolved pool, so the ecosystem is not a simple chain from vent fluid to animals .",
+   "modality": "statement",
+   "markers": [
+    13
+   ],
+   "refs": []
+  },
+  {
+   "page": "/deep-sea-hydrothermal-vents/",
+   "text": "First, not every chemosynthetic organism is an autotroph; some are mixotrophs that combine chemical energy with organic carbon .",
+   "modality": "statement",
+   "markers": [
+    16
+   ],
+   "refs": []
+  },
+  {
+   "page": "/deep-sea-hydrothermal-vents/",
+   "text": "Second, the relative contribution of different electron donors and carbon-fixation pathways is inferred from genomes, isotopes, incubations and models, not from a single direct measurement .",
+   "modality": "statement",
+   "markers": [
+    5,
+    18
+   ],
+   "refs": []
+  },
+  {
+   "page": "/deep-sea-hydrothermal-vents/",
+   "text": "Fatty-acid evidence from a vent gastropod at Piip Volcano is consistent with a dominant role for chemosynthesis in its nutrition, but such evidence complements rather than replaces direct rate measurements .",
+   "modality": "inference",
+   "markers": [
+    19
+   ],
+   "refs": []
+  },
+  {
+   "page": "/deep-sea-hydrothermal-vents/",
+   "text": "Its blood carries oxygen and sulphide in ways that reduce the risk of poisoning, allowing the worm to supply its symbionts with both electron donor and electron acceptor .",
+   "modality": "statement",
+   "markers": [
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/deep-sea-hydrothermal-vents/",
+   "text": "Vent clams, often called giant clams, host sulphur-oxidising symbionts in their gill tissues; they are among the dominant animals at some vent and seep sites .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/deep-sea-hydrothermal-vents/",
+   "text": "Whether it actively “farms” them or simply feeds on them is debated; the visible association is clear, but the behavioural and nutritional claim is stronger than the evidence .",
+   "modality": "disputed",
+   "markers": [
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/deep-sea-hydrothermal-vents/",
+   "text": "The scaly-foot gastropod from Indian Ocean vent fields has shell and sclerite surfaces mineralised with iron sulphides and bacterial symbionts in its oesophageal gland, making it a striking example of an animal that builds its armour from vent chemistry .",
+   "modality": "statement",
+   "markers": [
+    15
+   ],
+   "refs": []
+  },
+  {
+   "page": "/deep-sea-hydrothermal-vents/",
+   "text": "A Pescadero Basin anemone has been reported to combine chemosynthetic and heterotrophic nutrition under experimental conditions; the literature uses both “mixotrophic” and “facultative” language, and a correction has been published .",
+   "modality": "reported_fact",
+   "markers": [
+    16,
+    17,
+    20
+   ],
+   "refs": []
+  },
+  {
+   "page": "/deep-sea-hydrothermal-vents/",
+   "text": "That makes dispersal and recolonisation central to vent biology: larvae must find a new field, or a species must survive in refuges and spread again when conditions allow .",
+   "modality": "statement",
+   "markers": [
+    1,
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/deep-sea-hydrothermal-vents/",
+   "text": "Larval lifetimes, currents, stepping-stone vents and historical contingency all affect the pattern, and the relative importance of these factors differs between regions .",
+   "modality": "statement",
+   "markers": [
+    1,
+    2,
+    15
+   ],
+   "refs": []
+  },
+  {
+   "page": "/deep-sea-hydrothermal-vents/",
+   "text": "The Endeavour Hydrothermal Vents on the Juan de Fuca Ridge are a useful case because they sit in a comparatively well-studied northeast Pacific setting and are protected as a marine protected area, making them a test case for conservation as well as biogeography .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/deep-sea-hydrothermal-vents/",
+   "text": "Claims about long-term stability, extinction and recolonisation are therefore best treated as hypotheses under active testing rather than settled history .",
+   "modality": "inference",
+   "markers": [
+    1,
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/deep-sea-hydrothermal-vents/",
+   "text": "They support clams, tubeworms, microbial mats and methane-oxidising communities, and they share many of the same symbiotic strategies as vents .",
+   "modality": "statement",
+   "markers": [
+    1,
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/deep-sea-hydrothermal-vents/",
+   "text": "When seawater reacts with ultramafic rock, hydrogen and methane can be produced, and the resulting alkaline fluids can support microbial communities and carbonate chimneys .",
+   "modality": "statement",
+   "markers": [
+    2,
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/deep-sea-hydrothermal-vents/",
+   "text": "They also feed the deep biosphere, the microbial realm beneath the seafloor that remains only partly characterised .",
+   "modality": "statement",
+   "markers": [
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/deep-sea-hydrothermal-vents/",
+   "text": "Vent chimneys can host polymetallic sulphide deposits enriched in copper, zinc, gold and silver, which is why deep-sea mining has become a real debate rather than a speculative one .",
+   "modality": "speculation",
+   "markers": [
+    2,
+    14
+   ],
+   "refs": []
+  },
+  {
+   "page": "/deep-sea-hydrothermal-vents/",
+   "text": "The key uncertainties are baseline conditions, plume behaviour, cumulative effects and recovery time; vent ecosystems are patchy and slow to recolonise, so “recovery” is not something that can be assumed from a short monitoring period .",
+   "modality": "statement",
+   "markers": [
+    2,
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/deep-sea-hydrothermal-vents/",
+   "text": "The regulatory debate concerns whether the evidence base is adequate before exploitation begins, how to set environmental thresholds, and how to protect representative vent fields .",
+   "modality": "statement",
+   "markers": [
+    2,
+    14
+   ],
+   "refs": []
+  },
+  {
+   "page": "/deep-sea-hydrothermal-vents/",
+   "text": "National and regional protections matter too: Canada’s Endeavour Hydrothermal Vents Marine Protected Area, designated in 2003, protects a segment of the Juan de Fuca Ridge and illustrates how conservation can be anchored in a specific vent field .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/deep-sea-hydrothermal-vents/",
+   "text": "Some scientists and governments have called for a pause or moratorium on commercial exploitation while gaps are addressed; others argue that regulation should proceed with adaptive management .",
+   "modality": "disputed",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/deep-sea-hydrothermal-vents/",
+   "text": "Vent microbes are also studied for natural products and enzymes with possible biotechnology value, though commercial claims are often early-stage and should not be confused with proven therapies or products .",
+   "modality": "statement",
+   "markers": [
+    21
+   ],
+   "refs": []
+  },
+  {
+   "page": "/deep-sea-hydrothermal-vents/",
+   "text": "Measured directly: fluid temperature, pH, sulphide, methane, hydrogen and metal concentrations; chimney mineralogy; species lists; symbiont genomes; vent locations and depths .",
+   "modality": "reported_fact",
+   "markers": [
+    2,
+    5,
+    18
+   ],
+   "refs": []
+  },
+  {
+   "page": "/deep-sea-hydrothermal-vents/",
+   "text": "Inferred from models, isotopes and experiments: subsurface circulation, carbon-fixation rates, food-web fluxes, larval connectivity between fields, plume dispersion and the relative importance of different electron donors .",
+   "modality": "statement",
+   "markers": [
+    4,
+    5,
+    18
+   ],
+   "refs": []
+  },
+  {
+   "page": "/deep-sea-hydrothermal-vents/",
+   "text": "Disputed or unresolved: the role of yeti-crab setae as “farming” structures ; how widespread facultative chemosynthesis is ; the exact boundaries of biogeographic provinces ; and the thresholds and recovery times for mining impacts .",
+   "modality": "disputed",
+   "markers": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    17
+   ],
+   "refs": []
+  },
+  {
+   "page": "/deep-sea-hydrothermal-vents/",
+   "text": "Alkaline serpentinisation systems and other environments are competing hypotheses, and the evidence is indirect .",
+   "modality": "statement",
+   "markers": [
+    2,
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/deep-sea-hydrothermal-vents/",
+   "text": "For a research-first route, open the geomicrobiology review and the vent microbial communities overview , then compare them with the Pescadero anemone study and its correction .",
+   "modality": "statement",
+   "markers": [
+    5,
+    16,
+    18,
+    20
+   ],
+   "refs": []
+  },
+  {
+   "page": "/deep-sea-hydrothermal-vents/",
+   "text": "The natural-products review is a useful entry point to biotechnology claims, while the Endeavour protected-area page covers conservation geography.",
+   "modality": "statement",
+   "markers": [
+    4,
+    21
+   ],
+   "refs": []
+  },
+  {
+   "page": "/why-vent-species-differ-across-oceans/",
+   "text": "The headline finding is that vent faunas are strongly provincial rather than globally uniform: species on the East Pacific Rise, the Mid-Atlantic Ridge, Indian Ocean ridges and Western Pacific back-arc basins differ substantially, even though the underlying vent chemistry is shared .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/why-vent-species-differ-across-oceans/",
+   "text": "That matters because conservation and impact assessments are made field by field: whether a site holds an endemic species or a widespread one is often an open question .",
+   "modality": "statement",
+   "markers": [
+    1,
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/why-vent-species-differ-across-oceans/",
+   "text": "Hydrothermal vent fields form where fluid circulation is focused along mid-ocean ridges, back-arc basins and arc systems, producing chimney and mound deposits built by ongoing mineral precipitation .",
+   "modality": "statement",
+   "markers": [
+    2,
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/why-vent-species-differ-across-oceans/",
+   "text": "Population structure is set by the interplay between local extinction and recolonisation, and vent fields are widely treated as oceanic islands in this sense .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/why-vent-species-differ-across-oceans/",
+   "text": "Third, larvae must find a venting site with suitable fluid conditions — sulphide concentration, temperature, pH — rather than bare rock, because vent taxa are typically restricted to particular chemical regimes .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/why-vent-species-differ-across-oceans/",
+   "text": "They share several chemosynthetic animal groups with vents, including tubeworms and clams, and may act as stepping stones or alternative habitats for taxa that are not strictly vent-obligate .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/why-vent-species-differ-across-oceans/",
+   "text": "The vent biogeography literature commonly recognises broad provinces: the East Pacific Rise, the Mid-Atlantic Ridge, the Indian Ocean ridges and Western Pacific systems, including the back-arc basins of the Kermadec, Lau, Manus and Mariana regions .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/why-vent-species-differ-across-oceans/",
+   "text": "Many vent species are found only within one region, even where ridge systems are geographically continuous, so distinct provinces reflect genuine biological difference rather than sampling artefact alone .",
+   "modality": "reported_fact",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/why-vent-species-differ-across-oceans/",
+   "text": "The same families and genera recur across basins, indicating shared ancestry and some dispersal, but species-level replacement is common .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/why-vent-species-differ-across-oceans/",
+   "text": "Western Pacific back-arc basins are geographically separated and chemically varied; they host endemic species and are often treated as separate subprovinces within the broader western Pacific fauna .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/why-vent-species-differ-across-oceans/",
+   "text": "Some taxa occur at both cold seeps and vents, so the idea of a province differs by taxonomic level and by a species' habitat breadth .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/why-vent-species-differ-across-oceans/",
+   "text": "Marine microbes can be spread by ocean circulation, but vent-associated giant viruses show restricted, basin-specific distributions , so microbial and viral biogeography does not simply mirror animal provinces .",
+   "modality": "statement",
+   "markers": [
+    5,
+    6,
+    7,
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/why-vent-species-differ-across-oceans/",
+   "text": "Terrestrial island systems have reasonably complete fossil records for some groups, but the deep-sea vent record is patchy and hard to date .",
+   "modality": "statement",
+   "markers": [
+    1,
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/why-vent-species-differ-across-oceans/",
+   "text": "Divergence times therefore rely on molecular clocks whose calibration often comes from outside the vent system, so published dates carry considerable uncertainty and should be read as hypotheses rather than timestamps .",
+   "modality": "inference",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/why-vent-species-differ-across-oceans/",
+   "text": "Because vent fields are temporally unstable, dispersal alone can generate regional endemism without a fixed barrier, and molecular data can support either reading .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/why-vent-species-differ-across-oceans/",
+   "text": "Whether vent systems acted as refuges during past extinction events is a larger historical-comparative question that vent data alone cannot settle .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/why-vent-species-differ-across-oceans/",
+   "text": "Large-scale molecular sampling continues to revise provisional ranges, and this is where the bookkeeping is least certain .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/why-vent-species-differ-across-oceans/",
+   "text": "Microbes can be transported in plumes and ocean currents, and many vent-associated taxa also occur at seeps or in the deep biosphere .",
+   "modality": "statement",
+   "markers": [
+    4,
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/why-vent-species-differ-across-oceans/",
+   "text": "Recent work also suggests that vent-associated viruses have restricted distributions across basins .",
+   "modality": "inference",
+   "markers": [
+    5,
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/why-vent-species-differ-across-oceans/",
+   "text": "If confirmed and generalised, that would imply the provinciality seen in animals has a microbial and viral counterpart, perhaps reflecting host specificity or limited dispersal of hosts rather than free transport of everything .",
+   "modality": "speculation",
+   "markers": [
+    5,
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/why-vent-species-differ-across-oceans/",
+   "text": "Measured: species lists from sampled vent fields; presence or absence of particular taxa; gene sequences for individuals and populations; chemistry and geological setting of fields .",
+   "modality": "reported_fact",
+   "markers": [
+    1,
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/why-vent-species-differ-across-oceans/",
+   "text": "Inferred: dispersal distances and routes; province boundaries; divergence times from molecular clocks; whether seeps and back-arc basins act as stepping stones .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/why-vent-species-differ-across-oceans/",
+   "text": "Disputed or unresolved: whether observed provinciality reflects physical barriers, habitat instability, sampling gaps or all three; where boundaries should fall; how vent biogeography responded to past oceanographic change; and whether microbial and viral distributions follow the same rules as animals .",
+   "modality": "disputed",
+   "markers": [
+    1,
+    5,
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/why-vent-species-differ-across-oceans/",
+   "text": "Vent exploration is uneven, and substantial areas of ridge, back-arc and arc seafloor remain inadequately surveyed, so new records can extend a species' known range or split a supposed province .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/why-vent-species-differ-across-oceans/",
+   "text": "A world map of mid-ocean ridges and back-arc basins marking recognised vent provinces, major sampling sites and seep–vent overlap regions, with dashed boundaries where limits are inferred rather than observed .",
+   "modality": "reported_fact",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/why-vent-species-differ-across-oceans/",
+   "text": "A schematic of a ridge showing a chimney field as a temporary patch, with arrows for colonisation, extinction and possible stepping-stone routes between fields .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/why-vent-species-differ-across-oceans/",
+   "text": "A conceptual diagram showing how a species' range is reconstructed from physical sampling records versus inferred molecular ranges, highlighting the mismatch .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/why-vent-species-differ-across-oceans/",
+   "text": "For the technical foundation, start with the vent biodiversity and biogeography review , whose scope matches this page closely.",
+   "modality": "reported_fact",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/why-vent-species-differ-across-oceans/",
+   "text": "The hydrothermal vent deposit references supply the physical context on chimneys and mounds ; cold seeps provide the comparison system ; and the marine and microbial sources give background for the microbial side .",
+   "modality": "statement",
+   "markers": [
+    2,
+    3,
+    4,
+    7,
+    8,
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/why-vent-species-differ-across-oceans/",
+   "text": "The two virus papers, where accessible, mark the frontier of vent microbial biogeography .",
+   "modality": "statement",
+   "markers": [
+    5,
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "text": "Micro-organisms use hydrogen sulphide, methane, hydrogen and other reduced compounds to fix carbon dioxide into organic matter, and animals either graze those microbes or house them inside their bodies .",
+   "modality": "statement",
+   "markers": [
+    3,
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "text": "The clearest example is the giant tubeworm Riftia pachyptila, which has no functional mouth or gut as an adult and relies on sulphur-oxidising bacteria packed into a specialised organ called the trophosome .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "text": "A chemolithoautotroph is an organism that gets energy from oxidising inorganic chemicals and builds its cell material from carbon dioxide or another simple carbon source .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "text": "At vents, sulphur-oxidising bacteria and archaea are central, using hydrogen sulphide as an electron donor; methane-oxidising and hydrogen-oxidising microbes also occur where those chemicals are available .",
+   "modality": "statement",
+   "markers": [
+    2,
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "text": "The result is organic carbon that can be consumed by animals, either as free-living cells, as mats and filaments, or inside a host .",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "text": "Protists graze microbial cells and recycle nutrients, and microbial communities in sediments and on chimney surfaces process sulphur and carbon compounds .",
+   "modality": "statement",
+   "markers": [
+    6,
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "text": "The food web therefore has several routes into animals: direct grazing on microbial mats, consumption of particles and detritus, and symbiosis in which the animal supplies the microbes with a stable habitat and chemical gradients .",
+   "modality": "inference",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "text": "The relative importance of those routes differs between vent fields and between species, and is usually inferred from isotopes, fatty acids, genomes and experiments rather than from a single direct observation .",
+   "modality": "statement",
+   "markers": [
+    5,
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "text": "As an adult it lacks a mouth and gut, and its body is dominated by a trunk that houses the trophosome, a tissue packed with sulphur-oxidising bacteria .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "text": "Its blood contains specialised haemoglobins that bind both oxygen and sulphide, which helps transport the two chemicals to the symbionts while reducing the risk of sulphide poisoning to the host .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "text": "The arrangement is a true nutritional symbiosis: the bacteria oxidise sulphide and fix carbon, and the worm receives organic matter from them .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "text": "The host controls the symbiont population, supplies inorganic nutrients and moves the chemicals to the right tissue, while the bacteria provide the carbon .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "text": "Tubeworm larvae are free-living and must acquire their symbionts from the environment; the details of how they do so are still being studied, and the route is not the same as direct vertical transmission from parent to offspring .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "text": "Vent clams, often called giant clams, commonly house sulphur-oxidising symbionts in their gill tissues .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "text": "The animal exposes the gills to vent water containing sulphide and oxygen, and the symbionts produce organic matter that the clam can use .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "text": "This is a closer analogue to the tubeworm arrangement than to a grazing lifestyle, but the clam also retains a gut and can filter particles, so it is not exclusively dependent on its symbionts .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "text": "Yeti crabs, such as Kiwa hirsuta, carry dense filamentous bacteria on their setae and around their mouthparts .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "text": "The visible association is well established; the claim that they actively “farm” the bacteria is more contentious .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "text": "The behaviour can be described as tending or feeding on microbial growth, but experimental evidence that the crabs cultivate specific bacteria is weaker than the evidence that they consume them .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "text": "Some are highly dependent on internal symbionts, some host microbes on external surfaces and still feed on particles, and some are primarily grazers .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "text": "The scaly-foot gastropod, for example, combines a mineralised shell with bacterial symbionts in its oesophageal gland, but its nutrition is not simply a copy of the tubeworm model .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "text": "Mixotrophy means combining two nutritional strategies, such as deriving energy from chemical oxidation while also consuming organic carbon .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "text": "In microbial ecology, mixotrophy is common among protists and some bacteria, and it complicates the simple picture of chemosynthesis as a purely autotrophic process .",
+   "modality": "statement",
+   "markers": [
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "text": "A vent animal or microbe may therefore obtain carbon both from symbionts and from feeding, and the balance can change with local chemistry .",
+   "modality": "inference",
+   "markers": [
+    3,
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "text": "Cold seeps offer a useful comparison because they support chemosynthetic communities at lower temperatures, often with methane and sulphide rather than high-temperature vent fluids .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "text": "Seep tubeworms and clams can host symbionts in ways that resemble vent species, but the environmental setting and the dominant chemical fuels differ .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "text": "That comparison strengthens the general point that symbiosis is a recurring solution in chemosynthesis-based ecosystems, not a one-off feature of black-smoker fields .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "text": "Measured directly: the presence and identity of symbionts in host tissues; host anatomy, such as the absence of a gut in adult Riftia; fluid chemistry around vents and seeps; and microbial community composition from samples .",
+   "modality": "reported_fact",
+   "markers": [
+    1,
+    2,
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "text": "Inferred from experiments, isotopes and genomes: the rate of carbon fixation by symbionts, the fraction of host nutrition supplied by symbiosis, the role of mixotrophy in animals, and the importance of different electron donors .",
+   "modality": "statement",
+   "markers": [
+    2,
+    3,
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "text": "Disputed or unresolved: whether yeti crabs actively farm bacteria or mainly graze them; how widespread facultative symbiosis is among vent animals; how much of a clam's nutrition comes from symbionts versus filter feeding; and how larval hosts acquire their symbionts in different species .",
+   "modality": "disputed",
+   "markers": [
+    1,
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "text": "The safest conclusion is that chemosynthesis supports vent animals through several mechanisms, and that the evidence is strongest for obligate endosymbiosis in tubeworms and for gill symbionts in clams .",
+   "modality": "statement",
+   "markers": [
+    1,
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "text": "Claims about external “farming” and facultative chemosynthesis should be treated as active research questions rather than settled facts .",
+   "modality": "inference",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "text": "A cutaway of a Riftia tubeworm showing the tube, plume, blood vessels and trophosome, with arrows for oxygen and sulphide uptake .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "text": "A comparison panel of a vent clam, a yeti crab and a free-living microbial mat, labelling internal symbionts, external bacteria and grazing routes .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "text": "A carbon-flow diagram showing chemolithoautotrophic microbes, protistan grazing and host symbioses feeding into vent animals .",
+   "modality": "statement",
+   "markers": [
+    5,
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "text": "A seep-versus-vent comparison table contrasting temperature, dominant chemical fuels and symbiont-bearing animals .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "text": "For primary and further reading, start with the Riftia reference for tubeworm anatomy and symbiosis , then the marine microbial symbiosis overview for the wider spectrum of host-microbe relationships .",
+   "modality": "statement",
+   "markers": [
+    1,
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "text": "Marine microorganisms, the marine microbiome and marine protists provide the microbial context , while cold seeps supply a useful low-temperature comparison .",
+   "modality": "statement",
+   "markers": [
+    2,
+    4,
+    5,
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/why-black-and-white-smokers-build/",
+   "text": "Black smokers usually issue focused, hot fluid at roughly 300–400°C, acidic and rich in dissolved metals and hydrogen sulphide; when it meets cold seawater, fine dark iron, copper and zinc sulphides precipitate .",
+   "modality": "inference",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/why-black-and-white-smokers-build/",
+   "text": "White smokers more often release cooler, more mixed fluids whose pale particle load is dominated by minerals such as anhydrite, barite or silica .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/why-black-and-white-smokers-build/",
+   "text": "These plumes also supply the chemical energy that supports vent ecosystems .",
+   "modality": "statement",
+   "markers": [
+    7,
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/why-black-and-white-smokers-build/",
+   "text": "A focused, high-temperature black smoker carries a dense load of fine metal sulphide particles; a white or grey smoker carries paler precipitates and is often more diffuse .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/why-black-and-white-smokers-build/",
+   "text": "Black smoker: typically focused flow; around 300–400°C at the orifice; acidic; dark fine particles of iron, zinc and copper sulphides; chimney built largely from anhydrite and sulphides .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/why-black-and-white-smokers-build/",
+   "text": "White smoker: often cooler or more mixed; pale particles of anhydrite, barite or silica; less dark metal sulphide load; chimney and plume can look chalky rather than sooty .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/why-black-and-white-smokers-build/",
+   "text": "Overlap: plume colour alone does not reliably separate hot from cold, because particle size, mineralogy and the amount of subsurface mixing all matter .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/why-black-and-white-smokers-build/",
+   "text": "At a spreading ridge, seawater enters fractures in the crust, is heated near magma, and reacts with basalt as it circulates .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/why-black-and-white-smokers-build/",
+   "text": "In the high-temperature reaction zone, magnesium and sulphate are removed from the fluid, while calcium, potassium, iron, manganese, zinc, copper, hydrogen sulphide and hydrogen are added or mobilised .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/why-black-and-white-smokers-build/",
+   "text": "When that fluid returns to the seabed along faults, it emerges as focused venting or as more diffuse flow depending on how the plumbing is arranged .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/why-black-and-white-smokers-build/",
+   "text": "Subduction zones and back-arc basins can add different rock types and fluid sources, so the mineral recipe varies by setting .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/why-black-and-white-smokers-build/",
+   "text": "The same logic applies to depth and setting: vent fields occur on mid-ocean ridges, arc-related systems and other seafloor structures, but the chimney mechanism depends on hot fluid meeting cold seawater .",
+   "modality": "statement",
+   "markers": [
+    1,
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/why-black-and-white-smokers-build/",
+   "text": "What is inferred is the geometry of the subsurface circulation and the extent of conductive cooling before the fluid exits .",
+   "modality": "statement",
+   "markers": [
+    1,
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/why-black-and-white-smokers-build/",
+   "text": "The deep subsurface is also a microbial realm, which is why vent geology and vent microbiology are difficult to separate completely .",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/why-black-and-white-smokers-build/",
+   "text": "Mixing causes sharp cooling, oxidation and a rise in pH, and metal sulphides become highly insoluble .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/why-black-and-white-smokers-build/",
+   "text": "Iron sulphides, sphalerite (zinc sulphide), chalcopyrite (copper iron sulphide) and pyrite precipitate as fine particles that scatter and absorb light, giving the plume its dark colour .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/why-black-and-white-smokers-build/",
+   "text": "The dark plume is therefore not soot or smoke in the ordinary sense: it is a suspension of mineral particles .",
+   "modality": "inference",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/why-black-and-white-smokers-build/",
+   "text": "Anhydrite (calcium sulphate), barite (barium sulphate) and amorphous silica are common pale phases .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/why-black-and-white-smokers-build/",
+   "text": "Anhydrite is especially important in chimney walls: calcium-rich vent fluid meets sulphate-rich seawater, and the resulting calcium sulphate precipitates at high temperature and can form a hard, pale lining .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/why-black-and-white-smokers-build/",
+   "text": "Barite and silica add further pale material, while metal sulphides may still be present but in smaller amounts or as coarser, less light-absorbing grains .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/why-black-and-white-smokers-build/",
+   "text": "Chimneys can also change from black to white, or the reverse, as fractures open, seal or shift the mixing zone .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/why-black-and-white-smokers-build/",
+   "text": "Anhydrite and other sulphate minerals can build an outer wall, while sulphides precipitate inside and around the throat .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/why-black-and-white-smokers-build/",
+   "text": "It is porous and zoned: seawater penetrates the outer construction, mixes with hot fluid in the interior, and precipitates different minerals at different temperatures and oxidation states .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/why-black-and-white-smokers-build/",
+   "text": "Fluid then forces its way through weaker zones or builds a new throat inside or beside the old one, producing a \"chimney within a chimney\" architecture .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/why-black-and-white-smokers-build/",
+   "text": "Earthquakes and mass wasting can topple them, leaving rubble that redirects diffuse flow and creates new surfaces for mineral growth .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/why-black-and-white-smokers-build/",
+   "text": "Micro-organisms are intimately associated with these surfaces and may influence mineral precipitation, but the relative importance of biological templating versus abiotic precipitation varies between sites and is not fully resolved .",
+   "modality": "statement",
+   "markers": [
+    2,
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/why-black-and-white-smokers-build/",
+   "text": "Measured directly: exit temperature, pH, dissolved hydrogen sulphide, methane, iron, copper, zinc and sulphate; plume particle mineralogy; chimney mineralogy and porosity; and the locations of active outlets .",
+   "modality": "reported_fact",
+   "markers": [
+    1,
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/why-black-and-white-smokers-build/",
+   "text": "Inferred from models, drilling and geophysics: the depth and geometry of the reaction zone, the amount of conductive cooling before exit, residence time of seawater in the crust, and the rate at which a chimney grows or collapses .",
+   "modality": "statement",
+   "markers": [
+    1,
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/why-black-and-white-smokers-build/",
+   "text": "Still disputed or site-specific: how much of the black-to-white difference is driven by temperature, by subsurface mixing, or by the supply of particular metals and sulphate; the extent to which microbial biofilms control mineral nucleation; and how quickly a collapsed chimney is recolonised by mineral growth and vent fauna .",
+   "modality": "disputed",
+   "markers": [
+    1,
+    2,
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/why-black-and-white-smokers-build/",
+   "text": "For readers checking the mechanism, the geomicrobiology review is a useful starting point because it connects fluid chemistry, mineral surfaces and microbial activity .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/why-black-and-white-smokers-build/",
+   "text": "The broader vent overview is the quickest route to the descriptive terminology and the history of the black-smoker discoveries .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/why-black-and-white-smokers-build/",
+   "text": "The deep biosphere material is helpful if the question shifts from chimney walls to the microbial habitat beneath the seafloor .",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/why-black-and-white-smokers-build/",
+   "text": "Vent fields such as Endeavour also show how a single ridge segment can host multiple chimneys and diffuse-flow structures that change over time .",
+   "modality": "statement",
+   "markers": [
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/why-black-and-white-smokers-build/",
+   "text": "A cutaway of a chimney wall showing an outer anhydrite-rich zone, an inner sulphide zone and arrows for seawater mixing through pores .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/why-black-and-white-smokers-build/",
+   "text": "A paired plume diagram comparing black and white smokers by temperature, pH, particle mineralogy and mixing intensity, with a warning that colour is not a thermometer .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/why-black-and-white-smokers-build/",
+   "text": "A three-frame sequence showing precipitation at an outlet, sealing of the main throat, and collapse or rebuilding on rubble .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/mining-and-protection/",
+   "text": "The International Seabed Authority (ISA), the body created under the UN Convention on the Law of the Sea to manage seabed minerals beyond national jurisdiction, has issued exploration contracts and is working on exploitation regulations, but progress has been delayed and some contracts have been criticised .",
+   "modality": "statement",
+   "markers": [
+    2,
+    16
+   ],
+   "refs": []
+  },
+  {
+   "page": "/mining-and-protection/",
+   "text": "For vent ecosystems, the central problem is that mining would remove the very chimneys and sulphide mounds that vent animals and microbes depend on, while leaving plumes, sediment and chemical disturbance whose long-term effects are poorly measured .",
+   "modality": "reported_fact",
+   "markers": [
+    1,
+    3,
+    17
+   ],
+   "refs": []
+  },
+  {
+   "page": "/mining-and-protection/",
+   "text": "Seafloor massive sulphides are mineral deposits formed at hydrothermal vents, built largely from iron, copper and zinc sulphides together with other metals .",
+   "modality": "statement",
+   "markers": [
+    1,
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/mining-and-protection/",
+   "text": "They are one of several deep-sea mineral targets, alongside polymetallic nodules and cobalt-rich crusts .",
+   "modality": "statement",
+   "markers": [
+    1,
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/mining-and-protection/",
+   "text": "It would cut away or crush chimneys, mounds and the surrounding seafloor, removing the physical habitat used by tubeworms, clams, crabs, microbial mats and the microbial communities that underpin the food web .",
+   "modality": "statement",
+   "markers": [
+    1,
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/mining-and-protection/",
+   "text": "That can create sediment plumes, smother nearby surfaces, and expose animals to metals released from disturbed ore .",
+   "modality": "reported_fact",
+   "markers": [
+    1,
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/mining-and-protection/",
+   "text": "Experimental work on the vent mussel Bathymodiolus azoricus found physiological effects from acute copper exposure under a simulated mining scenario, which is a concrete indication that metal release can affect vent fauna, though it does not by itself quantify population-level harm .",
+   "modality": "reported_fact",
+   "markers": [
+    19
+   ],
+   "refs": []
+  },
+  {
+   "page": "/mining-and-protection/",
+   "text": "Vent fields are patchy and short-lived features of the ridge system, and their communities include species with narrow ranges and close dependence on local fluid chemistry .",
+   "modality": "statement",
+   "markers": [
+    1,
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/mining-and-protection/",
+   "text": "Restoration science for deep-sea ecosystems is still developing, and the DEEP REST project is one example of research aimed at conservation and restoration in the context of deep-sea mining .",
+   "modality": "statement",
+   "markers": [
+    17
+   ],
+   "refs": []
+  },
+  {
+   "page": "/mining-and-protection/",
+   "text": "The practical gap is that restoration trials are small and recent, while mining proposals concern tens of thousands of square kilometres and decades of operation .",
+   "modality": "statement",
+   "markers": [
+    1,
+    17
+   ],
+   "refs": []
+  },
+  {
+   "page": "/mining-and-protection/",
+   "text": "The ISA is the international organisation responsible for regulating mineral exploration and exploitation in the seabed area beyond national jurisdiction .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/mining-and-protection/",
+   "text": "Its member states and organs negotiate the rules, issue contracts to sponsoring states and companies, and review environmental data submitted by contractors .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/mining-and-protection/",
+   "text": "Reporting has described the ISA as delaying deep-sea mining rules while extending an exploration contract that had attracted criticism .",
+   "modality": "statement",
+   "markers": [
+    16
+   ],
+   "refs": []
+  },
+  {
+   "page": "/mining-and-protection/",
+   "text": "That combination captures the governance tension: the ISA is formally moving towards regulation, but the timetable and the terms are unsettled, and critics argue that scientific baselines and environmental thresholds are insufficiently developed .",
+   "modality": "disputed",
+   "markers": [
+    16
+   ],
+   "refs": []
+  },
+  {
+   "page": "/mining-and-protection/",
+   "text": "National jurisdictions are separate: states regulate mining within their own economic zones, so the ISA rules apply to the international seabed, not to every vent field on Earth .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/mining-and-protection/",
+   "text": "Nautilus Minerals is the most prominent private company associated with attempts to mine seafloor massive sulphides at hydrothermal vents .",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/mining-and-protection/",
+   "text": "The company faced technical complexity, financing problems and opposition from civil society and some governments, and its attempt did not become a routine commercial industry .",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/mining-and-protection/",
+   "text": "Remotely operated vehicles are routinely used to map and sample deep-sea mineral deposits and vent fields .",
+   "modality": "statement",
+   "markers": [
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/mining-and-protection/",
+   "text": "Countries have also invested in mining technology and survey capacity, including in the Andaman Sea, which shows that state-sponsored exploration continues even while international rules remain unresolved .",
+   "modality": "statement",
+   "markers": [
+    18
+   ],
+   "refs": []
+  },
+  {
+   "page": "/mining-and-protection/",
+   "text": "Civil society groups, including Greenpeace, have campaigned for a moratorium or pause on deep-sea mining until environmental safeguards are stronger .",
+   "modality": "statement",
+   "markers": [
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/mining-and-protection/",
+   "text": "Some scientists and governments have made similar calls, arguing that the evidence base on plume behaviour, biodiversity and recovery is too weak to set credible thresholds .",
+   "modality": "statement",
+   "markers": [
+    1,
+    17
+   ],
+   "refs": []
+  },
+  {
+   "page": "/mining-and-protection/",
+   "text": "Others argue that regulation should proceed with adaptive management, monitoring and area-based protection rather than an open-ended pause .",
+   "modality": "disputed",
+   "markers": [
+    2,
+    16
+   ],
+   "refs": []
+  },
+  {
+   "page": "/mining-and-protection/",
+   "text": "Both accept that some form of governance is needed; the disagreement is about whether the current knowledge is sufficient to permit exploitation and whether regulators can enforce environmental limits once mining begins .",
+   "modality": "inference",
+   "markers": [
+    1,
+    17
+   ],
+   "refs": []
+  },
+  {
+   "page": "/mining-and-protection/",
+   "text": "The evidence gaps are concrete: baseline biodiversity data are sparse for most vent fields, plume dispersal is hard to measure, and the thresholds at which sediment or metal exposure becomes harmful are not well established for vent species .",
+   "modality": "statement",
+   "markers": [
+    1,
+    3,
+    19
+   ],
+   "refs": []
+  },
+  {
+   "page": "/mining-and-protection/",
+   "text": "The wider deep sea outside vent fields also faces mining pressure, and lessons from non-vent ecosystems are relevant but not directly transferable .",
+   "modality": "statement",
+   "markers": [
+    20,
+    21
+   ],
+   "refs": []
+  },
+  {
+   "page": "/mining-and-protection/",
+   "text": "A regulatory decision would become more defensible with independent baseline surveys of proposed mining sites, standardised methods for measuring plumes and metal exposure, and published restoration trials showing how vent communities respond to disturbance .",
+   "modality": "reported_fact",
+   "markers": [
+    1,
+    17
+   ],
+   "refs": []
+  },
+  {
+   "page": "/mining-and-protection/",
+   "text": "Clear environmental thresholds, transparent contract reporting and effective protection of representative vent fields would also matter, because the ISA's credibility depends on whether its rules can be enforced .",
+   "modality": "statement",
+   "markers": [
+    2,
+    16
+   ],
+   "refs": []
+  },
+  {
+   "page": "/mining-and-protection/",
+   "text": "A before-and-after cutaway of a vent chimney field showing removal of sulphide mounds, sediment plumes and loss of attached fauna .",
+   "modality": "statement",
+   "markers": [
+    1,
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/mining-and-protection/",
+   "text": "A map of the international seabed showing exploration contract areas and vent provinces, distinguishing areas within and beyond national jurisdiction .",
+   "modality": "statement",
+   "markers": [
+    2,
+    16
+   ],
+   "refs": []
+  },
+  {
+   "page": "/mining-and-protection/",
+   "text": "A governance flow diagram showing the ISA, sponsoring states, contractors and environmental review bodies .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/mining-and-protection/",
+   "text": "A simple comparison panel of exploration versus exploitation, and of moratorium versus adaptive management positions .",
+   "modality": "statement",
+   "markers": [
+    16,
+    17
+   ],
+   "refs": []
+  },
+  {
+   "page": "/mining-and-protection/",
+   "text": "Start with the ISA reference for the institutional mandate , then the deep-sea mining and seabed mining overviews for the physical and commercial picture .",
+   "modality": "statement",
+   "markers": [
+    1,
+    2,
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/mining-and-protection/",
+   "text": "The Nautilus Minerals page supplies the commercial case study , and the manganese nodule page provides the contrast with non-vent deposits .",
+   "modality": "statement",
+   "markers": [
+    5,
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/mining-and-protection/",
+   "text": "For the scientific side, the DEEP REST project and the Bathymodiolus copper-exposure study are the most directly relevant sources listed .",
+   "modality": "statement",
+   "markers": [
+    17,
+    19
+   ],
+   "refs": []
+  }
+ ]
+}

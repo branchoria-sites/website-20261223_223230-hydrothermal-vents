@@ -1,0 +1,148 @@
+{
+  "generated_at_utc": "2026-12-23T22:27:54.692886Z",
+  "mode": "warn_only",
+  "summary": {
+    "pages_with_stage2_metadata": 5,
+    "pages_with_zero_infographics": 1,
+    "pages_review_recommended": 1,
+    "warning_reason_counts": {
+      "missing_infographic_metadata": 1
+    }
+  },
+  "pages": [
+    {
+      "basename": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_index",
+      "title": "Deep sea hydrothermal vents and chemosynthesis: All Topics",
+      "infographic_count": 0,
+      "templates": [],
+      "roles": [],
+      "titles": [],
+      "role_diversity_count": 0,
+      "max_title_similarity": 0.0,
+      "review_recommended": true,
+      "warning_reasons": [
+        "missing_infographic_metadata"
+      ]
+    },
+    {
+      "basename": "Deep-sea_hydrothermal_vents_and_ch_cfb13d",
+      "title": "How Deep Sea Vents Turn Chemicals Into Sunless Ecosystems",
+      "infographic_count": 3,
+      "templates": [
+        "timeline_chain",
+        "versus",
+        "structure_petal"
+      ],
+      "roles": [
+        "chronology",
+        "comparison",
+        "taxonomy"
+      ],
+      "titles": [
+        "Galápagos Rift and East Pacific Rise History",
+        "Black and White Smoker Mineralogy",
+        "Riftia pachyptila and Kiwa hirsuta Symbioses"
+      ],
+      "role_diversity_count": 3,
+      "max_title_similarity": 0.0,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_biogeography_evolution_c40cc8",
+      "title": "Why Vent Species Differ Across Oceans and Recolonise New Fields",
+      "infographic_count": 3,
+      "templates": [
+        "timeline_history",
+        "fact_box_sidebar",
+        "tree_map"
+      ],
+      "roles": [
+        "chronology",
+        "summary",
+        "taxonomy"
+      ],
+      "titles": [
+        "Life Cycle of Vent Chimneys",
+        "Drivers of Vent Provinciality",
+        "Global Vent Biogeographic Provinces"
+      ],
+      "role_diversity_count": 3,
+      "max_title_similarity": 0.167,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_chemosynthesis_symbiosis_59b636",
+      "title": "How Tubeworms, Clams and Yeti Crabs Live on Chemical Energy",
+      "infographic_count": 3,
+      "templates": [
+        "process_chevrons",
+        "myth_facts",
+        "diverging_bars"
+      ],
+      "roles": [
+        "process",
+        "myth_busting",
+        "data"
+      ],
+      "titles": [
+        "*Riftia pachyptila* Nutrient Flow",
+        "Deep Sea Vent Feeding Strategies",
+        "Hydrothermal Vent Evidence Tiers"
+      ],
+      "role_diversity_count": 3,
+      "max_title_similarity": 0.125,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_chimneys_smokers_d0e284",
+      "title": "Why Black and White Smokers Build Such Different Chimneys",
+      "infographic_count": 3,
+      "templates": [
+        "quadrant",
+        "process_steps",
+        "cards_grid"
+      ],
+      "roles": [
+        "comparison",
+        "process",
+        "summary"
+      ],
+      "titles": [
+        "Black vs White Smoker Plumes",
+        "Hydrothermal Vent Formation Cycle",
+        "Hydrothermal Vent Data Types"
+      ],
+      "role_diversity_count": 3,
+      "max_title_similarity": 0.333,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_mining_conservation_a924f1",
+      "title": "Can Deep Sea Mining Be Regulated Without Losing Vent Ecosystems?",
+      "infographic_count": 3,
+      "templates": [
+        "list_vertical",
+        "comparison_columns",
+        "process_pipeline"
+      ],
+      "roles": [
+        "summary",
+        "comparison",
+        "process"
+      ],
+      "titles": [
+        "Hydrothermal Vent Habitat Disturbances",
+        "Moratorium vs Adaptive Management Debates",
+        "ISA Exploration to Exploitation Path"
+      ],
+      "role_diversity_count": 3,
+      "max_title_similarity": 0.0,
+      "review_recommended": false,
+      "warning_reasons": []
+    }
+  ]
+}

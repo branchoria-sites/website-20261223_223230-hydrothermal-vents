@@ -1,0 +1,19 @@
+{
+ "brand_config_error": "",
+ "brand_name": "Deep Sea Vents",
+ "brand_tokens_searched": [
+  "deep",
+  "sea",
+  "vents"
+ ],
+ "full_phrase_match_count": 5,
+ "generated_at": "2026-12-23T22:27:54",
+ "message": "Configured brand appears verbatim in page sources. evidence=index.md: \"...class=\"home-structure-intro-title\">how deep sea vents turn chemicals into sunless ecosystems<...\"; pages/Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_biogeography_evolution_c40cc8.md: \"...class=\"article-branch-link-heading\">how deep sea vents turn chemicals into sunless ecosystems<...\"; pages/Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_chemosynthesis_symbiosis_59b636.md: \"...class=\"article-branch-link-heading\">how deep sea vents turn chemicals into sunless ecosystems<...\"; pages/Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_chimneys_smokers_d0e284.md: \"...class=\"article-branch-link-heading\">how deep sea vents turn chemicals into sunless ecosystems<...\"; pages/Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_mining_conservation_a924f1.md: \"...class=\"article-branch-link-heading\">how deep sea vents turn chemicals into sunless ecosystems<...\"",
+ "page_sources_scanned": 7,
+ "page_sources_unread": 0,
+ "page_sources_unread_paths": [],
+ "schema_version": 2,
+ "token_match_count": 2,
+ "verdict": "coherent",
+ "warning": false
+}

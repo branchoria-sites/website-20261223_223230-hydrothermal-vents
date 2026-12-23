@@ -1,0 +1,519 @@
+{
+  "schema_version": 1,
+  "links_scanned": 70,
+  "unreadable_destination_total": 14,
+  "links": [
+    {
+      "page": "Deep-sea_hydrothermal_vents_and_ch_cfb13d.md",
+      "anchor": "https://en.wikipedia.org/wiki/Deep-sea\\_community",
+      "target": "https://en.wikipedia.org/wiki/Deep-sea_community",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Deep-sea_hydrothermal_vents_and_ch_cfb13d.md",
+      "anchor": "https://en.wikipedia.org/wiki/Hydrothermal\\_vent",
+      "target": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Deep-sea_hydrothermal_vents_and_ch_cfb13d.md",
+      "anchor": "https://en.wikipedia.org/wiki/Chemosynthesis",
+      "target": "https://en.wikipedia.org/wiki/Chemosynthesis",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Deep-sea_hydrothermal_vents_and_ch_cfb13d.md",
+      "anchor": "https://en.wikipedia.org/wiki/Endeavour\\_Hydrothermal\\_Vents",
+      "target": "https://en.wikipedia.org/wiki/Endeavour_Hydrothermal_Vents",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Deep-sea_hydrothermal_vents_and_ch_cfb13d.md",
+      "anchor": "https://en.wikipedia.org/wiki/Hydrothermal\\_vent\\_microbial\\_communities",
+      "target": "https://en.wikipedia.org/wiki/Hydrothermal_vent_microbial_communities",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Deep-sea_hydrothermal_vents_and_ch_cfb13d.md",
+      "anchor": "https://en.wikipedia.org/wiki/Hydrogen\\_sulfide\\_chemosynthesis",
+      "target": "https://en.wikipedia.org/wiki/Hydrogen_sulfide_chemosynthesis",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Deep-sea_hydrothermal_vents_and_ch_cfb13d.md",
+      "anchor": "https://en.wikipedia.org/wiki/Deep\\_sea",
+      "target": "https://en.wikipedia.org/wiki/Deep_sea",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Deep-sea_hydrothermal_vents_and_ch_cfb13d.md",
+      "anchor": "https://en.wikipedia.org/wiki/Kiwa\\_hirsuta",
+      "target": "https://en.wikipedia.org/wiki/Kiwa_hirsuta",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Deep-sea_hydrothermal_vents_and_ch_cfb13d.md",
+      "anchor": "https://en.wikipedia.org/wiki/Riftia",
+      "target": "https://en.wikipedia.org/wiki/Riftia",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Deep-sea_hydrothermal_vents_and_ch_cfb13d.md",
+      "anchor": "https://en.wikipedia.org/wiki/Chemosynthesis\\_%28nanotechnology%29",
+      "target": "https://en.wikipedia.org/wiki/Chemosynthesis_%28nanotechnology%29",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Deep-sea_hydrothermal_vents_and_ch_cfb13d.md",
+      "anchor": "https://en.wikipedia.org/wiki/Deep\\_biosphere",
+      "target": "https://en.wikipedia.org/wiki/Deep_biosphere",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Deep-sea_hydrothermal_vents_and_ch_cfb13d.md",
+      "anchor": "https://en.wikipedia.org/wiki/Abyssal\\_plain",
+      "target": "https://en.wikipedia.org/wiki/Abyssal_plain",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Deep-sea_hydrothermal_vents_and_ch_cfb13d.md",
+      "anchor": "https://en.wikipedia.org/wiki/Viral\\_shunt",
+      "target": "https://en.wikipedia.org/wiki/Viral_shunt",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Deep-sea_hydrothermal_vents_and_ch_cfb13d.md",
+      "anchor": "https://en.wikipedia.org/wiki/Seabed",
+      "target": "https://en.wikipedia.org/wiki/Seabed",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Deep-sea_hydrothermal_vents_and_ch_cfb13d.md",
+      "anchor": "https://en.wikipedia.org/wiki/Scaly-foot\\_gastropod",
+      "target": "https://en.wikipedia.org/wiki/Scaly-foot_gastropod",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Deep-sea_hydrothermal_vents_and_ch_cfb13d.md",
+      "anchor": "https://doi.org/10.1186/s12915-020-00921-1",
+      "target": "https://doi.org/10.1186/s12915-020-00921-1",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Deep-sea_hydrothermal_vents_and_ch_cfb13d.md",
+      "anchor": "https://openalex.org/W4250640405",
+      "target": "https://openalex.org/W4250640405",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Deep-sea_hydrothermal_vents_and_ch_cfb13d.md",
+      "anchor": "https://openalex.org/W2006048429",
+      "target": "https://openalex.org/W2006048429",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Deep-sea_hydrothermal_vents_and_ch_cfb13d.md",
+      "anchor": "https://openalex.org/W4401668637",
+      "target": "https://openalex.org/W4401668637",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Deep-sea_hydrothermal_vents_and_ch_cfb13d.md",
+      "anchor": "https://doi.org/10.1186/s12915-021-01067-4",
+      "target": "https://doi.org/10.1186/s12915-021-01067-4",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Deep-sea_hydrothermal_vents_and_ch_cfb13d.md",
+      "anchor": "https://openalex.org/W1975759924",
+      "target": "https://openalex.org/W1975759924",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_biogeography_evolution_c40cc8.md",
+      "anchor": "https://doi.org/10.5670/oceanog.2007.78",
+      "target": "https://doi.org/10.5670/oceanog.2007.78",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_biogeography_evolution_c40cc8.md",
+      "anchor": "https://doi.org/10.1016/b978-0-12-409548-9.04145-2",
+      "target": "https://doi.org/10.1016/b978-0-12-409548-9.04145-2",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_biogeography_evolution_c40cc8.md",
+      "anchor": "https://doi.org/10.1006/rwos.2001.0102",
+      "target": "https://doi.org/10.1006/rwos.2001.0102",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_biogeography_evolution_c40cc8.md",
+      "anchor": "https://en.wikipedia.org/wiki/Cold\\_seep",
+      "target": "https://en.wikipedia.org/wiki/Cold_seep",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_biogeography_evolution_c40cc8.md",
+      "anchor": "https://doi.org/10.64898/2026.05.12.724634",
+      "target": "https://doi.org/10.64898/2026.05.12.724634",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_biogeography_evolution_c40cc8.md",
+      "anchor": "Deep-Sea Hydrothermal",
+      "target": "/deep-sea-hydrothermal-vents/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_biogeography_evolution_c40cc8.md",
+      "anchor": "https://doi.org/10.1128/msystems.00068-21",
+      "target": "https://doi.org/10.1128/msystems.00068-21",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_biogeography_evolution_c40cc8.md",
+      "anchor": "https://en.wikipedia.org/wiki/Marine\\_prokaryotes",
+      "target": "https://en.wikipedia.org/wiki/Marine_prokaryotes",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_biogeography_evolution_c40cc8.md",
+      "anchor": "https://en.wikipedia.org/wiki/Marine\\_microorganisms",
+      "target": "https://en.wikipedia.org/wiki/Marine_microorganisms",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_biogeography_evolution_c40cc8.md",
+      "anchor": "https://en.wikipedia.org/wiki/Geobiology",
+      "target": "https://en.wikipedia.org/wiki/Geobiology",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_chemosynthesis_symbiosis_59b636.md",
+      "anchor": "https://en.wikipedia.org/wiki/Riftia",
+      "target": "https://en.wikipedia.org/wiki/Riftia",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_chemosynthesis_symbiosis_59b636.md",
+      "anchor": "https://en.wikipedia.org/wiki/Marine\\_microorganisms",
+      "target": "https://en.wikipedia.org/wiki/Marine_microorganisms",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_chemosynthesis_symbiosis_59b636.md",
+      "anchor": "https://en.wikipedia.org/wiki/Marine\\_microbial\\_symbiosis",
+      "target": "https://en.wikipedia.org/wiki/Marine_microbial_symbiosis",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_chemosynthesis_symbiosis_59b636.md",
+      "anchor": "https://en.wikipedia.org/wiki/Cold\\_seep",
+      "target": "https://en.wikipedia.org/wiki/Cold_seep",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_chemosynthesis_symbiosis_59b636.md",
+      "anchor": "https://en.wikipedia.org/wiki/Marine\\_microbiome",
+      "target": "https://en.wikipedia.org/wiki/Marine_microbiome",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_chemosynthesis_symbiosis_59b636.md",
+      "anchor": "https://en.wikipedia.org/wiki/Marine\\_protists",
+      "target": "https://en.wikipedia.org/wiki/Marine_protists",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_chemosynthesis_symbiosis_59b636.md",
+      "anchor": "https://en.wikipedia.org/wiki/Marine\\_biogeochemical\\_cycles",
+      "target": "https://en.wikipedia.org/wiki/Marine_biogeochemical_cycles",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_chimneys_smokers_d0e284.md",
+      "anchor": "https://en.wikipedia.org/wiki/Hydrothermal\\_vent",
+      "target": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_chimneys_smokers_d0e284.md",
+      "anchor": "Deep-Sea Hydrothermal",
+      "target": "/deep-sea-hydrothermal-vents/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_chimneys_smokers_d0e284.md",
+      "anchor": "https://openalex.org/W2006048429",
+      "target": "https://openalex.org/W2006048429",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_chimneys_smokers_d0e284.md",
+      "anchor": "https://en.wikipedia.org/wiki/Deep\\_sea",
+      "target": "https://en.wikipedia.org/wiki/Deep_sea",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_chimneys_smokers_d0e284.md",
+      "anchor": "https://en.wikipedia.org/wiki/Seabed",
+      "target": "https://en.wikipedia.org/wiki/Seabed",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_chimneys_smokers_d0e284.md",
+      "anchor": "https://en.wikipedia.org/wiki/Deep\\_biosphere",
+      "target": "https://en.wikipedia.org/wiki/Deep_biosphere",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_chimneys_smokers_d0e284.md",
+      "anchor": "https://en.wikipedia.org/wiki/Endeavour\\_Hydrothermal\\_Vents",
+      "target": "https://en.wikipedia.org/wiki/Endeavour_Hydrothermal_Vents",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_chimneys_smokers_d0e284.md",
+      "anchor": "https://en.wikipedia.org/wiki/Hydrogen\\_sulfide\\_chemosynthesis",
+      "target": "https://en.wikipedia.org/wiki/Hydrogen_sulfide_chemosynthesis",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_chimneys_smokers_d0e284.md",
+      "anchor": "https://en.wikipedia.org/wiki/Hydrothermal\\_vent\\_microbial\\_communities",
+      "target": "https://en.wikipedia.org/wiki/Hydrothermal_vent_microbial_communities",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_chimneys_smokers_d0e284.md",
+      "anchor": "https://en.wikipedia.org/wiki/Deep-sea\\_community",
+      "target": "https://en.wikipedia.org/wiki/Deep-sea_community",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_chimneys_smokers_d0e284.md",
+      "anchor": "https://en.wikipedia.org/wiki/Chemosynthesis",
+      "target": "https://en.wikipedia.org/wiki/Chemosynthesis",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_mining_conservation_a924f1.md",
+      "anchor": "https://en.wikipedia.org/wiki/Deep\\_sea\\_mining",
+      "target": "https://en.wikipedia.org/wiki/Deep_sea_mining",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_mining_conservation_a924f1.md",
+      "anchor": "https://en.wikipedia.org/wiki/International\\_Seabed\\_Authority",
+      "target": "https://en.wikipedia.org/wiki/International_Seabed_Authority",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_mining_conservation_a924f1.md",
+      "anchor": "https://en.wikipedia.org/wiki/Seabed\\_mining",
+      "target": "https://en.wikipedia.org/wiki/Seabed_mining",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_mining_conservation_a924f1.md",
+      "anchor": "https://en.wikipedia.org/wiki/South\\_African\\_Deep\\_Sea\\_Trawling\\_Industry\\_Association",
+      "target": "https://en.wikipedia.org/wiki/South_African_Deep_Sea_Trawling_Industry_Association",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_mining_conservation_a924f1.md",
+      "anchor": "https://en.wikipedia.org/wiki/Nautilus\\_Minerals",
+      "target": "https://en.wikipedia.org/wiki/Nautilus_Minerals",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_mining_conservation_a924f1.md",
+      "anchor": "https://en.wikipedia.org/wiki/Manganese\\_nodule",
+      "target": "https://en.wikipedia.org/wiki/Manganese_nodule",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_mining_conservation_a924f1.md",
+      "anchor": "https://en.wikipedia.org/wiki/Sea",
+      "target": "https://en.wikipedia.org/wiki/Sea",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_mining_conservation_a924f1.md",
+      "anchor": "https://en.wikipedia.org/wiki/Coal\\_mining",
+      "target": "https://en.wikipedia.org/wiki/Coal_mining",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_mining_conservation_a924f1.md",
+      "anchor": "https://en.wikipedia.org/wiki/Remotely\\_operated\\_underwater\\_vehicle",
+      "target": "https://en.wikipedia.org/wiki/Remotely_operated_underwater_vehicle",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_mining_conservation_a924f1.md",
+      "anchor": "https://en.wikipedia.org/wiki/Egypt",
+      "target": "https://en.wikipedia.org/wiki/Egypt",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_mining_conservation_a924f1.md",
+      "anchor": "https://en.wikipedia.org/wiki/Coral\\_reef",
+      "target": "https://en.wikipedia.org/wiki/Coral_reef",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_mining_conservation_a924f1.md",
+      "anchor": "https://en.wikipedia.org/wiki/Greenpeace",
+      "target": "https://en.wikipedia.org/wiki/Greenpeace",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_mining_conservation_a924f1.md",
+      "anchor": "https://en.wikipedia.org/wiki/Marine\\_biology",
+      "target": "https://en.wikipedia.org/wiki/Marine_biology",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_mining_conservation_a924f1.md",
+      "anchor": "https://en.wikipedia.org/wiki/USS\\_Monitor",
+      "target": "https://en.wikipedia.org/wiki/USS_Monitor",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_mining_conservation_a924f1.md",
+      "anchor": "https://en.wikipedia.org/wiki/Jacques\\_Cousteau",
+      "target": "https://en.wikipedia.org/wiki/Jacques_Cousteau",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_mining_conservation_a924f1.md",
+      "anchor": "https://doi.org/10.66709/news-324837",
+      "target": "https://doi.org/10.66709/news-324837",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_mining_conservation_a924f1.md",
+      "anchor": "https://doi.org/10.67599/anr-21-bire-0003",
+      "target": "https://doi.org/10.67599/anr-21-bire-0003",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_mining_conservation_a924f1.md",
+      "anchor": "https://doi.org/10.66709/news-290371",
+      "target": "https://doi.org/10.66709/news-290371",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_mining_conservation_a924f1.md",
+      "anchor": "https://doi.org/10.1016/j.aquatox.2017.10.004",
+      "target": "https://doi.org/10.1016/j.aquatox.2017.10.004",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_mining_conservation_a924f1.md",
+      "anchor": "https://doi.org/10.2307/j.ctv1zm2v35.5",
+      "target": "https://doi.org/10.2307/j.ctv1zm2v35.5",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_mining_conservation_a924f1.md",
+      "anchor": "https://doi.org/10.1515/9780691239477-003",
+      "target": "https://doi.org/10.1515/9780691239477-003",
+      "generic": false,
+      "probable_mismatch": false
+    }
+  ],
+  "generic_anchor_total": 0,
+  "probable_mismatch_total": 0,
+  "overoptimized_anchors": {},
+  "overoptimized_anchor_total": 0,
+  "rule": {
+    "generic_vocabulary": [
+      "click here",
+      "details",
+      "here",
+      "learn more",
+      "more info",
+      "read more",
+      "see more",
+      "this article",
+      "this page"
+    ],
+    "max_distinct_destinations_per_anchor": 1
+  },
+  "grants_authority": false,
+  "site_id": "captain-20261222-hydrothermal-vents",
+  "pages_read": 6,
+  "status": "measured"
+}

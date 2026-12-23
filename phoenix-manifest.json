@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.2",
+  "site": {
+    "id": "captain-20261222-hydrothermal-vents",
+    "identity_source": "legacy_job_id",
+    "network": "unassigned",
+    "title": "Deep Sea Vents",
+    "canonical_url": "",
+    "description": "Practical guides on Deep Sea Vents, organized for fast browsing and comparison.",
+    "primary_focus_id": "science",
+    "focus_ids": [
+      "science"
+    ],
+    "primary_topic_ids": [],
+    "primary_subject_ids": []
+  },
+  "release_id": "release-0b35a917b9d88d2a2ff6",
+  "previous_release_id": "release-0b35a917b9d88d2a2ff6",
+  "generated_at": "2026-12-23T22:27:44Z",
+  "entity_entrypoints": [],
+  "pages": [
+    {
+      "id": "captain-20261222-hydrothermal-vents:page:1cd31282730d280da537a0a4",
+      "logical_id": "deep-sea-hydrothermal-vents-and-ch-cfb13d",
+      "identity_source": "article_manifest",
+      "canonical_url": "/deep-sea-hydrothermal-vents/",
+      "title": "How Deep Sea Vents Turn Chemicals Into Sunless Ecosystems",
+      "summary": "Deep-sea hydrothermal vents are openings in the ocean floor where seawater, heated by magma or by reactions in hot rock, returns carrying hydrogen sulphide, methane, hydrogen and dissolved metals. In the dark, these chemicals fuel chemosynthesis: micro-organisms build organic matter by oxidising reduced compounds, and animals eat them or live with them.",
+      "hierarchy": {
+        "level": 1,
+        "parent_id": null
+      },
+      "tags": [
+        "deep-sea-hydrothermal-vents-and-chemosynthesis"
+      ],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:e45e03a73603e1256b1e6383148793ed358554c651a34494c7ecabdcff188773",
+      "reconciliation_fingerprint": "sha256:e5d354eed7188457c13fcfc5e97083d4b5c7321fc98f02a58834ddf5b5405bff",
+      "updated_at": "2026-12-23T21:53:48Z"
+    },
+    {
+      "id": "captain-20261222-hydrothermal-vents:page:3ff9ea0875f513a2f96f552f",
+      "logical_id": "deep-sea-hydrothermal-vents-and-ch-cfb13d:index",
+      "identity_source": "generated_parent_logical_id",
+      "canonical_url": "/deep-sea-hydrothermal-vents-and-chemosynthesis/contents/",
+      "title": "All Topics",
+      "summary": "Guide to sub-topic pages of Deep sea hydrothermal vents and chemosynthesis, covering Vent Biogeography, Vent Symbiosis and Vent Chimneys and more.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "captain-20261222-hydrothermal-vents:page:1cd31282730d280da537a0a4"
+      },
+      "tags": [],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:e9043ac5dec1bb9c666339239e4c2a0aa1a2505e877f19a6bc2869d83a3b0da9",
+      "reconciliation_fingerprint": "sha256:befb055753b81a0c611a9052b3064ab0451511fe25d582890492ad496d8f1d68",
+      "updated_at": "2026-12-23"
+    },
+    {
+      "id": "captain-20261222-hydrothermal-vents:page:81d3911c39861d070c7028f6",
+      "logical_id": "deep-sea-hydrothermal-vents-and-ch-cfb13d-vent-biogeography-evolution-c40cc8",
+      "identity_source": "article_manifest",
+      "canonical_url": "/why-vent-species-differ-across-oceans/",
+      "title": "Vent Biogeography",
+      "summary": "Vent fields are patchy, short-lived islands, so species differ by ocean basin and must disperse far to recolonise new chimneys.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "captain-20261222-hydrothermal-vents:page:1cd31282730d280da537a0a4"
+      },
+      "tags": [
+        "deep-sea-hydrothermal-vents-and-chemosynthesis",
+        "vent-biogeography"
+      ],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:16c1a9a02835799ea37341a1b4e79ed7fbffd60ffc1d4c94e19571c241bbb08a",
+      "reconciliation_fingerprint": "sha256:6f6d54fa46c4ad34b9b4cc2829b556a4545f8f3e74459e72ee39b2189c24dd9f",
+      "updated_at": "2026-12-23T21:54:17Z"
+    },
+    {
+      "id": "captain-20261222-hydrothermal-vents:page:80673ca629b13a09ed949b02",
+      "logical_id": "deep-sea-hydrothermal-vents-and-ch-cfb13d-vent-chemosynthesis-symbiosis-59b636",
+      "identity_source": "article_manifest",
+      "canonical_url": "/how-tubeworms-clams-and-yeti-crabs-live/",
+      "title": "Vent Symbiosis",
+      "summary": "Tubeworms, clams and yeti crabs depend on chemosynthetic microbes, though the mix of symbiosis, farming and feeding differs by animal.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "captain-20261222-hydrothermal-vents:page:1cd31282730d280da537a0a4"
+      },
+      "tags": [
+        "deep-sea-hydrothermal-vents-and-chemosynthesis",
+        "vent-symbiosis"
+      ],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:86cd4006439c2d14a3c11730dbd3c823df94a4f35121515666cad3205de63d2d",
+      "reconciliation_fingerprint": "sha256:453dce8d6715c4e66545a931f5a310ca70e6224e7194921c93497d5df6e46899",
+      "updated_at": "2026-12-23T21:54:22Z"
+    },
+    {
+      "id": "captain-20261222-hydrothermal-vents:page:d6d4a7bcfed868f16b8d332e",
+      "logical_id": "deep-sea-hydrothermal-vents-and-ch-cfb13d-vent-chimneys-smokers-d0e284",
+      "identity_source": "article_manifest",
+      "canonical_url": "/why-black-and-white-smokers-build/",
+      "title": "Vent Chimneys",
+      "summary": "Hot, metal-rich fluid and cooler, pale fluid build different mineral chimneys, but plume colour alone does not reliably reveal temperature.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "captain-20261222-hydrothermal-vents:page:1cd31282730d280da537a0a4"
+      },
+      "tags": [
+        "deep-sea-hydrothermal-vents-and-chemosynthesis",
+        "vent-chimneys"
+      ],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:a51984053a7ccae15dd0fcd151b2ad9e9b81d597633b4027a599f6dd66035a6c",
+      "reconciliation_fingerprint": "sha256:61d6d73207483046c242256f91f2fb277c423322856855640f8291505d3bd894",
+      "updated_at": "2026-12-23T21:53:59Z"
+    },
+    {
+      "id": "captain-20261222-hydrothermal-vents:page:d49ea5ddb5eab7ab4b32b535",
+      "logical_id": "deep-sea-hydrothermal-vents-and-ch-cfb13d-vent-mining-conservation-a924f1",
+      "identity_source": "article_manifest",
+      "canonical_url": "/mining-and-protection/",
+      "title": "Mining and Protection",
+      "summary": "Vent chimneys host metal-rich deposits, but mining could destroy slow-recovering habitats and the international rules are still contested.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "captain-20261222-hydrothermal-vents:page:1cd31282730d280da537a0a4"
+      },
+      "tags": [
+        "deep-sea-hydrothermal-vents-and-chemosynthesis",
+        "mining-and-protection"
+      ],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:f913b558918decbb2a80c818ffddcd9442f6acd00a03885a879143d9d35d20ad",
+      "reconciliation_fingerprint": "sha256:2e1971d9a8f62314961292c47b5353a7a4be894de8ad836214f1f6254a83a6f2",
+      "updated_at": "2026-12-23T21:54:07Z"
+    }
+  ]
+}
