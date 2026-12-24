@@ -1,0 +1,26 @@
+{
+  "generated_at": "2026-12-23T22:35:03",
+  "gate": "stage4_built_site_commerce",
+  "mode": "fail",
+  "passed": true,
+  "measured": true,
+  "reason": "",
+  "site_roots": [
+    "D:\\Pholi2\\worktrees\\pm-captain-website\\output\\_WORKFLOW_2026-12-23_211223\\_stage4_publish_repo_20261223_223328\\_site_local_smoke"
+  ],
+  "html_pages": 13,
+  "rendered_totals": {
+    "amazon_book_cards": 0,
+    "ebay_listing_cards": 20,
+    "affiliate_search_blocks": 0,
+    "total_rendered_commerce_units": 20
+  },
+  "pre_build_totals": {
+    "amazon_book_cards": 0,
+    "ebay_listing_cards": 20,
+    "affiliate_search_blocks": 0,
+    "total_rendered_commerce_units": 20
+  },
+  "census_status": "ok",
+  "defect": ""
+}

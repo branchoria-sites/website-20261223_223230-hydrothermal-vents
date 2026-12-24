@@ -21,6 +21,7 @@
     "total_rendered_commerce_units": 20,
     "total_pages": 5,
     "status": "ok",
+    "expected_commerce_units": 20,
     "cta_gate": null,
     "cta_gate_enabled": true,
     "cta_suppression_reason_counts": {}
@@ -1173,11 +1174,35 @@
         "schema_version": 1,
         "kind": "stage3_branding_fallback",
         "reason": "placeholder_replaced_by_site_title",
-        "site_url_host": "",
+        "site_url_host": "branchoria-sites.github.io",
         "placeholder_brand": "Branchoria",
         "resolved_brand": "Deep Sea Vents",
         "grants_authority": false
       }
     ]
+  },
+  "commerce_render_census_built_site": {
+    "schema_version": 1,
+    "kind": "built_site_dom_commerce_census",
+    "render_basis": "rendered_dom",
+    "measured": true,
+    "site_roots": [
+      "D:\\Pholi2\\worktrees\\pm-captain-website\\output\\_WORKFLOW_2026-12-23_211223\\_stage4_publish_repo_20261223_223328\\_site_local_smoke"
+    ],
+    "html_pages": 13,
+    "totals": {
+      "amazon_book_cards": 0,
+      "ebay_listing_cards": 20,
+      "affiliate_search_blocks": 0,
+      "total_rendered_commerce_units": 20
+    },
+    "pre_build_totals": {
+      "amazon_book_cards": 0,
+      "ebay_listing_cards": 20,
+      "affiliate_search_blocks": 0,
+      "total_rendered_commerce_units": 20
+    },
+    "pre_build_status": "ok",
+    "refreshed_at_utc": "2026-12-23T22:35:03.347401Z"
   }
 }
