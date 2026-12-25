@@ -232,7 +232,7 @@
         <tspan x="0.0" dy="0.00px">Surveying Phase</tspan>
       </text>
       <rect id="ITEM_1_HEAD_FRAME" x="-190" y="95" width="380" height="50" fill="none"/>
-      <text id="ITEM_1_BODY" x="0.0" y="144.0" text-anchor="middle" font-size="24" fill="var(--primary-text)" data-bg-id="ITEM_1_BG" style="font-size: 24px; font-family: 'Segoe UI Variable Text', 'Aptos', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 400; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1;" data-final-font-size="24">
+      <text id="ITEM_1_BODY" x="0.0" y="144.0" text-anchor="middle" font-size="21" fill="var(--primary-text)" data-bg-id="ITEM_1_BG" style="font-size: 23px; font-family: 'Segoe UI Variable Text', 'Aptos', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 400; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1;" data-final-font-size="23">
         <tspan x="0.0" dy="0.00px">Remotely operated vehicles map</tspan>
         <tspan x="0.0" dy="26.45px">deposit areas</tspan>
       </text>
@@ -248,7 +248,7 @@
         <tspan x="0.0" dy="0.00px">Sampling Phase</tspan>
       </text>
       <rect id="ITEM_2_HEAD_FRAME" x="-190" y="95" width="380" height="50" fill="none"/>
-      <text id="ITEM_2_BODY" x="0.0" y="144.0" text-anchor="middle" font-size="24" fill="var(--primary-text)" data-bg-id="ITEM_2_BG" style="font-size: 24px; font-family: 'Segoe UI Variable Text', 'Aptos', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 400; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1;" data-final-font-size="24">
+      <text id="ITEM_2_BODY" x="0.0" y="144.0" text-anchor="middle" font-size="21" fill="var(--primary-text)" data-bg-id="ITEM_2_BG" style="font-size: 23px; font-family: 'Segoe UI Variable Text', 'Aptos', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 400; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1;" data-final-font-size="23">
         <tspan x="0.0" dy="0.00px">Collect material to establish</tspan>
         <tspan x="0.0" dy="26.45px">scientific baselines</tspan>
       </text>
@@ -264,7 +264,7 @@
         <tspan x="0.0" dy="0.00px">Rule Negotiation</tspan>
       </text>
       <rect id="ITEM_3_HEAD_FRAME" x="-190" y="95" width="380" height="50" fill="none"/>
-      <text id="ITEM_3_BODY" x="0.0" y="144.0" text-anchor="middle" font-size="24" fill="var(--primary-text)" data-bg-id="ITEM_3_BG" style="font-size: 24px; font-family: 'Segoe UI Variable Text', 'Aptos', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 400; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1;" data-final-font-size="24">
+      <text id="ITEM_3_BODY" x="0.0" y="144.0" text-anchor="middle" font-size="21" fill="var(--primary-text)" data-bg-id="ITEM_3_BG" style="font-size: 23px; font-family: 'Segoe UI Variable Text', 'Aptos', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 400; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1;" data-final-font-size="23">
         <tspan x="0.0" dy="0.00px">Member states negotiate</tspan>
         <tspan x="0.0" dy="26.45px">exploitation regulations</tspan>
       </text>
@@ -280,7 +280,7 @@
         <tspan x="0.0" dy="0.00px">Commercial Recovery</tspan>
       </text>
       <rect id="ITEM_4_HEAD_FRAME" x="-190" y="95" width="380" height="50" fill="none"/>
-      <text id="ITEM_4_BODY" x="0.0" y="144.0" text-anchor="middle" font-size="24" fill="var(--primary-text)" data-bg-id="ITEM_4_BG" style="font-size: 24px; font-family: 'Segoe UI Variable Text', 'Aptos', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 400; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1;" data-final-font-size="24">
+      <text id="ITEM_4_BODY" x="0.0" y="144.0" text-anchor="middle" font-size="21" fill="var(--primary-text)" data-bg-id="ITEM_4_BG" style="font-size: 23px; font-family: 'Segoe UI Variable Text', 'Aptos', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 400; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1;" data-final-font-size="23">
         <tspan x="0.0" dy="0.00px">Large scale extraction</tspan>
         <tspan x="0.0" dy="26.45px">of sulphide mounds</tspan>
       </text>
@@ -296,7 +296,7 @@
         <tspan x="0.0" dy="0.00px">Technical Scaling</tspan>
       </text>
       <rect id="ITEM_5_HEAD_FRAME" x="-190" y="95" width="380" height="50" fill="none"/>
-      <text id="ITEM_5_BODY" x="0.0" y="144.0" text-anchor="middle" font-size="24" fill="var(--primary-text)" data-bg-id="ITEM_5_BG" style="font-size: 24px; font-family: 'Segoe UI Variable Text', 'Aptos', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 400; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1;" data-final-font-size="24">
+      <text id="ITEM_5_BODY" x="0.0" y="144.0" text-anchor="middle" font-size="21" fill="var(--primary-text)" data-bg-id="ITEM_5_BG" style="font-size: 23px; font-family: 'Segoe UI Variable Text', 'Aptos', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 400; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1;" data-final-font-size="23">
         <tspan x="0.0" dy="0.00px">Overcoming engineering hurdles</tspan>
         <tspan x="0.0" dy="26.45px">in deep water</tspan>
       </text>
@@ -312,7 +312,7 @@
         <tspan x="0.0" dy="0.00px">Financial Investment</tspan>
       </text>
       <rect id="ITEM_6_HEAD_FRAME" x="-190" y="95" width="380" height="50" fill="none"/>
-      <text id="ITEM_6_BODY" x="0.0" y="144.0" text-anchor="middle" font-size="24" fill="var(--primary-text)" data-bg-id="ITEM_6_BG" style="font-size: 24px; font-family: 'Segoe UI Variable Text', 'Aptos', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 400; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1;" data-final-font-size="24">
+      <text id="ITEM_6_BODY" x="0.0" y="144.0" text-anchor="middle" font-size="21" fill="var(--primary-text)" data-bg-id="ITEM_6_BG" style="font-size: 23px; font-family: 'Segoe UI Variable Text', 'Aptos', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 400; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1;" data-final-font-size="23">
         <tspan x="0.0" dy="0.00px">Securing capital for high cost</tspan>
         <tspan x="0.0" dy="26.45px">operations</tspan>
       </text>

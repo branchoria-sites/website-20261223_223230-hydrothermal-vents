@@ -1,12 +1,194 @@
 {
   "version": 1,
-  "page_count": 0,
-  "total_page_seconds": 0,
-  "average_page_seconds": 0.0,
-  "phase_totals_seconds": {},
-  "slowest_pages": [],
-  "pages": [],
-  "timed_pages": 0,
+  "page_count": 5,
+  "total_page_seconds": 168.2644,
+  "average_page_seconds": 33.6529,
+  "phase_totals_seconds": {
+    "media_svg": 142.1796,
+    "quality_write": 10.5547,
+    "content_assembly": 5.5883,
+    "monetization": 4.9109,
+    "youtube": 2.7138,
+    "content_cleanup_final": 1.2076,
+    "internal_links": 1.1056,
+    "content_cleanup_initial": 0.0033,
+    "preparation": 0.0005
+  },
+  "slowest_pages": [
+    {
+      "base_name": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_chimneys_smokers_d0e284",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 47.6789,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0017,
+        "internal_links": 0.077,
+        "content_cleanup_final": 0.0343,
+        "media_svg": 46.4171,
+        "youtube": 0.1263,
+        "content_assembly": 0.2157,
+        "monetization": 0.6284,
+        "quality_write": 0.1783
+      }
+    },
+    {
+      "base_name": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_mining_conservation_a924f1",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 40.4062,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0002,
+        "internal_links": 0.168,
+        "content_cleanup_final": 0.3809,
+        "media_svg": 34.1492,
+        "youtube": 0.6358,
+        "content_assembly": 0.3742,
+        "monetization": 1.1301,
+        "quality_write": 3.5676
+      }
+    },
+    {
+      "base_name": "Deep-sea_hydrothermal_vents_and_ch_cfb13d",
+      "level": 1,
+      "outcome": "rebuilt",
+      "total_seconds": 37.8803,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0006,
+        "internal_links": 0.1939,
+        "content_cleanup_final": 0.0641,
+        "media_svg": 24.0533,
+        "youtube": 1.4912,
+        "content_assembly": 4.1513,
+        "monetization": 2.4395,
+        "quality_write": 5.4863
+      }
+    },
+    {
+      "base_name": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_biogeography_evolution_c40cc8",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 22.1708,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0002,
+        "internal_links": 0.3959,
+        "content_cleanup_final": 0.6923,
+        "media_svg": 19.6353,
+        "youtube": 0.2569,
+        "content_assembly": 0.1855,
+        "monetization": 0.3176,
+        "quality_write": 0.687
+      }
+    },
+    {
+      "base_name": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_chemosynthesis_symbiosis_59b636",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 20.1282,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0006,
+        "internal_links": 0.2708,
+        "content_cleanup_final": 0.036,
+        "media_svg": 17.9247,
+        "youtube": 0.2036,
+        "content_assembly": 0.6616,
+        "monetization": 0.3953,
+        "quality_write": 0.6355
+      }
+    }
+  ],
+  "pages": [
+    {
+      "base_name": "Deep-sea_hydrothermal_vents_and_ch_cfb13d",
+      "level": 1,
+      "outcome": "rebuilt",
+      "total_seconds": 37.8803,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0006,
+        "internal_links": 0.1939,
+        "content_cleanup_final": 0.0641,
+        "media_svg": 24.0533,
+        "youtube": 1.4912,
+        "content_assembly": 4.1513,
+        "monetization": 2.4395,
+        "quality_write": 5.4863
+      }
+    },
+    {
+      "base_name": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_chimneys_smokers_d0e284",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 47.6789,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0017,
+        "internal_links": 0.077,
+        "content_cleanup_final": 0.0343,
+        "media_svg": 46.4171,
+        "youtube": 0.1263,
+        "content_assembly": 0.2157,
+        "monetization": 0.6284,
+        "quality_write": 0.1783
+      }
+    },
+    {
+      "base_name": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_mining_conservation_a924f1",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 40.4062,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0002,
+        "internal_links": 0.168,
+        "content_cleanup_final": 0.3809,
+        "media_svg": 34.1492,
+        "youtube": 0.6358,
+        "content_assembly": 0.3742,
+        "monetization": 1.1301,
+        "quality_write": 3.5676
+      }
+    },
+    {
+      "base_name": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_chemosynthesis_symbiosis_59b636",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 20.1282,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0006,
+        "internal_links": 0.2708,
+        "content_cleanup_final": 0.036,
+        "media_svg": 17.9247,
+        "youtube": 0.2036,
+        "content_assembly": 0.6616,
+        "monetization": 0.3953,
+        "quality_write": 0.6355
+      }
+    },
+    {
+      "base_name": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_biogeography_evolution_c40cc8",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 22.1708,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0002,
+        "internal_links": 0.3959,
+        "content_cleanup_final": 0.6923,
+        "media_svg": 19.6353,
+        "youtube": 0.2569,
+        "content_assembly": 0.1855,
+        "monetization": 0.3176,
+        "quality_write": 0.687
+      }
+    }
+  ],
+  "timed_pages": 5,
   "denominator_scope": "timed_pages_only",
   "parallel": {
     "enabled": true,
@@ -15,35 +197,139 @@
     "workers_raw": "auto",
     "max_workers": 3,
     "progress_interval_seconds": 60.0,
-    "queued_rebuild_pages": 0,
-    "reused_pages": 5,
-    "rebuilt_pages": 0,
+    "queued_rebuild_pages": 5,
+    "reused_pages": 0,
+    "rebuilt_pages": 5,
     "error_pages": 0,
-    "page_work_wall_seconds": 2.5508,
-    "rebuilt_pages_per_minute": 0.0,
-    "queued_rebuild_pages_per_minute": 0.0,
-    "apparent_page_work_speedup": 0.0,
+    "page_work_wall_seconds": 103.167,
+    "rebuilt_pages_per_minute": 2.9079,
+    "queued_rebuild_pages_per_minute": 2.9079,
+    "apparent_page_work_speedup": 1.631,
     "worker_cpu_clock": "process",
-    "worker_cpu_seconds": null,
-    "worker_process_cpu_seconds": null,
-    "worker_thread_cpu_seconds": null,
-    "worker_cpu_to_wall_ratio": null,
-    "page_work_parallel_efficiency": 0.0,
-    "worker_cpu_per_slot": null,
-    "youtube_cache_prepare": null,
+    "worker_cpu_seconds": 56.8281,
+    "worker_process_cpu_seconds": 56.8281,
+    "worker_thread_cpu_seconds": 56.8281,
+    "worker_cpu_to_wall_ratio": 0.5508,
+    "page_work_parallel_efficiency": 0.5437,
+    "worker_cpu_per_slot": 0.1836,
+    "youtube_cache_prepare": {
+      "entries": 5,
+      "updated": true,
+      "elapsed_seconds": 0.0793
+    },
     "process_worker_diagnostics": {
-      "completed_pages": 0,
-      "successful_pages": 0,
+      "completed_pages": 5,
+      "successful_pages": 5,
       "failed_pages": 0,
-      "worker_summary": {},
-      "slowest_worker_pages": [],
+      "worker_summary": {
+        "8800": {
+          "pages": 2,
+          "successes": 2,
+          "failures": 0,
+          "total_worker_seconds": 78.522,
+          "max_worker_seconds": 40.558,
+          "total_worker_process_cpu_seconds": 23.1406,
+          "total_worker_thread_cpu_seconds": 23.1406,
+          "total_worker_cpu_seconds": 23.1406,
+          "last_base_name": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_mining_conservation_a924f1"
+        },
+        "24136": {
+          "pages": 2,
+          "successes": 2,
+          "failures": 0,
+          "total_worker_seconds": 70.0553,
+          "max_worker_seconds": 47.7996,
+          "total_worker_process_cpu_seconds": 21.625,
+          "total_worker_thread_cpu_seconds": 21.625,
+          "total_worker_cpu_seconds": 21.625,
+          "last_base_name": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_biogeography_evolution_c40cc8"
+        },
+        "33576": {
+          "pages": 1,
+          "successes": 1,
+          "failures": 0,
+          "total_worker_seconds": 20.3077,
+          "max_worker_seconds": 20.3077,
+          "total_worker_process_cpu_seconds": 12.0625,
+          "total_worker_thread_cpu_seconds": 12.0625,
+          "total_worker_cpu_seconds": 12.0625,
+          "last_base_name": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_chemosynthesis_symbiosis_59b636"
+        }
+      },
+      "slowest_worker_pages": [
+        {
+          "base_name": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_chimneys_smokers_d0e284",
+          "level": 2,
+          "success": true,
+          "worker_pid": 24136,
+          "worker_duration_seconds": 47.7996,
+          "worker_process_cpu_seconds": 11.4531,
+          "worker_thread_cpu_seconds": 11.4531,
+          "total_seconds": 47.6789,
+          "worker_started_at_utc": "2026-12-25T21:01:29.019985Z",
+          "worker_finished_at_utc": "2026-12-25T21:02:16.698958Z",
+          "result_merge_seconds": 0.0
+        },
+        {
+          "base_name": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_mining_conservation_a924f1",
+          "level": 2,
+          "success": true,
+          "worker_pid": 8800,
+          "worker_duration_seconds": 40.558,
+          "worker_process_cpu_seconds": 11.6094,
+          "worker_thread_cpu_seconds": 11.6094,
+          "total_seconds": 40.4062,
+          "worker_started_at_utc": "2026-12-25T21:01:50.698500Z",
+          "worker_finished_at_utc": "2026-12-25T21:02:31.104769Z",
+          "result_merge_seconds": 0.0
+        },
+        {
+          "base_name": "Deep-sea_hydrothermal_vents_and_ch_cfb13d",
+          "level": 1,
+          "success": true,
+          "worker_pid": 8800,
+          "worker_duration_seconds": 37.964,
+          "worker_process_cpu_seconds": 11.5312,
+          "worker_thread_cpu_seconds": 11.5312,
+          "total_seconds": 37.8803,
+          "worker_started_at_utc": "2026-12-25T21:01:12.734198Z",
+          "worker_finished_at_utc": "2026-12-25T21:01:50.614692Z",
+          "result_merge_seconds": 0.0
+        },
+        {
+          "base_name": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_biogeography_evolution_c40cc8",
+          "level": 2,
+          "success": true,
+          "worker_pid": 24136,
+          "worker_duration_seconds": 22.2557,
+          "worker_process_cpu_seconds": 10.1719,
+          "worker_thread_cpu_seconds": 10.1719,
+          "total_seconds": 22.1708,
+          "worker_started_at_utc": "2026-12-25T21:02:22.672595Z",
+          "worker_finished_at_utc": "2026-12-25T21:02:44.843402Z",
+          "result_merge_seconds": 0.0
+        },
+        {
+          "base_name": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_chemosynthesis_symbiosis_59b636",
+          "level": 2,
+          "success": true,
+          "worker_pid": 33576,
+          "worker_duration_seconds": 20.3077,
+          "worker_process_cpu_seconds": 12.0625,
+          "worker_thread_cpu_seconds": 12.0625,
+          "total_seconds": 20.1282,
+          "worker_started_at_utc": "2026-12-25T21:02:22.816313Z",
+          "worker_finished_at_utc": "2026-12-25T21:02:42.949261Z",
+          "result_merge_seconds": 0.0
+        }
+      ],
       "cpu_clock": "process",
-      "worker_cpu_seconds": null,
-      "total_worker_cpu_seconds": null,
-      "worker_process_cpu_seconds": null,
-      "worker_thread_cpu_seconds": null,
-      "total_worker_process_cpu_seconds": null,
-      "total_worker_thread_cpu_seconds": null
+      "worker_cpu_seconds": 56.8281,
+      "total_worker_cpu_seconds": 56.8281,
+      "worker_process_cpu_seconds": 56.8281,
+      "worker_thread_cpu_seconds": 56.8281,
+      "total_worker_process_cpu_seconds": 56.8281,
+      "total_worker_thread_cpu_seconds": 56.8281
     }
   }
 }

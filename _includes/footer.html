@@ -14,6 +14,7 @@
           <button class="footer-link footer-link-button" type="button" data-footer-back-to-top>Back to top</button>
         </div>
       </nav>
+{% unless page.home %}
       <section class="footer-group" aria-label="Main topic">
         <p class="footer-heading">Main topic</p>
         <p class="footer-copy">Start with the main overview, then explore the related pages.</p>
@@ -21,6 +22,7 @@
       <a class="footer-link" href="{{ '/deep-sea-hydrothermal-vents/' | relative_url }}">How Deep Sea Vents Turn Chemicals Into Sunless Ecosystems</a>
         </div>
       </section>
+{% endunless %}
       <section class="footer-group" aria-label="How to use this site">
         <p class="footer-heading">Use this site</p>
         <p class="footer-copy">Start on the homepage. Use Search pages to search the collection, and open Topics or Outline when you want extra navigation.</p>
@@ -33,10 +35,11 @@
           <a class="footer-meta-link" href="{{ '/about/' | relative_url }}">About</a> &middot;
           <a class="footer-meta-link" href="{{ '/privacy-policy/' | relative_url }}">Privacy Policy</a> &middot;
           <a class="footer-meta-link" href="{{ '/terms/' | relative_url }}">Terms</a> &middot;
+          <a class="footer-meta-link" href="{{ '/contact/' | relative_url }}">Contact</a> &middot;
           <a class="footer-meta-link" href="{{ '/disclosure/' | relative_url }}">Affiliate &amp; AI Disclosure</a>
         </p>
       </div>
-      <p>Pages are researched and written with AI assistance and may contain errors. Some outbound links may earn Deep Sea Vents a commission. <a class="footer-meta-link" href="{{ '/disclosure/' | relative_url }}" aria-label="Learn more. Affiliate &amp; AI Disclosure">Learn more.</a></p>
+      <p>Pages are researched and written with AI assistance and may contain errors. Outbound retailer links are not affiliate-tracked. <a class="footer-meta-link" href="{{ '/disclosure/' | relative_url }}" aria-label="Learn more. Affiliate &amp; AI Disclosure">Learn more.</a></p>
     </div>
   </div>
 </footer>

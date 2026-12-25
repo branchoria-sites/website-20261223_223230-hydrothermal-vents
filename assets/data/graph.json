@@ -4,31 +4,31 @@
    "id": "/deep-sea-hydrothermal-vents/",
    "label": "How Deep Sea Vents Turn Chemicals Into Sunless Ecosystems",
    "kind": "page",
-   "words": 2065
+   "words": 2005
   },
   {
    "id": "/why-vent-species-differ-across-oceans/",
    "label": "Why Vent Species Differ Across Oceans and Recolonise New Fields",
    "kind": "page",
-   "words": 1424
+   "words": 1361
   },
   {
    "id": "/how-tubeworms-clams-and-yeti-crabs-live/",
    "label": "How Tubeworms, Clams and Yeti Crabs Live on Chemical Energy",
    "kind": "page",
-   "words": 1235
+   "words": 1172
   },
   {
    "id": "/why-black-and-white-smokers-build/",
    "label": "Why Black and White Smokers Build Such Different Chimneys",
    "kind": "page",
-   "words": 1375
+   "words": 1311
   },
   {
    "id": "/mining-and-protection/",
    "label": "Can Deep Sea Mining Be Regulated Without Losing Vent Ecosystems?",
    "kind": "page",
-   "words": 1281
+   "words": 1219
   }
  ],
  "edges": [
@@ -53,6 +53,386 @@
    "kind": "links_to"
   },
   {
+   "source": "/deep-sea-hydrothermal-vents/",
+   "target": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
+   "kind": "cites"
+  },
+  {
+   "source": "/deep-sea-hydrothermal-vents/",
+   "target": "https://en.wikipedia.org/wiki/Deep-sea_community",
+   "kind": "cites"
+  },
+  {
+   "source": "/deep-sea-hydrothermal-vents/",
+   "target": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
+   "kind": "cites"
+  },
+  {
+   "source": "/deep-sea-hydrothermal-vents/",
+   "target": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
+   "kind": "cites"
+  },
+  {
+   "source": "/deep-sea-hydrothermal-vents/",
+   "target": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
+   "kind": "cites"
+  },
+  {
+   "source": "/deep-sea-hydrothermal-vents/",
+   "target": "https://en.wikipedia.org/wiki/Deep_sea",
+   "kind": "cites"
+  },
+  {
+   "source": "/deep-sea-hydrothermal-vents/",
+   "target": "https://en.wikipedia.org/wiki/Seabed",
+   "kind": "cites"
+  },
+  {
+   "source": "/deep-sea-hydrothermal-vents/",
+   "target": "https://en.wikipedia.org/wiki/Abyssal_plain",
+   "kind": "cites"
+  },
+  {
+   "source": "/deep-sea-hydrothermal-vents/",
+   "target": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
+   "kind": "cites"
+  },
+  {
+   "source": "/deep-sea-hydrothermal-vents/",
+   "target": "https://en.wikipedia.org/wiki/Deep_biosphere",
+   "kind": "cites"
+  },
+  {
+   "source": "/deep-sea-hydrothermal-vents/",
+   "target": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
+   "kind": "cites"
+  },
+  {
+   "source": "/deep-sea-hydrothermal-vents/",
+   "target": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
+   "kind": "cites"
+  },
+  {
+   "source": "/deep-sea-hydrothermal-vents/",
+   "target": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
+   "kind": "cites"
+  },
+  {
+   "source": "/deep-sea-hydrothermal-vents/",
+   "target": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
+   "kind": "cites"
+  },
+  {
+   "source": "/deep-sea-hydrothermal-vents/",
+   "target": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
+   "kind": "cites"
+  },
+  {
+   "source": "/deep-sea-hydrothermal-vents/",
+   "target": "https://en.wikipedia.org/wiki/Chemosynthesis",
+   "kind": "cites"
+  },
+  {
+   "source": "/deep-sea-hydrothermal-vents/",
+   "target": "https://en.wikipedia.org/wiki/Hydrothermal_vent_microbial_communities",
+   "kind": "cites"
+  },
+  {
+   "source": "/deep-sea-hydrothermal-vents/",
+   "target": "https://openalex.org/W2006048429",
+   "kind": "cites"
+  },
+  {
+   "source": "/deep-sea-hydrothermal-vents/",
+   "target": "https://en.wikipedia.org/wiki/Hydrogen_sulfide_chemosynthesis",
+   "kind": "cites"
+  },
+  {
+   "source": "/deep-sea-hydrothermal-vents/",
+   "target": "https://en.wikipedia.org/wiki/Hydrothermal_vent_microbial_communities",
+   "kind": "cites"
+  },
+  {
+   "source": "/deep-sea-hydrothermal-vents/",
+   "target": "https://openalex.org/W2006048429",
+   "kind": "cites"
+  },
+  {
+   "source": "/deep-sea-hydrothermal-vents/",
+   "target": "https://en.wikipedia.org/wiki/Viral_shunt",
+   "kind": "cites"
+  },
+  {
+   "source": "/deep-sea-hydrothermal-vents/",
+   "target": "https://doi.org/10.1186/s12915-020-00921-1",
+   "kind": "cites"
+  },
+  {
+   "source": "/deep-sea-hydrothermal-vents/",
+   "target": "https://en.wikipedia.org/wiki/Hydrothermal_vent_microbial_communities",
+   "kind": "cites"
+  },
+  {
+   "source": "/deep-sea-hydrothermal-vents/",
+   "target": "https://openalex.org/W2006048429",
+   "kind": "cites"
+  },
+  {
+   "source": "/deep-sea-hydrothermal-vents/",
+   "target": "https://openalex.org/W4401668637",
+   "kind": "cites"
+  },
+  {
+   "source": "/deep-sea-hydrothermal-vents/",
+   "target": "https://en.wikipedia.org/wiki/Riftia",
+   "kind": "cites"
+  },
+  {
+   "source": "/deep-sea-hydrothermal-vents/",
+   "target": "https://en.wikipedia.org/wiki/Deep-sea_community",
+   "kind": "cites"
+  },
+  {
+   "source": "/deep-sea-hydrothermal-vents/",
+   "target": "https://en.wikipedia.org/wiki/Kiwa_hirsuta",
+   "kind": "cites"
+  },
+  {
+   "source": "/deep-sea-hydrothermal-vents/",
+   "target": "https://en.wikipedia.org/wiki/Scaly-foot_gastropod",
+   "kind": "cites"
+  },
+  {
+   "source": "/deep-sea-hydrothermal-vents/",
+   "target": "https://doi.org/10.1186/s12915-020-00921-1",
+   "kind": "cites"
+  },
+  {
+   "source": "/deep-sea-hydrothermal-vents/",
+   "target": "https://openalex.org/W4250640405",
+   "kind": "cites"
+  },
+  {
+   "source": "/deep-sea-hydrothermal-vents/",
+   "target": "https://doi.org/10.1186/s12915-021-01067-4",
+   "kind": "cites"
+  },
+  {
+   "source": "/deep-sea-hydrothermal-vents/",
+   "target": "https://en.wikipedia.org/wiki/Deep-sea_community",
+   "kind": "cites"
+  },
+  {
+   "source": "/deep-sea-hydrothermal-vents/",
+   "target": "https://en.wikipedia.org/wiki/Endeavour_Hydrothermal_Vents",
+   "kind": "cites"
+  },
+  {
+   "source": "/deep-sea-hydrothermal-vents/",
+   "target": "https://en.wikipedia.org/wiki/Deep-sea_community",
+   "kind": "cites"
+  },
+  {
+   "source": "/deep-sea-hydrothermal-vents/",
+   "target": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
+   "kind": "cites"
+  },
+  {
+   "source": "/deep-sea-hydrothermal-vents/",
+   "target": "https://en.wikipedia.org/wiki/Scaly-foot_gastropod",
+   "kind": "cites"
+  },
+  {
+   "source": "/deep-sea-hydrothermal-vents/",
+   "target": "https://en.wikipedia.org/wiki/Endeavour_Hydrothermal_Vents",
+   "kind": "cites"
+  },
+  {
+   "source": "/deep-sea-hydrothermal-vents/",
+   "target": "https://en.wikipedia.org/wiki/Deep-sea_community",
+   "kind": "cites"
+  },
+  {
+   "source": "/deep-sea-hydrothermal-vents/",
+   "target": "https://en.wikipedia.org/wiki/Endeavour_Hydrothermal_Vents",
+   "kind": "cites"
+  },
+  {
+   "source": "/deep-sea-hydrothermal-vents/",
+   "target": "https://en.wikipedia.org/wiki/Deep-sea_community",
+   "kind": "cites"
+  },
+  {
+   "source": "/deep-sea-hydrothermal-vents/",
+   "target": "https://en.wikipedia.org/wiki/Chemosynthesis",
+   "kind": "cites"
+  },
+  {
+   "source": "/deep-sea-hydrothermal-vents/",
+   "target": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
+   "kind": "cites"
+  },
+  {
+   "source": "/deep-sea-hydrothermal-vents/",
+   "target": "https://en.wikipedia.org/wiki/Deep_biosphere",
+   "kind": "cites"
+  },
+  {
+   "source": "/deep-sea-hydrothermal-vents/",
+   "target": "https://en.wikipedia.org/wiki/Deep_biosphere",
+   "kind": "cites"
+  },
+  {
+   "source": "/deep-sea-hydrothermal-vents/",
+   "target": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
+   "kind": "cites"
+  },
+  {
+   "source": "/deep-sea-hydrothermal-vents/",
+   "target": "https://en.wikipedia.org/wiki/Seabed",
+   "kind": "cites"
+  },
+  {
+   "source": "/deep-sea-hydrothermal-vents/",
+   "target": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
+   "kind": "cites"
+  },
+  {
+   "source": "/deep-sea-hydrothermal-vents/",
+   "target": "https://en.wikipedia.org/wiki/Endeavour_Hydrothermal_Vents",
+   "kind": "cites"
+  },
+  {
+   "source": "/deep-sea-hydrothermal-vents/",
+   "target": "https://en.wikipedia.org/wiki/Seabed",
+   "kind": "cites"
+  },
+  {
+   "source": "/deep-sea-hydrothermal-vents/",
+   "target": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
+   "kind": "cites"
+  },
+  {
+   "source": "/deep-sea-hydrothermal-vents/",
+   "target": "https://en.wikipedia.org/wiki/Endeavour_Hydrothermal_Vents",
+   "kind": "cites"
+  },
+  {
+   "source": "/deep-sea-hydrothermal-vents/",
+   "target": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
+   "kind": "cites"
+  },
+  {
+   "source": "/deep-sea-hydrothermal-vents/",
+   "target": "https://openalex.org/W1975759924",
+   "kind": "cites"
+  },
+  {
+   "source": "/deep-sea-hydrothermal-vents/",
+   "target": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
+   "kind": "cites"
+  },
+  {
+   "source": "/deep-sea-hydrothermal-vents/",
+   "target": "https://en.wikipedia.org/wiki/Hydrothermal_vent_microbial_communities",
+   "kind": "cites"
+  },
+  {
+   "source": "/deep-sea-hydrothermal-vents/",
+   "target": "https://openalex.org/W2006048429",
+   "kind": "cites"
+  },
+  {
+   "source": "/deep-sea-hydrothermal-vents/",
+   "target": "https://en.wikipedia.org/wiki/Hydrothermal_vent_microbial_communities",
+   "kind": "cites"
+  },
+  {
+   "source": "/deep-sea-hydrothermal-vents/",
+   "target": "https://openalex.org/W2006048429",
+   "kind": "cites"
+  },
+  {
+   "source": "/deep-sea-hydrothermal-vents/",
+   "target": "https://en.wikipedia.org/wiki/Endeavour_Hydrothermal_Vents",
+   "kind": "cites"
+  },
+  {
+   "source": "/deep-sea-hydrothermal-vents/",
+   "target": "https://en.wikipedia.org/wiki/Kiwa_hirsuta",
+   "kind": "cites"
+  },
+  {
+   "source": "/deep-sea-hydrothermal-vents/",
+   "target": "https://doi.org/10.1186/s12915-020-00921-1",
+   "kind": "cites"
+  },
+  {
+   "source": "/deep-sea-hydrothermal-vents/",
+   "target": "https://openalex.org/W4250640405",
+   "kind": "cites"
+  },
+  {
+   "source": "/deep-sea-hydrothermal-vents/",
+   "target": "https://en.wikipedia.org/wiki/Deep-sea_community",
+   "kind": "cites"
+  },
+  {
+   "source": "/deep-sea-hydrothermal-vents/",
+   "target": "https://en.wikipedia.org/wiki/Endeavour_Hydrothermal_Vents",
+   "kind": "cites"
+  },
+  {
+   "source": "/deep-sea-hydrothermal-vents/",
+   "target": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
+   "kind": "cites"
+  },
+  {
+   "source": "/deep-sea-hydrothermal-vents/",
+   "target": "https://en.wikipedia.org/wiki/Endeavour_Hydrothermal_Vents",
+   "kind": "cites"
+  },
+  {
+   "source": "/deep-sea-hydrothermal-vents/",
+   "target": "https://en.wikipedia.org/wiki/Deep_biosphere",
+   "kind": "cites"
+  },
+  {
+   "source": "/deep-sea-hydrothermal-vents/",
+   "target": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
+   "kind": "cites"
+  },
+  {
+   "source": "/deep-sea-hydrothermal-vents/",
+   "target": "https://openalex.org/W2006048429",
+   "kind": "cites"
+  },
+  {
+   "source": "/deep-sea-hydrothermal-vents/",
+   "target": "https://en.wikipedia.org/wiki/Hydrothermal_vent_microbial_communities",
+   "kind": "cites"
+  },
+  {
+   "source": "/deep-sea-hydrothermal-vents/",
+   "target": "https://doi.org/10.1186/s12915-020-00921-1",
+   "kind": "cites"
+  },
+  {
+   "source": "/deep-sea-hydrothermal-vents/",
+   "target": "https://doi.org/10.1186/s12915-021-01067-4",
+   "kind": "cites"
+  },
+  {
+   "source": "/deep-sea-hydrothermal-vents/",
+   "target": "https://openalex.org/W1975759924",
+   "kind": "cites"
+  },
+  {
+   "source": "/deep-sea-hydrothermal-vents/",
+   "target": "https://en.wikipedia.org/wiki/Endeavour_Hydrothermal_Vents",
+   "kind": "cites"
+  },
+  {
    "source": "/why-vent-species-differ-across-oceans/",
    "target": "/deep-sea-hydrothermal-vents/",
    "kind": "links_to"
@@ -71,6 +451,246 @@
    "source": "/why-vent-species-differ-across-oceans/",
    "target": "/why-black-and-white-smokers-build/",
    "kind": "links_to"
+  },
+  {
+   "source": "/why-vent-species-differ-across-oceans/",
+   "target": "https://doi.org/10.5670/oceanog.2007.78",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-vent-species-differ-across-oceans/",
+   "target": "https://doi.org/10.5670/oceanog.2007.78",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-vent-species-differ-across-oceans/",
+   "target": "https://doi.org/10.1016/b978-0-12-409548-9.04145-2",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-vent-species-differ-across-oceans/",
+   "target": "https://doi.org/10.1016/b978-0-12-409548-9.04145-2",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-vent-species-differ-across-oceans/",
+   "target": "https://doi.org/10.1006/rwos.2001.0102",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-vent-species-differ-across-oceans/",
+   "target": "https://doi.org/10.5670/oceanog.2007.78",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-vent-species-differ-across-oceans/",
+   "target": "https://doi.org/10.5670/oceanog.2007.78",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-vent-species-differ-across-oceans/",
+   "target": "https://en.wikipedia.org/wiki/Cold_seep",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-vent-species-differ-across-oceans/",
+   "target": "https://doi.org/10.5670/oceanog.2007.78",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-vent-species-differ-across-oceans/",
+   "target": "https://doi.org/10.5670/oceanog.2007.78",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-vent-species-differ-across-oceans/",
+   "target": "https://doi.org/10.5670/oceanog.2007.78",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-vent-species-differ-across-oceans/",
+   "target": "https://doi.org/10.5670/oceanog.2007.78",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-vent-species-differ-across-oceans/",
+   "target": "https://en.wikipedia.org/wiki/Cold_seep",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-vent-species-differ-across-oceans/",
+   "target": "https://doi.org/10.64898/2026.05.12.724634",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-vent-species-differ-across-oceans/",
+   "target": "https://doi.org/10.1128/msystems.00068-21",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-vent-species-differ-across-oceans/",
+   "target": "https://en.wikipedia.org/wiki/Marine_prokaryotes",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-vent-species-differ-across-oceans/",
+   "target": "https://en.wikipedia.org/wiki/Marine_microorganisms",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-vent-species-differ-across-oceans/",
+   "target": "https://doi.org/10.5670/oceanog.2007.78",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-vent-species-differ-across-oceans/",
+   "target": "https://en.wikipedia.org/wiki/Geobiology",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-vent-species-differ-across-oceans/",
+   "target": "https://doi.org/10.5670/oceanog.2007.78",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-vent-species-differ-across-oceans/",
+   "target": "https://doi.org/10.5670/oceanog.2007.78",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-vent-species-differ-across-oceans/",
+   "target": "https://doi.org/10.5670/oceanog.2007.78",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-vent-species-differ-across-oceans/",
+   "target": "https://doi.org/10.5670/oceanog.2007.78",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-vent-species-differ-across-oceans/",
+   "target": "https://en.wikipedia.org/wiki/Cold_seep",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-vent-species-differ-across-oceans/",
+   "target": "https://en.wikipedia.org/wiki/Geobiology",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-vent-species-differ-across-oceans/",
+   "target": "https://doi.org/10.64898/2026.05.12.724634",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-vent-species-differ-across-oceans/",
+   "target": "https://doi.org/10.1128/msystems.00068-21",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-vent-species-differ-across-oceans/",
+   "target": "https://doi.org/10.64898/2026.05.12.724634",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-vent-species-differ-across-oceans/",
+   "target": "https://doi.org/10.1128/msystems.00068-21",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-vent-species-differ-across-oceans/",
+   "target": "https://doi.org/10.5670/oceanog.2007.78",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-vent-species-differ-across-oceans/",
+   "target": "https://doi.org/10.1016/b978-0-12-409548-9.04145-2",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-vent-species-differ-across-oceans/",
+   "target": "https://doi.org/10.5670/oceanog.2007.78",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-vent-species-differ-across-oceans/",
+   "target": "https://doi.org/10.5670/oceanog.2007.78",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-vent-species-differ-across-oceans/",
+   "target": "https://doi.org/10.64898/2026.05.12.724634",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-vent-species-differ-across-oceans/",
+   "target": "https://doi.org/10.1128/msystems.00068-21",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-vent-species-differ-across-oceans/",
+   "target": "https://doi.org/10.5670/oceanog.2007.78",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-vent-species-differ-across-oceans/",
+   "target": "https://doi.org/10.5670/oceanog.2007.78",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-vent-species-differ-across-oceans/",
+   "target": "https://doi.org/10.1016/b978-0-12-409548-9.04145-2",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-vent-species-differ-across-oceans/",
+   "target": "https://doi.org/10.5670/oceanog.2007.78",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-vent-species-differ-across-oceans/",
+   "target": "https://doi.org/10.5670/oceanog.2007.78",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-vent-species-differ-across-oceans/",
+   "target": "https://doi.org/10.1016/b978-0-12-409548-9.04145-2",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-vent-species-differ-across-oceans/",
+   "target": "https://doi.org/10.1006/rwos.2001.0102",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-vent-species-differ-across-oceans/",
+   "target": "https://en.wikipedia.org/wiki/Cold_seep",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-vent-species-differ-across-oceans/",
+   "target": "https://en.wikipedia.org/wiki/Marine_prokaryotes",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-vent-species-differ-across-oceans/",
+   "target": "https://en.wikipedia.org/wiki/Marine_microorganisms",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-vent-species-differ-across-oceans/",
+   "target": "https://en.wikipedia.org/wiki/Geobiology",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-vent-species-differ-across-oceans/",
+   "target": "https://doi.org/10.64898/2026.05.12.724634",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-vent-species-differ-across-oceans/",
+   "target": "https://doi.org/10.1128/msystems.00068-21",
+   "kind": "cites"
   },
   {
    "source": "/how-tubeworms-clams-and-yeti-crabs-live/",
@@ -93,6 +713,276 @@
    "kind": "links_to"
   },
   {
+   "source": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "target": "https://en.wikipedia.org/wiki/Marine_microbial_symbiosis",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "target": "https://en.wikipedia.org/wiki/Marine_microbiome",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "target": "https://en.wikipedia.org/wiki/Riftia",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "target": "https://en.wikipedia.org/wiki/Marine_microbial_symbiosis",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "target": "https://en.wikipedia.org/wiki/Marine_microorganisms",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "target": "https://en.wikipedia.org/wiki/Marine_microbial_symbiosis",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "target": "https://en.wikipedia.org/wiki/Marine_microbiome",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "target": "https://en.wikipedia.org/wiki/Marine_protists",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "target": "https://en.wikipedia.org/wiki/Marine_biogeochemical_cycles",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "target": "https://en.wikipedia.org/wiki/Marine_microbial_symbiosis",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "target": "https://en.wikipedia.org/wiki/Marine_microbiome",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "target": "https://en.wikipedia.org/wiki/Marine_biogeochemical_cycles",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "target": "https://en.wikipedia.org/wiki/Riftia",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "target": "https://en.wikipedia.org/wiki/Riftia",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "target": "https://en.wikipedia.org/wiki/Riftia",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "target": "https://en.wikipedia.org/wiki/Riftia",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "target": "https://en.wikipedia.org/wiki/Riftia",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "target": "https://en.wikipedia.org/wiki/Marine_microbial_symbiosis",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "target": "https://en.wikipedia.org/wiki/Marine_microbial_symbiosis",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "target": "https://en.wikipedia.org/wiki/Marine_microbial_symbiosis",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "target": "https://en.wikipedia.org/wiki/Marine_microbial_symbiosis",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "target": "https://en.wikipedia.org/wiki/Marine_microbial_symbiosis",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "target": "https://en.wikipedia.org/wiki/Marine_microbial_symbiosis",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "target": "https://en.wikipedia.org/wiki/Marine_microbial_symbiosis",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "target": "https://en.wikipedia.org/wiki/Marine_microbial_symbiosis",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "target": "https://en.wikipedia.org/wiki/Marine_microbial_symbiosis",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "target": "https://en.wikipedia.org/wiki/Marine_protists",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "target": "https://en.wikipedia.org/wiki/Marine_microbial_symbiosis",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "target": "https://en.wikipedia.org/wiki/Marine_protists",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "target": "https://en.wikipedia.org/wiki/Cold_seep",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "target": "https://en.wikipedia.org/wiki/Cold_seep",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "target": "https://en.wikipedia.org/wiki/Cold_seep",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "target": "https://en.wikipedia.org/wiki/Riftia",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "target": "https://en.wikipedia.org/wiki/Marine_microorganisms",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "target": "https://en.wikipedia.org/wiki/Cold_seep",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "target": "https://en.wikipedia.org/wiki/Marine_microorganisms",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "target": "https://en.wikipedia.org/wiki/Marine_microbial_symbiosis",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "target": "https://en.wikipedia.org/wiki/Marine_biogeochemical_cycles",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "target": "https://en.wikipedia.org/wiki/Riftia",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "target": "https://en.wikipedia.org/wiki/Marine_microbial_symbiosis",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "target": "https://en.wikipedia.org/wiki/Riftia",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "target": "https://en.wikipedia.org/wiki/Marine_microbial_symbiosis",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "target": "https://en.wikipedia.org/wiki/Marine_microbial_symbiosis",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "target": "https://en.wikipedia.org/wiki/Riftia",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "target": "https://en.wikipedia.org/wiki/Marine_microbial_symbiosis",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "target": "https://en.wikipedia.org/wiki/Marine_microbiome",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "target": "https://en.wikipedia.org/wiki/Marine_protists",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "target": "https://en.wikipedia.org/wiki/Cold_seep",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "target": "https://en.wikipedia.org/wiki/Riftia",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "target": "https://en.wikipedia.org/wiki/Marine_microbial_symbiosis",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "target": "https://en.wikipedia.org/wiki/Marine_microorganisms",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "target": "https://en.wikipedia.org/wiki/Marine_microbiome",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "target": "https://en.wikipedia.org/wiki/Marine_protists",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-tubeworms-clams-and-yeti-crabs-live/",
+   "target": "https://en.wikipedia.org/wiki/Cold_seep",
+   "kind": "cites"
+  },
+  {
    "source": "/why-black-and-white-smokers-build/",
    "target": "/deep-sea-hydrothermal-vents/",
    "kind": "links_to"
@@ -113,6 +1003,226 @@
    "kind": "links_to"
   },
   {
+   "source": "/why-black-and-white-smokers-build/",
+   "target": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-black-and-white-smokers-build/",
+   "target": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-black-and-white-smokers-build/",
+   "target": "https://en.wikipedia.org/wiki/Hydrogen_sulfide_chemosynthesis",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-black-and-white-smokers-build/",
+   "target": "https://en.wikipedia.org/wiki/Hydrothermal_vent_microbial_communities",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-black-and-white-smokers-build/",
+   "target": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-black-and-white-smokers-build/",
+   "target": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-black-and-white-smokers-build/",
+   "target": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-black-and-white-smokers-build/",
+   "target": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-black-and-white-smokers-build/",
+   "target": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-black-and-white-smokers-build/",
+   "target": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-black-and-white-smokers-build/",
+   "target": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-black-and-white-smokers-build/",
+   "target": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-black-and-white-smokers-build/",
+   "target": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-black-and-white-smokers-build/",
+   "target": "https://en.wikipedia.org/wiki/Seabed",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-black-and-white-smokers-build/",
+   "target": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-black-and-white-smokers-build/",
+   "target": "https://openalex.org/W2006048429",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-black-and-white-smokers-build/",
+   "target": "https://en.wikipedia.org/wiki/Deep_biosphere",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-black-and-white-smokers-build/",
+   "target": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-black-and-white-smokers-build/",
+   "target": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-black-and-white-smokers-build/",
+   "target": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-black-and-white-smokers-build/",
+   "target": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-black-and-white-smokers-build/",
+   "target": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-black-and-white-smokers-build/",
+   "target": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-black-and-white-smokers-build/",
+   "target": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-black-and-white-smokers-build/",
+   "target": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-black-and-white-smokers-build/",
+   "target": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-black-and-white-smokers-build/",
+   "target": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-black-and-white-smokers-build/",
+   "target": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-black-and-white-smokers-build/",
+   "target": "https://openalex.org/W2006048429",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-black-and-white-smokers-build/",
+   "target": "https://en.wikipedia.org/wiki/Hydrothermal_vent_microbial_communities",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-black-and-white-smokers-build/",
+   "target": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-black-and-white-smokers-build/",
+   "target": "https://openalex.org/W2006048429",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-black-and-white-smokers-build/",
+   "target": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-black-and-white-smokers-build/",
+   "target": "https://openalex.org/W2006048429",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-black-and-white-smokers-build/",
+   "target": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-black-and-white-smokers-build/",
+   "target": "https://openalex.org/W2006048429",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-black-and-white-smokers-build/",
+   "target": "https://en.wikipedia.org/wiki/Hydrothermal_vent_microbial_communities",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-black-and-white-smokers-build/",
+   "target": "https://openalex.org/W2006048429",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-black-and-white-smokers-build/",
+   "target": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-black-and-white-smokers-build/",
+   "target": "https://en.wikipedia.org/wiki/Deep_biosphere",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-black-and-white-smokers-build/",
+   "target": "https://en.wikipedia.org/wiki/Endeavour_Hydrothermal_Vents",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-black-and-white-smokers-build/",
+   "target": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-black-and-white-smokers-build/",
+   "target": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-black-and-white-smokers-build/",
+   "target": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
+   "kind": "cites"
+  },
+  {
    "source": "/mining-and-protection/",
    "target": "/deep-sea-hydrothermal-vents/",
    "kind": "links_to"
@@ -131,6 +1241,296 @@
    "source": "/mining-and-protection/",
    "target": "/why-vent-species-differ-across-oceans/",
    "kind": "links_to"
+  },
+  {
+   "source": "/mining-and-protection/",
+   "target": "https://en.wikipedia.org/wiki/International_Seabed_Authority",
+   "kind": "cites"
+  },
+  {
+   "source": "/mining-and-protection/",
+   "target": "https://doi.org/10.66709/news-324837",
+   "kind": "cites"
+  },
+  {
+   "source": "/mining-and-protection/",
+   "target": "https://en.wikipedia.org/wiki/Deep_sea_mining",
+   "kind": "cites"
+  },
+  {
+   "source": "/mining-and-protection/",
+   "target": "https://en.wikipedia.org/wiki/Seabed_mining",
+   "kind": "cites"
+  },
+  {
+   "source": "/mining-and-protection/",
+   "target": "https://doi.org/10.67599/anr-21-bire-0003",
+   "kind": "cites"
+  },
+  {
+   "source": "/mining-and-protection/",
+   "target": "https://en.wikipedia.org/wiki/Deep_sea_mining",
+   "kind": "cites"
+  },
+  {
+   "source": "/mining-and-protection/",
+   "target": "https://en.wikipedia.org/wiki/Seabed_mining",
+   "kind": "cites"
+  },
+  {
+   "source": "/mining-and-protection/",
+   "target": "https://en.wikipedia.org/wiki/Deep_sea_mining",
+   "kind": "cites"
+  },
+  {
+   "source": "/mining-and-protection/",
+   "target": "https://en.wikipedia.org/wiki/Manganese_nodule",
+   "kind": "cites"
+  },
+  {
+   "source": "/mining-and-protection/",
+   "target": "https://en.wikipedia.org/wiki/Deep_sea_mining",
+   "kind": "cites"
+  },
+  {
+   "source": "/mining-and-protection/",
+   "target": "https://en.wikipedia.org/wiki/Seabed_mining",
+   "kind": "cites"
+  },
+  {
+   "source": "/mining-and-protection/",
+   "target": "https://en.wikipedia.org/wiki/Deep_sea_mining",
+   "kind": "cites"
+  },
+  {
+   "source": "/mining-and-protection/",
+   "target": "https://en.wikipedia.org/wiki/Seabed_mining",
+   "kind": "cites"
+  },
+  {
+   "source": "/mining-and-protection/",
+   "target": "https://doi.org/10.1016/j.aquatox.2017.10.004",
+   "kind": "cites"
+  },
+  {
+   "source": "/mining-and-protection/",
+   "target": "https://en.wikipedia.org/wiki/Deep_sea_mining",
+   "kind": "cites"
+  },
+  {
+   "source": "/mining-and-protection/",
+   "target": "https://en.wikipedia.org/wiki/Seabed_mining",
+   "kind": "cites"
+  },
+  {
+   "source": "/mining-and-protection/",
+   "target": "https://doi.org/10.67599/anr-21-bire-0003",
+   "kind": "cites"
+  },
+  {
+   "source": "/mining-and-protection/",
+   "target": "https://en.wikipedia.org/wiki/Deep_sea_mining",
+   "kind": "cites"
+  },
+  {
+   "source": "/mining-and-protection/",
+   "target": "https://doi.org/10.67599/anr-21-bire-0003",
+   "kind": "cites"
+  },
+  {
+   "source": "/mining-and-protection/",
+   "target": "https://en.wikipedia.org/wiki/International_Seabed_Authority",
+   "kind": "cites"
+  },
+  {
+   "source": "/mining-and-protection/",
+   "target": "https://en.wikipedia.org/wiki/International_Seabed_Authority",
+   "kind": "cites"
+  },
+  {
+   "source": "/mining-and-protection/",
+   "target": "https://doi.org/10.66709/news-324837",
+   "kind": "cites"
+  },
+  {
+   "source": "/mining-and-protection/",
+   "target": "https://doi.org/10.66709/news-324837",
+   "kind": "cites"
+  },
+  {
+   "source": "/mining-and-protection/",
+   "target": "https://en.wikipedia.org/wiki/International_Seabed_Authority",
+   "kind": "cites"
+  },
+  {
+   "source": "/mining-and-protection/",
+   "target": "https://en.wikipedia.org/wiki/Nautilus_Minerals",
+   "kind": "cites"
+  },
+  {
+   "source": "/mining-and-protection/",
+   "target": "https://en.wikipedia.org/wiki/Nautilus_Minerals",
+   "kind": "cites"
+  },
+  {
+   "source": "/mining-and-protection/",
+   "target": "https://en.wikipedia.org/wiki/Remotely_operated_underwater_vehicle",
+   "kind": "cites"
+  },
+  {
+   "source": "/mining-and-protection/",
+   "target": "https://doi.org/10.66709/news-290371",
+   "kind": "cites"
+  },
+  {
+   "source": "/mining-and-protection/",
+   "target": "https://en.wikipedia.org/wiki/Greenpeace",
+   "kind": "cites"
+  },
+  {
+   "source": "/mining-and-protection/",
+   "target": "https://en.wikipedia.org/wiki/Deep_sea_mining",
+   "kind": "cites"
+  },
+  {
+   "source": "/mining-and-protection/",
+   "target": "https://doi.org/10.67599/anr-21-bire-0003",
+   "kind": "cites"
+  },
+  {
+   "source": "/mining-and-protection/",
+   "target": "https://en.wikipedia.org/wiki/International_Seabed_Authority",
+   "kind": "cites"
+  },
+  {
+   "source": "/mining-and-protection/",
+   "target": "https://doi.org/10.66709/news-324837",
+   "kind": "cites"
+  },
+  {
+   "source": "/mining-and-protection/",
+   "target": "https://en.wikipedia.org/wiki/Deep_sea_mining",
+   "kind": "cites"
+  },
+  {
+   "source": "/mining-and-protection/",
+   "target": "https://doi.org/10.67599/anr-21-bire-0003",
+   "kind": "cites"
+  },
+  {
+   "source": "/mining-and-protection/",
+   "target": "https://en.wikipedia.org/wiki/Deep_sea_mining",
+   "kind": "cites"
+  },
+  {
+   "source": "/mining-and-protection/",
+   "target": "https://en.wikipedia.org/wiki/Seabed_mining",
+   "kind": "cites"
+  },
+  {
+   "source": "/mining-and-protection/",
+   "target": "https://doi.org/10.1016/j.aquatox.2017.10.004",
+   "kind": "cites"
+  },
+  {
+   "source": "/mining-and-protection/",
+   "target": "https://doi.org/10.2307/j.ctv1zm2v35.5",
+   "kind": "cites"
+  },
+  {
+   "source": "/mining-and-protection/",
+   "target": "https://doi.org/10.1515/9780691239477-003",
+   "kind": "cites"
+  },
+  {
+   "source": "/mining-and-protection/",
+   "target": "https://en.wikipedia.org/wiki/Deep_sea_mining",
+   "kind": "cites"
+  },
+  {
+   "source": "/mining-and-protection/",
+   "target": "https://doi.org/10.67599/anr-21-bire-0003",
+   "kind": "cites"
+  },
+  {
+   "source": "/mining-and-protection/",
+   "target": "https://en.wikipedia.org/wiki/International_Seabed_Authority",
+   "kind": "cites"
+  },
+  {
+   "source": "/mining-and-protection/",
+   "target": "https://doi.org/10.66709/news-324837",
+   "kind": "cites"
+  },
+  {
+   "source": "/mining-and-protection/",
+   "target": "https://en.wikipedia.org/wiki/Deep_sea_mining",
+   "kind": "cites"
+  },
+  {
+   "source": "/mining-and-protection/",
+   "target": "https://en.wikipedia.org/wiki/Seabed_mining",
+   "kind": "cites"
+  },
+  {
+   "source": "/mining-and-protection/",
+   "target": "https://en.wikipedia.org/wiki/International_Seabed_Authority",
+   "kind": "cites"
+  },
+  {
+   "source": "/mining-and-protection/",
+   "target": "https://doi.org/10.66709/news-324837",
+   "kind": "cites"
+  },
+  {
+   "source": "/mining-and-protection/",
+   "target": "https://en.wikipedia.org/wiki/International_Seabed_Authority",
+   "kind": "cites"
+  },
+  {
+   "source": "/mining-and-protection/",
+   "target": "https://doi.org/10.66709/news-324837",
+   "kind": "cites"
+  },
+  {
+   "source": "/mining-and-protection/",
+   "target": "https://doi.org/10.67599/anr-21-bire-0003",
+   "kind": "cites"
+  },
+  {
+   "source": "/mining-and-protection/",
+   "target": "https://en.wikipedia.org/wiki/International_Seabed_Authority",
+   "kind": "cites"
+  },
+  {
+   "source": "/mining-and-protection/",
+   "target": "https://en.wikipedia.org/wiki/Deep_sea_mining",
+   "kind": "cites"
+  },
+  {
+   "source": "/mining-and-protection/",
+   "target": "https://en.wikipedia.org/wiki/Seabed_mining",
+   "kind": "cites"
+  },
+  {
+   "source": "/mining-and-protection/",
+   "target": "https://en.wikipedia.org/wiki/Nautilus_Minerals",
+   "kind": "cites"
+  },
+  {
+   "source": "/mining-and-protection/",
+   "target": "https://en.wikipedia.org/wiki/Manganese_nodule",
+   "kind": "cites"
+  },
+  {
+   "source": "/mining-and-protection/",
+   "target": "https://doi.org/10.67599/anr-21-bire-0003",
+   "kind": "cites"
+  },
+  {
+   "source": "/mining-and-protection/",
+   "target": "https://doi.org/10.1016/j.aquatox.2017.10.004",
+   "kind": "cites"
   }
  ]
 }

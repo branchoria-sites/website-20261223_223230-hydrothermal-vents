@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-23T22:27:54.723009Z",
+  "generated_at_utc": "2026-12-25T21:03:39.443566Z",
   "report_schema_version": 1,
   "summary": {
     "total_pages_with_permalink": 6,
@@ -261,7 +261,7 @@
       },
       {
         "from": "Deep-sea_hydrothermal_vents_and_ch_cfb13d",
-        "to": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_biogeography_evolution_c40cc8",
+        "to": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_mining_conservation_a924f1",
         "type": "inline_internal"
       },
       {
@@ -271,17 +271,17 @@
       },
       {
         "from": "Deep-sea_hydrothermal_vents_and_ch_cfb13d",
-        "to": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_mining_conservation_a924f1",
-        "type": "inline_internal"
-      },
-      {
-        "from": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_chimneys_smokers_d0e284",
-        "to": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_mining_conservation_a924f1",
+        "to": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_biogeography_evolution_c40cc8",
         "type": "inline_internal"
       },
       {
         "from": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_chimneys_smokers_d0e284",
         "to": "Deep-sea_hydrothermal_vents_and_ch_cfb13d",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_chimneys_smokers_d0e284",
+        "to": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_mining_conservation_a924f1",
         "type": "inline_internal"
       },
       {
@@ -296,12 +296,12 @@
       },
       {
         "from": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_biogeography_evolution_c40cc8",
-        "to": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_chimneys_smokers_d0e284",
+        "to": "Deep-sea_hydrothermal_vents_and_ch_cfb13d",
         "type": "inline_internal"
       },
       {
         "from": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_biogeography_evolution_c40cc8",
-        "to": "Deep-sea_hydrothermal_vents_and_ch_cfb13d",
+        "to": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_chimneys_smokers_d0e284",
         "type": "inline_internal"
       },
       {
@@ -391,6 +391,11 @@
       },
       {
         "from": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_mining_conservation_a924f1",
+        "to": "Deep-sea_hydrothermal_vents_and_ch_cfb13d",
+        "type": "related_report"
+      },
+      {
+        "from": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_mining_conservation_a924f1",
         "to": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_biogeography_evolution_c40cc8",
         "type": "related_report"
       },
@@ -406,27 +411,17 @@
       },
       {
         "from": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_mining_conservation_a924f1",
-        "to": "Deep-sea_hydrothermal_vents_and_ch_cfb13d",
-        "type": "related_report"
-      },
-      {
-        "from": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_mining_conservation_a924f1",
         "to": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_index",
         "type": "related_report"
       },
       {
         "from": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_biogeography_evolution_c40cc8",
-        "to": "Deep-sea_hydrothermal_vents_and_ch_cfb13d",
+        "to": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_chimneys_smokers_d0e284",
         "type": "related_report"
       },
       {
         "from": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_biogeography_evolution_c40cc8",
         "to": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_chemosynthesis_symbiosis_59b636",
-        "type": "related_report"
-      },
-      {
-        "from": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_biogeography_evolution_c40cc8",
-        "to": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_chimneys_smokers_d0e284",
         "type": "related_report"
       },
       {
@@ -436,17 +431,22 @@
       },
       {
         "from": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_biogeography_evolution_c40cc8",
+        "to": "Deep-sea_hydrothermal_vents_and_ch_cfb13d",
+        "type": "related_report"
+      },
+      {
+        "from": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_biogeography_evolution_c40cc8",
         "to": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_index",
         "type": "related_report"
       },
       {
         "from": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_chemosynthesis_symbiosis_59b636",
-        "to": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_chimneys_smokers_d0e284",
+        "to": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_biogeography_evolution_c40cc8",
         "type": "related_report"
       },
       {
         "from": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_chemosynthesis_symbiosis_59b636",
-        "to": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_biogeography_evolution_c40cc8",
+        "to": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_chimneys_smokers_d0e284",
         "type": "related_report"
       },
       {
@@ -468,7 +468,7 @@
     "inline_edge_samples": [
       {
         "from": "Deep-sea_hydrothermal_vents_and_ch_cfb13d",
-        "to": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_biogeography_evolution_c40cc8",
+        "to": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_mining_conservation_a924f1",
         "type": "inline_internal"
       },
       {
@@ -478,17 +478,17 @@
       },
       {
         "from": "Deep-sea_hydrothermal_vents_and_ch_cfb13d",
-        "to": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_mining_conservation_a924f1",
-        "type": "inline_internal"
-      },
-      {
-        "from": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_chimneys_smokers_d0e284",
-        "to": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_mining_conservation_a924f1",
+        "to": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_biogeography_evolution_c40cc8",
         "type": "inline_internal"
       },
       {
         "from": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_chimneys_smokers_d0e284",
         "to": "Deep-sea_hydrothermal_vents_and_ch_cfb13d",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_chimneys_smokers_d0e284",
+        "to": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_mining_conservation_a924f1",
         "type": "inline_internal"
       },
       {
@@ -503,12 +503,12 @@
       },
       {
         "from": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_biogeography_evolution_c40cc8",
-        "to": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_chimneys_smokers_d0e284",
+        "to": "Deep-sea_hydrothermal_vents_and_ch_cfb13d",
         "type": "inline_internal"
       },
       {
         "from": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_biogeography_evolution_c40cc8",
-        "to": "Deep-sea_hydrothermal_vents_and_ch_cfb13d",
+        "to": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_chimneys_smokers_d0e284",
         "type": "inline_internal"
       },
       {
@@ -610,6 +610,12 @@
       },
       {
         "from": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_mining_conservation_a924f1",
+        "to": "Deep-sea_hydrothermal_vents_and_ch_cfb13d",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_mining_conservation_a924f1",
         "to": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_biogeography_evolution_c40cc8",
         "type": "related_report",
         "cross_root": false
@@ -628,31 +634,19 @@
       },
       {
         "from": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_mining_conservation_a924f1",
-        "to": "Deep-sea_hydrothermal_vents_and_ch_cfb13d",
-        "type": "related_report",
-        "cross_root": false
-      },
-      {
-        "from": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_mining_conservation_a924f1",
         "to": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_index",
         "type": "related_report",
         "cross_root": false
       },
       {
         "from": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_biogeography_evolution_c40cc8",
-        "to": "Deep-sea_hydrothermal_vents_and_ch_cfb13d",
+        "to": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_chimneys_smokers_d0e284",
         "type": "related_report",
         "cross_root": false
       },
       {
         "from": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_biogeography_evolution_c40cc8",
         "to": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_chemosynthesis_symbiosis_59b636",
-        "type": "related_report",
-        "cross_root": false
-      },
-      {
-        "from": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_biogeography_evolution_c40cc8",
-        "to": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_chimneys_smokers_d0e284",
         "type": "related_report",
         "cross_root": false
       },
@@ -664,19 +658,25 @@
       },
       {
         "from": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_biogeography_evolution_c40cc8",
+        "to": "Deep-sea_hydrothermal_vents_and_ch_cfb13d",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_biogeography_evolution_c40cc8",
         "to": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_index",
         "type": "related_report",
         "cross_root": false
       },
       {
         "from": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_chemosynthesis_symbiosis_59b636",
-        "to": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_chimneys_smokers_d0e284",
+        "to": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_biogeography_evolution_c40cc8",
         "type": "related_report",
         "cross_root": false
       },
       {
         "from": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_chemosynthesis_symbiosis_59b636",
-        "to": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_biogeography_evolution_c40cc8",
+        "to": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_chimneys_smokers_d0e284",
         "type": "related_report",
         "cross_root": false
       },

@@ -15,6 +15,8 @@
     id="top"
     class="profile-{{ site.visual_profile | default: 'atlas' }} layout-{{ site.layout_archetype | default: 'atlas' | replace: '_', '-' }} motif-{{ site.visual_motif | default: 'orbital' }} {% if is_home %}page-home{% elsif is_search_page %}page-search{% elsif is_tool_page %}page-tool{% else %}page-article{% endif %}"
     data-site-baseurl="{{ site.baseurl | default: '' | escape }}"
+    data-archetype="{{ page.archetype | default: 'generic' | escape }}"
+    data-page-role="{{ page.page_role | default: '' | escape }}"
     data-ui-bundle-version="{{ site.ui_bundle_version | default: '1' | escape }}"
     data-ui-contents="{{ ui.contents | default: 'Contents' | escape }}"
     data-ui-jump="{{ ui.jump | default: 'Jump' | escape }}"
@@ -90,12 +92,14 @@
             <div class="appearance-control" data-appearance-control>
               <button class="appearance-toggle" type="button" data-appearance-button aria-expanded="false" aria-controls="appearance-panel" aria-label="{{ ui.show_appearance_settings | default: 'Show appearance settings' | escape }}" title="{{ ui.show_appearance_settings | default: 'Show appearance settings' | escape }}">
                 <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                  <circle cx="8" cy="12" r="3"></circle>
-                  <circle cx="16" cy="12" r="3"></circle>
-                  <path d="M11 12h2"></path>
-                  <path d="M2.5 11.8H5"></path>
-                  <path d="M19 11.8h2.5"></path>
+                  <path d="M4 7h8"></path>
+                  <path d="M16 7h4"></path>
+                  <circle cx="14" cy="7" r="2"></circle>
+                  <path d="M4 17h4"></path>
+                  <path d="M12 17h8"></path>
+                  <circle cx="10" cy="17" r="2"></circle>
                 </svg>
+                <span class="appearance-toggle-label">{{ ui.appearance | default: 'Appearance' }}</span>
               </button>
               <div class="appearance-toast" data-appearance-toast hidden>{{ ui.appearance_menu_moved_here | default: 'The appearance menu has moved here.' }}</div>
               <section class="appearance-panel" id="appearance-panel" data-appearance-panel hidden>
@@ -294,8 +298,18 @@
               }
             </script>
             {% endif %}
+            {% comment %} CLS: hero highlights must be in the server-rendered
+               hero, never appended after first paint by page-article.js. Prefer
+               the planned sections; when a page has none (trust/policy pages,
+               generated articles without a plan), fall back to the same
+               page.toc_items outline the page-tools rail already renders so the
+               first painted hero is already its final height. {% endcomment %}
             {% assign hero_has_highlights = false %}
+            {% assign hero_highlights_are_planned = false %}
             {% if page.planned_sections and page.planned_sections.size > 0 %}
+            {% assign hero_has_highlights = true %}
+            {% assign hero_highlights_are_planned = true %}
+            {% elsif page.toc_items and page.toc_items.size > 0 %}
             {% assign hero_has_highlights = true %}
             {% endif %}
             {% assign article_hero_is_compact = false %}
@@ -351,9 +365,15 @@
                       scrolls; a scrollable region must be keyboard-reachable (axe
                       scrollable-region-focusable).{% endcomment %}
                     <ul class="article-hero-highlights-list" tabindex="0">
+                      {% if hero_highlights_are_planned %}
                       {% for item in page.planned_sections limit: 3 %}
                       <li>{{ item | escape }}</li>
                       {% endfor %}
+                      {% else %}
+                      {% for item in page.toc_items limit: 3 %}
+                      <li>{{ item.text | escape }}</li>
+                      {% endfor %}
+                      {% endif %}
                     </ul>
                   </section>
                   {% endif %}
@@ -375,7 +395,37 @@
               </div>
             </header>
             {% endunless %}
-            <details class="mobile-page-tools" id="mobile-page-tools" data-mobile-page-tools{% unless page.toc_items.size > 0 %} hidden{% endunless %}>
+            {% comment %} CLS: page-article.js switches the outline to its final
+               flat-card layout and toggles the bulk-action buttons once it
+               runs. Compute the same state here so the server-rendered outline
+               is already at its final height on first paint (the deferred
+               script only binds behaviour, it does not resize the rail).
+               The level is stringified because YAML may hand Liquid either an
+               integer or a string for `level`. {% endcomment %}
+            {% assign toc_has_items = false %}
+            {% if page.toc_items and page.toc_items.size > 0 %}
+            {% assign toc_has_items = true %}
+            {% endif %}
+            {% assign toc_has_nested = false %}
+            {% for toc_item in page.toc_items %}
+              {% assign toc_level_text = toc_item.level | append: '' %}
+              {% if toc_level_text == '3' or toc_level_text == '4' %}
+                {% assign toc_has_nested = true %}
+              {% endif %}
+            {% endfor %}
+            {% assign show_toc_top_actions = false %}
+            {% if toc_has_nested and page.toc_items.size > 10 %}
+            {% assign show_toc_top_actions = true %}
+            {% endif %}
+            {% assign toc_nav_class = 'page-toc' %}
+            {% assign toc_mobile_nav_class = 'page-toc mobile-page-toc' %}
+            {% assign toc_mode_attr = '' %}
+            {% if toc_has_items %}
+            {% assign toc_nav_class = 'page-toc page-toc-flat' %}
+            {% assign toc_mobile_nav_class = 'page-toc mobile-page-toc page-toc-flat' %}
+            {% assign toc_mode_attr = 'data-page-toc-mode="flat"' %}
+            {% endif %}
+            <details class="mobile-page-tools" id="mobile-page-tools" data-mobile-page-tools{% unless toc_has_items %} hidden{% endunless %}>
               <summary class="mobile-page-tools-summary">
                 <span class="mobile-page-tools-title">{{ ui.page_outline | default: 'Page outline' }}</span>
                 <span class="mobile-page-tools-hint">{{ ui.jump_by_section | default: 'Jump by section' }}</span>
@@ -386,11 +436,11 @@
                   <button class="sidebar-tree-btn page-tools-close" type="button" data-mobile-page-tools-close aria-label="{{ ui.close_page_outline_panel | default: 'Close page outline panel' | escape }}">{{ ui.close | default: 'Close' }}</button>
                 </div>
                 <div class="page-tools-shell">
-                  <div class="page-toc-actions page-toc-actions-top mobile-page-toc-actions" data-page-toc-actions-top{% unless page.toc_items.size > 0 %} hidden{% endunless %}>
+                  <div class="page-toc-actions page-toc-actions-top mobile-page-toc-actions" data-page-toc-actions-top{% unless show_toc_top_actions %} hidden{% endunless %}>
                     <button class="sidebar-tree-btn" type="button" data-page-toc-expand-all>{{ ui.expand_all | default: 'Expand all' }}</button>
                     <button class="sidebar-tree-btn" type="button" data-page-toc-collapse-all>{{ ui.collapse_all | default: 'Collapse all' }}</button>
                   </div>
-                  <nav class="page-toc mobile-page-toc" data-mobile-page-toc aria-label="{{ ui.on_this_page | default: 'On this page' | escape }}">{% for toc_item in page.toc_items %}{% if forloop.first %}
+                  <nav class="{{ toc_mobile_nav_class }}" data-mobile-page-toc {{ toc_mode_attr }} aria-label="{{ ui.on_this_page | default: 'On this page' | escape }}">{% for toc_item in page.toc_items %}{% if forloop.first %}
                     <ul>{% endif %}
                       <li class="page-toc-item toc-depth-{{ toc_item.level }}">
                         <div class="page-toc-row">
@@ -404,7 +454,7 @@
                       </li>
                     {% endfor %}{% if page.toc_items.size > 0 %}</ul>{% endif %}
                   </nav>
-                  <div class="page-toc-actions mobile-page-toc-actions">
+                  <div class="page-toc-actions mobile-page-toc-actions"{% unless toc_has_nested %} hidden{% endunless %}>
                     <button class="sidebar-tree-btn" type="button" data-page-toc-expand-all>{{ ui.expand_all | default: 'Expand all' }}</button>
                     <button class="sidebar-tree-btn" type="button" data-page-toc-collapse-all>{{ ui.collapse_all | default: 'Collapse all' }}</button>
                   </div>
@@ -442,6 +492,8 @@
               3_website_generator/test_stage3_link_rel_attribute_order_census.py.
               {%- endcomment -%}
               {%- assign __affiliate_rel_content = content | replace: '<a href="https://www.amazon.com', '<a rel="sponsored nofollow noopener" href="https://www.amazon.com' | replace: '<a href="https://www.amazon.co.uk', '<a rel="sponsored nofollow noopener" href="https://www.amazon.co.uk' | replace: '<a href="https://www.ebay.com', '<a rel="sponsored nofollow noopener" href="https://www.ebay.com' | replace: '<a href="https://www.ebay.co.uk', '<a rel="sponsored nofollow noopener" href="https://www.ebay.co.uk'-%}
+              {% include archetype-components.html %}
+              {% include decision-components.html %}
               {{ __affiliate_rel_content }}
               {%- include video-media.html %}
               {% if is_home %}
@@ -587,11 +639,11 @@
                 <button class="sidebar-tree-btn sidebar-hide-btn page-tools-close" type="button" data-sidebar-hide="left" aria-label="{{ ui.close_page_outline_panel | default: 'Close page outline panel' | escape }}">{{ ui.close | default: 'Close' }}</button>
               </div>
               <div class="page-tools-shell">
-                <div class="page-toc-actions page-toc-actions-top" data-page-toc-actions-top{% unless page.toc_items.size > 0 %} hidden{% endunless %}>
+                <div class="page-toc-actions page-toc-actions-top" data-page-toc-actions-top{% unless show_toc_top_actions %} hidden{% endunless %}>
                   <button class="sidebar-tree-btn" type="button" data-page-toc-expand-all>{{ ui.expand_all | default: 'Expand all' }}</button>
                   <button class="sidebar-tree-btn" type="button" data-page-toc-collapse-all>{{ ui.collapse_all | default: 'Collapse all' }}</button>
                 </div>
-                <nav class="page-toc" data-page-toc aria-label="{{ ui.on_this_page | default: 'On this page' | escape }}">{% for toc_item in page.toc_items %}{% if forloop.first %}
+                <nav class="{{ toc_nav_class }}" data-page-toc {{ toc_mode_attr }} aria-label="{{ ui.on_this_page | default: 'On this page' | escape }}">{% for toc_item in page.toc_items %}{% if forloop.first %}
                   <ul>{% endif %}
                     <li class="page-toc-item toc-depth-{{ toc_item.level }}">
                       <div class="page-toc-row">
@@ -605,7 +657,7 @@
                     </li>
                   {% endfor %}{% if page.toc_items.size > 0 %}</ul>{% endif %}
                 </nav>
-                <div class="page-toc-actions">
+                <div class="page-toc-actions"{% unless toc_has_nested %} hidden{% endunless %}>
                   <button class="sidebar-tree-btn" type="button" data-page-toc-expand-all>{{ ui.expand_all | default: 'Expand all' }}</button>
                   <button class="sidebar-tree-btn" type="button" data-page-toc-collapse-all>{{ ui.collapse_all | default: 'Collapse all' }}</button>
                 </div>

@@ -932,7 +932,6 @@ a.citation-chip:focus-visible,
 .site-search-result:focus-visible {
   border-color: color-mix(in srgb, var(--card-border) 50%, var(--brand) 50%);
   background: color-mix(in srgb, var(--surface-alt) 82%, var(--brand) 18%);
-  outline: none;
 }
 
 .site-search-result-kicker {
@@ -1031,7 +1030,6 @@ a.citation-chip:focus-visible,
 .site-search-more-button:focus-visible {
   border-color: color-mix(in srgb, var(--brand) 50%, var(--surface-border));
   background: color-mix(in srgb, var(--brand) 10%, var(--surface));
-  outline: none;
 }
 
 .search-page {
@@ -1153,6 +1151,20 @@ body.page-home .home-mode-panel[data-home-mode-panel="vertical"],
   stroke-linecap: round;
   stroke-linejoin: round;
   stroke-width: 1.75;
+}
+
+.appearance-toggle {
+  width: auto;
+  min-width: 0;
+  padding: 0 0.72rem;
+  gap: 0.42rem;
+}
+
+.appearance-toggle-label {
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
 }
 
 .appearance-panel {
@@ -1738,6 +1750,16 @@ body.left-sidebar-collapsed.right-sidebar-collapsed {
   text-transform: lowercase;
 }
 
+/* Desktop: the mobile drawer header and its close buttons belong to the
+   collapsible mobile sidebar only. On desktop the section header alone
+   labels the rail, and the header dock controls restore a collapsed rail. */
+@media (min-width: 981px) {
+  .mobile-sidebar-header,
+  .sidebar-hide-btn {
+    display: none;
+  }
+}
+
 .sidebar-filter {
   width: 100%;
   border: 1px solid var(--card-border);
@@ -2037,6 +2059,10 @@ body.left-sidebar-collapsed.right-sidebar-collapsed {
   min-width: 0;
 }
 
+.article-content > * {
+  min-width: 0;
+}
+
 .article-breadcrumbs {
   display: flex;
   flex-wrap: wrap;
@@ -2324,6 +2350,9 @@ a.article-hero-stat:focus-visible {
 }
 
 .article-hero-highlights-list a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 24px;
   color: inherit;
   text-decoration: none;
   text-underline-offset: 0.2em;
@@ -2726,7 +2755,9 @@ body.page-article .page-tools,
   text-decoration: none;
   font-family: var(--font-heading-stack);
   font-weight: 700;
-  display: block;
+  display: flex;
+  align-items: center;
+  min-height: 24px;
 }
 
 .article-branch-section ul {
@@ -2746,7 +2777,11 @@ body.page-article .page-tools,
 .article-branch-section a {
   color: var(--text);
   text-decoration: none;
-  display: block;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 24px;
+  padding: 0.12rem 0;
 }
 
 .article-branch-more a {
@@ -2876,12 +2911,20 @@ body.page-article .appearance-control {
   margin-bottom: 0.58rem;
 }
 
-body.page-article .appearance-toggle,
 body.page-article .sidebar-dock-toggle {
   width: 2.2rem;
   min-width: 2.2rem;
   height: 2.2rem;
   min-height: 2.2rem;
+}
+
+body.page-article .appearance-toggle {
+  width: auto;
+  min-width: 0;
+  height: 2.2rem;
+  min-height: 2.2rem;
+  padding: 0 0.62rem;
+  gap: 0.36rem;
 }
 
 body.page-article .appearance-panel,
@@ -3091,7 +3134,12 @@ body.page-article .article-body > .page-media-action-shell-direct > a > img,
 body.page-article .article-body > p > .page-media-action-shell-direct > img,
 body.page-article .article-body > p > .page-media-action-shell-direct > a > img {
   max-height: var(--lead-image-max-height);
-  width: auto;
+  /* CLS: a definite width lets the img width/height attributes resolve the
+     height through aspect-ratio before a lazy image decodes. With `width: auto`
+     a not-yet-loaded lazy article image collapsed to a few pixels and pushed
+     the heading, caption and following prose when it expanded on load. */
+  width: 100%;
+  height: auto;
   max-width: 100%;
   object-fit: contain;
 }
@@ -3280,7 +3328,7 @@ body.page-article a.citation-inline-link {
 }
 
 body.page-article a.citation-chip {
-  min-height: 1.3rem;
+  min-height: 24px;
   padding: 0.1rem 0.48rem;
   border-color: color-mix(in srgb, var(--cite-chip-border) 72%, var(--brand) 28%);
   background: color-mix(in srgb, var(--surface) 82%, var(--brand) 18%);
@@ -3438,7 +3486,7 @@ body.page-article .article-body thead th {
   padding: 0.55rem 0.75rem;
   text-align: left;
   font-weight: 650;
-  white-space: nowrap;
+  white-space: normal;
   color: var(--text);
   background: var(--article-quiet-bg);
   border-bottom: 2px solid var(--border);
@@ -4818,7 +4866,7 @@ a.citation-inline-link:hover {
 a.citation-chip {
   display: inline-flex;
   align-items: center;
-  min-height: 1.2rem;
+  min-height: 24px;
   padding: 0.08rem 0.42rem;
   border-radius: 999px;
   border: 1px solid var(--cite-chip-border);
@@ -5142,6 +5190,7 @@ a.citation-chip:hover {
   font-weight: 600;
   line-height: 1.24;
   text-decoration: none;
+  padding: 0.16rem 0;
 }
 
 .youtube-embed-link-panel a:hover {
@@ -9059,7 +9108,12 @@ body {
   overflow: hidden;
   flex-shrink: 0;
   border: 1px solid rgba(23, 32, 56, 0.1);
-  background: linear-gradient(180deg, rgba(244, 248, 252, 0.96) 0%, rgba(233, 240, 248, 0.9) 100%);
+  background: #f8fafc;
+}
+
+:root[data-theme="dark"] .ct-node-thumb {
+  background: #0f172a;
+  border-color: rgba(126, 210, 223, 0.2);
 }
 .ct-node-root .ct-node-thumb {
   width: 5.15rem;
@@ -9093,7 +9147,7 @@ body {
   display: block;
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
   object-position: center;
   padding: 0.04rem;
 }
@@ -14854,21 +14908,27 @@ body.page-home .home-adaptive-home--focused-tree .home-vertical-node[data-semant
 
   .home-structure-stat {
     display: flex;
+    flex-wrap: wrap;
     align-items: baseline;
     justify-content: space-between;
-    gap: 0.22rem;
-    padding: 0.26rem 0.34rem;
+    gap: 0.08rem 0.3rem;
+    padding: 0.26rem 0.4rem;
+    min-width: 0;
   }
 
   .home-structure-stat dt {
     font-size: max(0.75rem, calc(0.73 * var(--reading-font-size)));
-    white-space: nowrap;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    min-width: 0;
   }
 
   .home-structure-stat dd {
     font-size: 0.75rem;
     line-height: 1.08;
     text-align: right;
+    min-width: 0;
+    overflow-wrap: anywhere;
   }
 
   .ct-node-root {
@@ -14920,7 +14980,7 @@ body.page-home .home-adaptive-home--focused-tree .home-vertical-node[data-semant
   }
 
   .ct-node[data-semantic-level="l1"] .ct-node-badge {
-    height: 1.34rem;
+    height: 24px;
     padding: 0 0.34rem;
     font-size: max(0.75rem, calc(0.73 * var(--reading-font-size)));
   }
@@ -15055,6 +15115,32 @@ body.page-home .home-adaptive-home--focused-tree .home-vertical-node[data-semant
     max-height: min(68vh, 32rem);
     height: auto;
     object-fit: contain;
+  }
+
+  /* CLS: generator illustrations are 16:9 SVG figures named "-Illustration-".
+     The shrink-to-fit SVG exception above matched them too, so a lazy
+     illustration had `width: auto` and no decoded intrinsic size on mobile and
+     collapsed to 2px; it then expanded to the full column on decode and pushed
+     the rest of the article down (CLS ~0.21-0.27). A definite column width
+     lets the width/height attributes reserve the box before decode. */
+  body.page-article .article-body > figure:has(img[src$=".svg" i]) img[src*="-Illustration-" i],
+  body.page-article .article-body > figure:has(img[src$=".svg" i]) img[data-theme-src-dark*="-Illustration-" i],
+  body.page-article .page-media-action-shell-direct:has(> a > img[src$=".svg" i]) > a > img[src*="-Illustration-" i],
+  body.page-article .page-media-action-shell-direct:has(> a > img[src$=".svg" i]) > a > img[data-theme-src-dark*="-Illustration-" i] {
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+    height: auto;
+    max-height: none;
+    object-fit: contain;
+  }
+
+  /* CLS: the JS-added action shell around a figure image is `fit-content`;
+     a lazy overview image inside it had no intrinsic width yet, so the
+     percentage max-width resolved against the shrink-to-fit parent and it
+     collapsed (8px) before expanding to the column. */
+  body.page-article .article-body > figure .page-media-action-shell-direct {
+    width: 100%;
   }
 
   .fr-book-card {
@@ -15297,6 +15383,42 @@ body.page-home .home-adaptive-home--focused-tree .home-vertical-node[data-semant
   }
 
   }
+
+@media (max-width: 1080px) {
+  /* Infographic legibility floor. Generator infographics size their labels against
+     the native viewBox, so shrinking the canvas into a narrow column multiplies the
+     text away: measured in Chrome on the shipped sheet, the smallest painted label
+     was 4.22px at 390px and 8.88px at 768px, against the 11.0px
+     readability_constants.MIN_READABLE_RENDERED_PX that the static SVG QA gate
+     grades. The figure -- never the page -- becomes the horizontal scroll container
+     and the render keeps a 64rem floor (= NARROW_SERVED_FIGURE_COLUMN_PX), so the
+     narrowest 21-unit label paints 21 * 1024 / 1920 = 11.2px. Above 1080px the
+     served column already clears the floor and the desktop shrink-to-fit policy stays
+     authoritative. Scoped to the production filename contract
+     "-Illustration-N[-dark|-light].svg", which every theme variant carries in src, so
+     non-infographic article SVGs keep shrink-to-fit and their badge path is
+     untouched. Subject compounds repeat that contract to match the CLS
+     reservation's weight, and this block follows it in the sheet; they carry no ` i`
+     flag because a space inside the brackets breaks the ancestor-prefix pairing that
+     stage3_small_phone_overflow requires before it excuses a wide box. */
+  body.page-article .article-body > figure:has(img[src*="-Illustration-"]),
+  body.page-article .article-body > p:has(img[src*="-Illustration-"]),
+  body.page-article .page-media-action-shell-direct:has(img[src*="-Illustration-"]) {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  body.page-article .article-body > figure:has(img[src*="-Illustration-"]) img[src*="-Illustration-"],
+  body.page-article .article-body > p:has(img[src*="-Illustration-"]) img[src*="-Illustration-"],
+  body.page-article .page-media-action-shell-direct:has(img[src*="-Illustration-"]) img[src*="-Illustration-"] {
+    width: 100%;
+    min-width: 64rem;
+    max-width: none;
+    max-height: none;
+    height: auto;
+    object-fit: contain;
+  }
+}
 
 @media (min-width: 981px) {
   body.page-home .article-body > .home-hero,
@@ -17245,10 +17367,10 @@ body.page-article .article-hero {
 }
 
 body.page-article .article-hero h1 {
-  max-width: 32ch;
-  font-size: clamp(1.9rem, 3.2vw, 3rem);
-  line-height: 1.02;
-  letter-spacing: -0.035em;
+  max-width: 36ch;
+  font-size: clamp(1.8rem, 2.5vw, 2.45rem);
+  line-height: 1.08;
+  letter-spacing: -0.025em;
 }
 
 body.page-article .article-hero-summary {
@@ -17361,7 +17483,7 @@ body.page-article #page-sidebar .sidebar-link.is-current {
 }
 
 body.page-article .page-toc[data-page-toc-mode="flat"] .page-toc-row > a {
-  min-height: 0;
+  min-height: 24px;
   padding: 0.5rem 0.54rem;
   border: 0;
   border-radius: 5px;
@@ -17648,6 +17770,15 @@ body.page-article .citation-popover {
   body.page-article .article-body > .content-enhancement {
     background: #fff !important;
     box-shadow: none !important;
+  }
+
+  /* A printed page box is 624-1,056 CSS px, so the media-type-less width tiers above
+     apply on paper and outrank the earlier print block's unqualified hide: (0-2-1) for
+     body.page-article .mobile-page-tools, (0-3-1) for its [open] spelling. Only this
+     block sits after both tiers, and [open] has to be spelled to beat the band. */
+  body.page-article .mobile-page-tools,
+  body.page-article .mobile-page-tools[open] {
+    display: none !important;
   }
 }
 
@@ -18021,7 +18152,7 @@ body.page-article #page-sidebar .sidebar-link.is-current,
 .home-vertical-bubble.ct-node .ct-node-thumb > img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
   object-position: center;
 }
 
@@ -18136,5 +18267,203 @@ body.page-article #page-sidebar .sidebar-link.is-current,
     white-space: normal;
     overflow-wrap: anywhere;
     text-align: left;
+  }
+}
+
+/* CLS: the outline rail (aside.page-tools) is emitted after the article body,
+   so first paint can happen before it exists. Order-based auto-placement put
+   .main-content in track 1 until that rail parsed, then jumped it to track 2.
+   Pin collapsed-rail states explicitly (desktop only; smaller tiers keep their
+   own drawer/single-column placement rules). */
+@media (min-width: 1201px) {
+  body.page-article.left-sidebar-collapsed:not(.right-sidebar-collapsed) .layout-grid-article > .main-content {
+    grid-column: 1;
+    grid-row: 1;
+  }
+  body.page-article.left-sidebar-collapsed:not(.right-sidebar-collapsed) .layout-grid-article > .sidebar {
+    grid-column: 2;
+    grid-row: 1;
+  }
+  body.page-article.right-sidebar-collapsed:not(.left-sidebar-collapsed) .layout-grid-article > .page-tools {
+    grid-column: 1;
+    grid-row: 1;
+  }
+  body.page-article.right-sidebar-collapsed:not(.left-sidebar-collapsed) .layout-grid-article > .main-content {
+    grid-column: 2;
+    grid-row: 1;
+  }
+  body.page-article.left-sidebar-collapsed.right-sidebar-collapsed .layout-grid-article > .main-content {
+    grid-column: 1;
+    grid-row: 1;
+  }
+}
+
+/* Editorial home entry band (scripts/editorial_home.py). */
+.ed-home {
+  margin: 1.25rem 0 1.5rem;
+  padding: clamp(1.1rem, 2.4vw, 2rem);
+  border: 1px solid color-mix(in srgb, var(--card-border) 70%, var(--brand) 30%);
+  border-radius: 22px;
+  background: linear-gradient(160deg, var(--surface) 0%, color-mix(in srgb, var(--brand) 7%, var(--surface) 93%) 100%);
+  box-shadow: var(--card-shadow);
+}
+.ed-home-head {
+  max-width: 68ch;
+}
+.ed-home-kicker {
+  margin: 0 0 0.2rem;
+  color: var(--muted);
+  font-family: var(--font-heading-stack);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+.ed-home-title {
+  margin: 0;
+  color: var(--heading);
+  font-family: var(--font-heading-stack);
+  font-size: clamp(1.35rem, 2.3vw, 1.9rem);
+  line-height: 1.15;
+  text-wrap: balance;
+}
+.ed-home-lede {
+  margin: 0.35rem 0 0;
+  color: var(--muted);
+  font-size: 0.98rem;
+  line-height: 1.5;
+}
+.ed-home-route {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15.5rem), 1fr));
+  gap: 0.85rem;
+  margin: 1.1rem 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: ed-home-step;
+}
+.ed-home-step {
+  counter-increment: ed-home-step;
+  display: flex;
+  min-width: 0;
+  margin: 0;
+}
+.ed-home-card {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid var(--card-border);
+  border-radius: 16px;
+  background: var(--surface);
+}
+.ed-home-card-media {
+  margin: 0;
+  aspect-ratio: 16 / 9;
+  background: var(--surface-alt);
+}
+.ed-home-card-media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.ed-home-card-body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 0.35rem;
+  padding: 0.8rem 0.9rem 0.95rem;
+}
+.ed-home-step-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0;
+  color: var(--muted);
+  font-family: var(--font-heading-stack);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+}
+.ed-home-step-meta::before {
+  content: "Step " counter(ed-home-step);
+  color: var(--brand-dark);
+}
+.ed-home-step-role::before {
+  content: "\00b7";
+  margin-right: 0.4rem;
+}
+.ed-home-card-title {
+  margin: 0;
+  font-family: var(--font-heading-stack);
+  font-size: 1.05rem;
+  line-height: 1.25;
+}
+.ed-home-card-title a {
+  color: var(--heading);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 2px;
+}
+.ed-home-card-title a:hover,
+.ed-home-card-title a:focus-visible {
+  color: var(--brand-dark);
+}
+.ed-home-card-summary {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+  line-height: 1.45;
+}
+.ed-home-tools {
+  margin-top: 1.2rem;
+}
+.ed-home-section-title {
+  margin: 0 0 0.4rem;
+  color: var(--heading);
+  font-family: var(--font-heading-stack);
+  font-size: 1rem;
+}
+.ed-home-tool-list {
+  display: grid;
+  gap: 0.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.ed-home-tool a {
+  font-weight: 700;
+}
+.ed-home-tool p {
+  margin: 0.1rem 0 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+@media (max-width: 640px) {
+  .ed-home {
+    border-radius: 16px;
+  }
+  .ed-home-route {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* CLS: pin the default three-rail placement so the article track is final from
+   the very first painted frame, whether or not the trailing outline rail has
+   been parsed yet. This must remain the last block in main.css. */
+@media (min-width: 1201px) {
+  body:not(.left-sidebar-collapsed):not(.right-sidebar-collapsed) .layout-grid-article > .page-tools {
+    grid-column: 1;
+    grid-row: 1;
+  }
+  body:not(.left-sidebar-collapsed):not(.right-sidebar-collapsed) .layout-grid-article > .main-content {
+    grid-column: 2;
+    grid-row: 1;
+  }
+  body:not(.left-sidebar-collapsed):not(.right-sidebar-collapsed) .layout-grid-article > .sidebar {
+    grid-column: 3;
+    grid-row: 1;
   }
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "links_scanned": 70,
+  "links_scanned": 58,
   "unreadable_destination_total": 14,
   "links": [
     {
@@ -63,13 +63,6 @@
       "page": "Deep-sea_hydrothermal_vents_and_ch_cfb13d.md",
       "anchor": "https://en.wikipedia.org/wiki/Riftia",
       "target": "https://en.wikipedia.org/wiki/Riftia",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "Deep-sea_hydrothermal_vents_and_ch_cfb13d.md",
-      "anchor": "https://en.wikipedia.org/wiki/Chemosynthesis\\_%28nanotechnology%29",
-      "target": "https://en.wikipedia.org/wiki/Chemosynthesis_%28nanotechnology%29",
       "generic": false,
       "probable_mismatch": false
     },
@@ -292,13 +285,6 @@
     },
     {
       "page": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_chimneys_smokers_d0e284.md",
-      "anchor": "https://en.wikipedia.org/wiki/Deep\\_sea",
-      "target": "https://en.wikipedia.org/wiki/Deep_sea",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_chimneys_smokers_d0e284.md",
       "anchor": "https://en.wikipedia.org/wiki/Seabed",
       "target": "https://en.wikipedia.org/wiki/Seabed",
       "generic": false,
@@ -333,20 +319,6 @@
       "probable_mismatch": false
     },
     {
-      "page": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_chimneys_smokers_d0e284.md",
-      "anchor": "https://en.wikipedia.org/wiki/Deep-sea\\_community",
-      "target": "https://en.wikipedia.org/wiki/Deep-sea_community",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_chimneys_smokers_d0e284.md",
-      "anchor": "https://en.wikipedia.org/wiki/Chemosynthesis",
-      "target": "https://en.wikipedia.org/wiki/Chemosynthesis",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
       "page": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_mining_conservation_a924f1.md",
       "anchor": "https://en.wikipedia.org/wiki/Deep\\_sea\\_mining",
       "target": "https://en.wikipedia.org/wiki/Deep_sea_mining",
@@ -369,13 +341,6 @@
     },
     {
       "page": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_mining_conservation_a924f1.md",
-      "anchor": "https://en.wikipedia.org/wiki/South\\_African\\_Deep\\_Sea\\_Trawling\\_Industry\\_Association",
-      "target": "https://en.wikipedia.org/wiki/South_African_Deep_Sea_Trawling_Industry_Association",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_mining_conservation_a924f1.md",
       "anchor": "https://en.wikipedia.org/wiki/Nautilus\\_Minerals",
       "target": "https://en.wikipedia.org/wiki/Nautilus_Minerals",
       "generic": false,
@@ -390,20 +355,6 @@
     },
     {
       "page": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_mining_conservation_a924f1.md",
-      "anchor": "https://en.wikipedia.org/wiki/Sea",
-      "target": "https://en.wikipedia.org/wiki/Sea",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_mining_conservation_a924f1.md",
-      "anchor": "https://en.wikipedia.org/wiki/Coal\\_mining",
-      "target": "https://en.wikipedia.org/wiki/Coal_mining",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_mining_conservation_a924f1.md",
       "anchor": "https://en.wikipedia.org/wiki/Remotely\\_operated\\_underwater\\_vehicle",
       "target": "https://en.wikipedia.org/wiki/Remotely_operated_underwater_vehicle",
       "generic": false,
@@ -411,43 +362,8 @@
     },
     {
       "page": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_mining_conservation_a924f1.md",
-      "anchor": "https://en.wikipedia.org/wiki/Egypt",
-      "target": "https://en.wikipedia.org/wiki/Egypt",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_mining_conservation_a924f1.md",
-      "anchor": "https://en.wikipedia.org/wiki/Coral\\_reef",
-      "target": "https://en.wikipedia.org/wiki/Coral_reef",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_mining_conservation_a924f1.md",
       "anchor": "https://en.wikipedia.org/wiki/Greenpeace",
       "target": "https://en.wikipedia.org/wiki/Greenpeace",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_mining_conservation_a924f1.md",
-      "anchor": "https://en.wikipedia.org/wiki/Marine\\_biology",
-      "target": "https://en.wikipedia.org/wiki/Marine_biology",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_mining_conservation_a924f1.md",
-      "anchor": "https://en.wikipedia.org/wiki/USS\\_Monitor",
-      "target": "https://en.wikipedia.org/wiki/USS_Monitor",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_mining_conservation_a924f1.md",
-      "anchor": "https://en.wikipedia.org/wiki/Jacques\\_Cousteau",
-      "target": "https://en.wikipedia.org/wiki/Jacques_Cousteau",
       "generic": false,
       "probable_mismatch": false
     },
@@ -513,7 +429,7 @@
     "max_distinct_destinations_per_anchor": 1
   },
   "grants_authority": false,
-  "site_id": "captain-20261222-hydrothermal-vents",
+  "site_id": "deep-sea-vents",
   "pages_read": 6,
   "status": "measured"
 }

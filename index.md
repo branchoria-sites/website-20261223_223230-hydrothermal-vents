@@ -5,7 +5,7 @@ page_heading_title: "How Deep Sea Vents Turn Chemicals Into Sunless Ecosystems"
 heading_title: "How Deep Sea Vents Turn Chemicals Into Sunless Ecosystems"
 permalink: /
 home: true
-last_modified_at: "2026-12-23 22:27:48"
+last_modified_at: "2026-12-25 21:02:57"
 structured_data_article: false
 homepage_audience_mode: production
 homepage_copy_policy: polished
@@ -26,7 +26,7 @@ ui_strings:
   citation_meta_published: 'Published: {text}'
   citation_meta_accessed: 'Accessed: {text}'
   citation_view_source: 'View source: {text}'
-  citation_snippet_endnote_fallback: Source details in endnotes.
+  citation_snippet_endnote_fallback: See endnote {number}.
   citation_open_source_on: Open source on {text}.
   show_appearance_settings: Show appearance settings
   appearance_menu_moved_here: The appearance menu has moved here.
@@ -299,12 +299,14 @@ ui_strings:
   not_found_description: The page you were looking for does not exist or may have moved.
   not_found_home: Go to the homepage
   not_found_contents: Browse the full site index
-  home_stat_shape: Shape
-  home_stat_pages: Pages
-  home_stat_depth: Depth
-  home_stat_widest_layer: Widest layer
+  home_stat_shape: Coverage
+  home_stat_pages: Length
+  home_stat_depth: Reading guides
+  home_stat_widest_layer: Structure
   home_stat_main_branches: Main branches
-  home_stat_major_sections: Major sections
+  home_stat_major_sections: Structure
+  topics_label: topics
+  guides_label: guides
   levels_label: levels
   items_label: items
   sections_label: sections
@@ -368,18 +370,18 @@ ui_strings:
   germany_state_map_fallback_summary: Open this German state file from the map.
 interactive_map: false
 header:
-  og_image: /assets/images/social-preview-social-5c609a2441.jpg
-  preview_image: /assets/images/social-preview-social-5c609a2441.jpg
-image: /assets/images/social-preview-social-5c609a2441.jpg
+  og_image: /assets/images/social-preview-social-19de0fde87.jpg
+  preview_image: /assets/images/social-preview-social-19de0fde87.jpg
+image: /assets/images/social-preview-social-19de0fde87.jpg
 site_image_description: A deep-sea research submersible illuminates a black-smoker chimney crowded with tube worms and pale microbial mats, with a...
 social_image_alt: Preview card for "How Deep Sea Vents Turn Chemicals Into Sunless Ecosystems", with the article title in Deep Sea Vents branding.
 social_card_layout: image
 ---
 <section class="home-structure-intro home-structure-intro--public-compact home-structure-intro--branch-explorer" data-home-public-intro>
 <div class="home-structure-intro-copy">
-<p class="home-structure-intro-kicker">Topic guide</p>
+<p class="home-structure-intro-kicker">Consumer guide</p>
 <h1 class="home-structure-intro-title">How Deep Sea Vents Turn Chemicals Into Sunless Ecosystems</h1>
-<p class="home-structure-intro-summary">A practical guide to How Deep Sea Vents Turn Chemicals Into Sunless Ecosystems, from the main overview to focused routes through the topic.</p>
+<p class="home-structure-intro-summary">How seafloor chemistry supports sunless ecosystems and what mining could change.</p>
 <div class="home-structure-actions" aria-label="Homepage starting points">
 <a class="home-structure-action home-structure-action-primary" href="{{ '/deep-sea-hydrothermal-vents/' | relative_url }}">Start here</a>
 <a class="home-structure-action home-structure-action-secondary" href="#browse-reports">Browse or search</a>
@@ -387,36 +389,101 @@ social_card_layout: image
 </div>
 <nav class="home-structure-start-links" aria-label="Recommended starts">
 <span class="home-structure-start-label">Recommended starts</span>
-<a class="home-structure-start-link" href="{{ 'why-black-and-white-smokers-build/' | relative_url }}"><span>Why Black and White Smokers Build Such Different Chimneys</span><small>1 page</small></a>
-<a class="home-structure-start-link" href="{{ 'how-tubeworms-clams-and-yeti-crabs-live/' | relative_url }}"><span>How Tubeworms, Clams and Yeti Crabs Live on Chemical Energy</span><small>1 page</small></a>
-<a class="home-structure-start-link" href="{{ 'why-vent-species-differ-across-oceans/' | relative_url }}"><span>Why Vent Species Differ Across Oceans and Recolonise New Fields</span><small>1 page</small></a>
-<a class="home-structure-start-link" href="{{ 'mining-and-protection/' | relative_url }}"><span>Can Deep Sea Mining Be Regulated Without Losing Vent Ecosystems?</span><small>1 page</small></a>
+<a class="home-structure-start-link" href="{{ 'mining-and-protection/' | relative_url }}"><span>Mining and Protection</span><small>1 page</small></a>
+<a class="home-structure-start-link" href="{{ 'why-vent-species-differ-across-oceans/' | relative_url }}"><span>Vent Biogeography</span><small>1 page</small></a>
+<a class="home-structure-start-link" href="{{ 'why-black-and-white-smokers-build/' | relative_url }}"><span>Vent Chimneys</span><small>1 page</small></a>
+<a class="home-structure-start-link" href="{{ 'how-tubeworms-clams-and-yeti-crabs-live/' | relative_url }}"><span>Vent Symbiosis</span><small>1 page</small></a>
 </nav>
 <dl class="home-structure-stats">
 <div class="home-structure-stat">
-<dt>Shape</dt>
-<dd>L1 4</dd>
-</div>
-<div class="home-structure-stat">
-<dt>Pages</dt>
+<dt>Length</dt>
 <dd>5 pages</dd>
 </div>
 <div class="home-structure-stat">
-<dt>Depth</dt>
-<dd>2 levels</dd>
+<dt>Reading guides</dt>
+<dd>4 guides</dd>
 </div>
 <div class="home-structure-stat">
-<dt>Widest layer</dt>
-<dd>4 items</dd>
+<dt>Structure</dt>
+<dd>4 sections</dd>
 </div>
 </dl>
+</section>
+
+<section class="ed-home ed-home--consumer_research" data-editorial-home data-editorial-archetype="consumer_research" aria-labelledby="ed-home-title">
+<header class="ed-home-head">
+<h2 class="ed-home-title" id="ed-home-title">Start with the decision you are making</h2>
+<p class="ed-home-lede">These pages follow the order a buying decision is usually made in: see the options side by side, weigh the trade-offs, check what to look for, then confirm the details that apply to you.</p>
+</header>
+<ol class="ed-home-route">
+<li class="ed-home-step">
+<article class="ed-home-card">
+<figure class="ed-home-card-media">
+<img src="{{ 'assets/images/Deep-sea_hydrothermal_vents_and_ch_cfb13d-Illustration-1-dark.svg' | relative_url }}" alt="Deep-sea hydrothermal vents are openings in the ocean floor where seawater, heated by magma or by reactions in hot rock…" loading="lazy" decoding="async">
+</figure>
+<div class="ed-home-card-body">
+<p class="ed-home-step-meta"></p>
+<h3 class="ed-home-card-title"><a href="{{ '/deep-sea-hydrothermal-vents/' | relative_url }}">Deep sea hydrothermal vents and chemosynthesis</a></h3>
+<p class="ed-home-card-summary">Deep-sea hydrothermal vents are openings in the ocean floor where seawater, heated by magma or by reactions in hot rock, returns carrying hydrogen sulphide, methane, hydrogen and dissolved metals.</p>
+</div>
+</article>
+</li>
+<li class="ed-home-step">
+<article class="ed-home-card">
+<figure class="ed-home-card-media">
+<img src="{{ 'assets/images/Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_chimneys_smokers_d0e284-Illustration-1-dark.svg' | relative_url }}" alt="Hot, metal-rich fluid and cooler, pale fluid build different mineral chimneys, but plume colour alone does not reliably…" loading="lazy" decoding="async">
+</figure>
+<div class="ed-home-card-body">
+<p class="ed-home-step-meta"></p>
+<h3 class="ed-home-card-title"><a href="{{ '/why-black-and-white-smokers-build/' | relative_url }}">Vent Chimneys</a></h3>
+<p class="ed-home-card-summary">Hot, metal-rich fluid and cooler, pale fluid build different mineral chimneys, but plume colour alone does not reliably reveal temperature.</p>
+</div>
+</article>
+</li>
+<li class="ed-home-step">
+<article class="ed-home-card">
+<figure class="ed-home-card-media">
+<img src="{{ 'assets/images/Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_mining_conservation_a924f1-Illustration-1-dark.svg' | relative_url }}" alt="Vent chimneys host metal-rich deposits, but mining could destroy slow-recovering habitats and the international rules are…" loading="lazy" decoding="async">
+</figure>
+<div class="ed-home-card-body">
+<p class="ed-home-step-meta"></p>
+<h3 class="ed-home-card-title"><a href="{{ '/mining-and-protection/' | relative_url }}">Mining and Protection</a></h3>
+<p class="ed-home-card-summary">Vent chimneys host metal-rich deposits, but mining could destroy slow-recovering habitats and the international rules are still contested.</p>
+</div>
+</article>
+</li>
+<li class="ed-home-step">
+<article class="ed-home-card">
+<figure class="ed-home-card-media">
+<img src="{{ 'assets/images/Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_biogeography_evolution_c40cc8-Illustration-1-dark.svg' | relative_url }}" alt="Vent fields are patchy, short-lived islands, so species differ by ocean basin and must disperse far to recolonise new…" loading="lazy" decoding="async">
+</figure>
+<div class="ed-home-card-body">
+<p class="ed-home-step-meta"></p>
+<h3 class="ed-home-card-title"><a href="{{ '/why-vent-species-differ-across-oceans/' | relative_url }}">Vent Biogeography</a></h3>
+<p class="ed-home-card-summary">Vent fields are patchy, short-lived islands, so species differ by ocean basin and must disperse far to recolonise new chimneys.</p>
+</div>
+</article>
+</li>
+<li class="ed-home-step">
+<article class="ed-home-card">
+<figure class="ed-home-card-media">
+<img src="{{ 'assets/images/Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_chemosynthesis_symbiosis_59b636-Illustration-1-dark.svg' | relative_url }}" alt="Tubeworms, clams and yeti crabs depend on chemosynthetic microbes, though the mix of symbiosis, farming and feeding differs…" loading="lazy" decoding="async">
+</figure>
+<div class="ed-home-card-body">
+<p class="ed-home-step-meta"></p>
+<h3 class="ed-home-card-title"><a href="{{ '/how-tubeworms-clams-and-yeti-crabs-live/' | relative_url }}">Vent Symbiosis</a></h3>
+<p class="ed-home-card-summary">Tubeworms, clams and yeti crabs depend on chemosynthetic microbes, though the mix of symbiosis, farming and feeding differs by animal.</p>
+</div>
+</article>
+</li>
+</ol>
 </section>
 
 <section class="home-adaptive-home home-adaptive-home--branch-explorer" data-home-archetype="branch-explorer" data-home-level-1-count="1" data-home-level-1-tier="solo" data-home-top-child-tier="balanced" data-home-max-breadth="4" data-home-max-depth="1">
 <section id="home-full-index" class="home-mode-panel is-active home-adaptive-secondary" data-home-mode-panel="vertical" data-home-mode-label="Vertical">
 <section id="home-vertical-view" class="home-hierarchy-band home-vertical-shell" data-home-vertical-map aria-labelledby="home-vertical-heading" data-home-vertical-l1-count="4" data-home-vertical-top-count="1">
 <div class="home-hierarchy-band-head">
-<h2 class="home-band-heading" id="home-vertical-heading">Topic Tree</h2>
+<h2 class="home-band-heading" id="home-vertical-heading">Explore the guide</h2>
 </div>
 <div class="home-vertical-tree" data-home-vertical-tree>
 <div class="home-vertical-node is-expanded is-locked-open" data-depth="1" data-level="1" data-node-id="node-deep-sea-hydrothermal-vents-and-ch-cfb13d" data-semantic-level="root" data-home-vertical-locked-open="true" id="topic-vertical-deep-sea-hydrothermal-vents-and-ch-cfb13d">
@@ -435,7 +502,7 @@ social_card_layout: image
 </a>
 <span class="ct-node-badge" title="5 pages" aria-label="5 pages">5 pages</span>
 <div class="home-vertical-card-actions">
-<a class="topic-card-link home-vertical-read-more" href="{{ 'deep-sea-hydrothermal-vents/' | relative_url }}" title="Deep Sea Vents" aria-label="Browse the topic hub for Deep Sea Vents">Browse the topic hub for Deep Sea Vents</a>
+<a class="topic-card-link home-vertical-read-more" href="{{ 'deep-sea-hydrothermal-vents/' | relative_url }}" title="Deep Sea Vents" aria-label="See everything in Deep Sea Vents">See everything in Deep Sea Vents</a>
 </div>
 </div>
 </div>
@@ -455,7 +522,7 @@ social_card_layout: image
 </span>
 </a>
 <div class="home-vertical-card-actions">
-<a class="topic-card-link home-vertical-read-more" href="{{ 'mining-and-protection/' | relative_url }}" title="Can Deep Sea Mining Be Regulated Without Losing Vent Ecosystems? | Deep Sea Vents" aria-label="Browse the topic hub for Mining and Protection">Browse the topic hub for Mining and Protection</a>
+<a class="topic-card-link home-vertical-read-more" href="{{ 'mining-and-protection/' | relative_url }}" title="Can Deep Sea Mining Be Regulated Without Losing Vent Ecosystems? | Deep Sea Vents" aria-label="See everything in Mining and Protection">See everything in Mining and Protection</a>
 </div>
 </div>
 </div>
@@ -475,7 +542,7 @@ social_card_layout: image
 </span>
 </a>
 <div class="home-vertical-card-actions">
-<a class="topic-card-link home-vertical-read-more" href="{{ 'why-vent-species-differ-across-oceans/' | relative_url }}" title="Why Vent Species Differ Across Oceans and Recolonise New Fields | Deep Sea Vents" aria-label="Browse the topic hub for Vent Biogeography">Browse the topic hub for Vent Biogeography</a>
+<a class="topic-card-link home-vertical-read-more" href="{{ 'why-vent-species-differ-across-oceans/' | relative_url }}" title="Why Vent Species Differ Across Oceans and Recolonise New Fields | Deep Sea Vents" aria-label="See everything in Vent Biogeography">See everything in Vent Biogeography</a>
 </div>
 </div>
 </div>
@@ -495,7 +562,7 @@ social_card_layout: image
 </span>
 </a>
 <div class="home-vertical-card-actions">
-<a class="topic-card-link home-vertical-read-more" href="{{ 'why-black-and-white-smokers-build/' | relative_url }}" title="Why Black and White Smokers Build Such Different Chimneys | Deep Sea Vents" aria-label="Browse the topic hub for Vent Chimneys">Browse the topic hub for Vent Chimneys</a>
+<a class="topic-card-link home-vertical-read-more" href="{{ 'why-black-and-white-smokers-build/' | relative_url }}" title="Why Black and White Smokers Build Such Different Chimneys | Deep Sea Vents" aria-label="See everything in Vent Chimneys">See everything in Vent Chimneys</a>
 </div>
 </div>
 </div>
@@ -515,7 +582,7 @@ social_card_layout: image
 </span>
 </a>
 <div class="home-vertical-card-actions">
-<a class="topic-card-link home-vertical-read-more" href="{{ 'how-tubeworms-clams-and-yeti-crabs-live/' | relative_url }}" title="How Tubeworms, Clams and Yeti Crabs Live on Chemical Energy | Deep Sea Vents" aria-label="Browse the topic hub for Vent Symbiosis">Browse the topic hub for Vent Symbiosis</a>
+<a class="topic-card-link home-vertical-read-more" href="{{ 'how-tubeworms-clams-and-yeti-crabs-live/' | relative_url }}" title="How Tubeworms, Clams and Yeti Crabs Live on Chemical Energy | Deep Sea Vents" aria-label="See everything in Vent Symbiosis">See everything in Vent Symbiosis</a>
 </div>
 </div>
 </div>
@@ -523,7 +590,7 @@ social_card_layout: image
 </div>
 </div>
 </div>
-<script type="application/json" data-home-vertical-data>{"mode": "tree-diagram", "nodes": [{"id": "node-deep-sea-hydrothermal-vents-and-ch-cfb13d", "kind": "root", "depth": 0, "level": 1, "basename": "Deep-sea_hydrothermal_vents_and_ch_cfb13d", "label": "Deep Sea Vents", "display_label": "Deep Sea Vents", "full_label": "Deep Sea Vents", "catchy_title": "How Deep Sea Vents Turn Chemicals Into Sunless Ecosystems", "url": "{{ 'deep-sea-hydrothermal-vents/' | relative_url }}", "parent_id": "", "count": 5, "semantic_level": "root", "child_total": 4, "level_label": "Overview", "summary": "Deep-sea hydrothermal vents are openings in the ocean floor where seawater, heated by magma or by reactions in hot rock, returns carrying hydrogen sulphide, methane, hydrogen and dissolved metals. In the dark, these chemicals fuel", "image": "{{ 'assets/images/Deep-sea_hydrothermal_vents_and_ch_cfb13d-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for Deep Sea Vents"}, {"id": "node-deep-sea-hydrothermal-vents-and-ch-cfb13d-vent-mining-conservation-a924f1", "kind": "branch", "depth": 1, "level": 2, "basename": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_mining_conservation_a924f1", "label": "Mining and Protection", "display_label": "Mining and Protection", "full_label": "Can Deep Sea Mining Be Regulated Without Losing Vent Ecosystems? | Deep Sea Vents", "catchy_title": "Can Deep Sea Mining Be Regulated Without Losing Vent Ecosystems?", "url": "{{ 'mining-and-protection/' | relative_url }}", "parent_id": "node-deep-sea-hydrothermal-vents-and-ch-cfb13d", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 0, "summary": "Vent chimneys host metal-rich deposits, but mining could destroy slow-recovering habitats and the international rules are still contested.", "image": "{{ 'assets/images/Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_mining_conservation_a924f1-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for Mining and Protection"}, {"id": "node-deep-sea-hydrothermal-vents-and-ch-cfb13d-vent-biogeography-evolution-c40cc8", "kind": "branch", "depth": 1, "level": 2, "basename": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_biogeography_evolution_c40cc8", "label": "Vent Biogeography", "display_label": "Vent Biogeography", "full_label": "Why Vent Species Differ Across Oceans and Recolonise New Fields | Deep Sea Vents", "catchy_title": "Why Vent Species Differ Across Oceans and Recolonise New Fields", "url": "{{ 'why-vent-species-differ-across-oceans/' | relative_url }}", "parent_id": "node-deep-sea-hydrothermal-vents-and-ch-cfb13d", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 1, "summary": "Vent fields are patchy, short-lived islands, so species differ by ocean basin and must disperse far to recolonise new chimneys.", "image": "{{ 'assets/images/Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_biogeography_evolution_c40cc8-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for Vent Biogeography"}, {"id": "node-deep-sea-hydrothermal-vents-and-ch-cfb13d-vent-chimneys-smokers-d0e284", "kind": "branch", "depth": 1, "level": 2, "basename": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_chimneys_smokers_d0e284", "label": "Vent Chimneys", "display_label": "Vent Chimneys", "full_label": "Why Black and White Smokers Build Such Different Chimneys | Deep Sea Vents", "catchy_title": "Why Black and White Smokers Build Such Different Chimneys", "url": "{{ 'why-black-and-white-smokers-build/' | relative_url }}", "parent_id": "node-deep-sea-hydrothermal-vents-and-ch-cfb13d", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 2, "summary": "Hot, metal-rich fluid and cooler, pale fluid build different mineral chimneys, but plume colour alone does not reliably reveal temperature.", "image": "{{ 'assets/images/Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_chimneys_smokers_d0e284-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for Vent Chimneys"}, {"id": "node-deep-sea-hydrothermal-vents-and-ch-cfb13d-vent-chemosynthesis-symbiosis-59b636", "kind": "branch", "depth": 1, "level": 2, "basename": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_chemosynthesis_symbiosis_59b636", "label": "Vent Symbiosis", "display_label": "Vent Symbiosis", "full_label": "How Tubeworms, Clams and Yeti Crabs Live on Chemical Energy | Deep Sea Vents", "catchy_title": "How Tubeworms, Clams and Yeti Crabs Live on Chemical Energy", "url": "{{ 'how-tubeworms-clams-and-yeti-crabs-live/' | relative_url }}", "parent_id": "node-deep-sea-hydrothermal-vents-and-ch-cfb13d", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 3, "summary": "Tubeworms, clams and yeti crabs depend on chemosynthetic microbes, though the mix of symbiosis, farming and feeding differs by animal.", "image": "{{ 'assets/images/Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_chemosynthesis_symbiosis_59b636-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for Vent Symbiosis"}]}</script>
+<script type="application/json" data-home-vertical-data>{"mode": "tree-diagram", "nodes": [{"id": "node-deep-sea-hydrothermal-vents-and-ch-cfb13d", "kind": "root", "depth": 0, "level": 1, "basename": "Deep-sea_hydrothermal_vents_and_ch_cfb13d", "label": "Deep Sea Vents", "display_label": "Deep Sea Vents", "full_label": "Deep Sea Vents", "catchy_title": "How Deep Sea Vents Turn Chemicals Into Sunless Ecosystems", "url": "{{ 'deep-sea-hydrothermal-vents/' | relative_url }}", "parent_id": "", "count": 5, "semantic_level": "root", "child_total": 4, "level_label": "Overview", "summary": "Deep-sea hydrothermal vents are openings in the ocean floor where seawater, heated by magma or by reactions in hot rock, returns carrying hydrogen sulphide, methane, hydrogen and dissolved metals. In the dark, these chemicals fuel", "image": "{{ 'assets/images/Deep-sea_hydrothermal_vents_and_ch_cfb13d-Illustration-1-dark.svg' | relative_url }}", "cta_text": "See everything in Deep Sea Vents"}, {"id": "node-deep-sea-hydrothermal-vents-and-ch-cfb13d-vent-mining-conservation-a924f1", "kind": "branch", "depth": 1, "level": 2, "basename": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_mining_conservation_a924f1", "label": "Mining and Protection", "display_label": "Mining and Protection", "full_label": "Can Deep Sea Mining Be Regulated Without Losing Vent Ecosystems? | Deep Sea Vents", "catchy_title": "Can Deep Sea Mining Be Regulated Without Losing Vent Ecosystems?", "url": "{{ 'mining-and-protection/' | relative_url }}", "parent_id": "node-deep-sea-hydrothermal-vents-and-ch-cfb13d", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 0, "summary": "Vent chimneys host metal-rich deposits, but mining could destroy slow-recovering habitats and the international rules are still contested.", "image": "{{ 'assets/images/Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_mining_conservation_a924f1-Illustration-1-dark.svg' | relative_url }}", "cta_text": "See everything in Mining and Protection"}, {"id": "node-deep-sea-hydrothermal-vents-and-ch-cfb13d-vent-biogeography-evolution-c40cc8", "kind": "branch", "depth": 1, "level": 2, "basename": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_biogeography_evolution_c40cc8", "label": "Vent Biogeography", "display_label": "Vent Biogeography", "full_label": "Why Vent Species Differ Across Oceans and Recolonise New Fields | Deep Sea Vents", "catchy_title": "Why Vent Species Differ Across Oceans and Recolonise New Fields", "url": "{{ 'why-vent-species-differ-across-oceans/' | relative_url }}", "parent_id": "node-deep-sea-hydrothermal-vents-and-ch-cfb13d", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 1, "summary": "Vent fields are patchy, short-lived islands, so species differ by ocean basin and must disperse far to recolonise new chimneys.", "image": "{{ 'assets/images/Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_biogeography_evolution_c40cc8-Illustration-1-dark.svg' | relative_url }}", "cta_text": "See everything in Vent Biogeography"}, {"id": "node-deep-sea-hydrothermal-vents-and-ch-cfb13d-vent-chimneys-smokers-d0e284", "kind": "branch", "depth": 1, "level": 2, "basename": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_chimneys_smokers_d0e284", "label": "Vent Chimneys", "display_label": "Vent Chimneys", "full_label": "Why Black and White Smokers Build Such Different Chimneys | Deep Sea Vents", "catchy_title": "Why Black and White Smokers Build Such Different Chimneys", "url": "{{ 'why-black-and-white-smokers-build/' | relative_url }}", "parent_id": "node-deep-sea-hydrothermal-vents-and-ch-cfb13d", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 2, "summary": "Hot, metal-rich fluid and cooler, pale fluid build different mineral chimneys, but plume colour alone does not reliably reveal temperature.", "image": "{{ 'assets/images/Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_chimneys_smokers_d0e284-Illustration-1-dark.svg' | relative_url }}", "cta_text": "See everything in Vent Chimneys"}, {"id": "node-deep-sea-hydrothermal-vents-and-ch-cfb13d-vent-chemosynthesis-symbiosis-59b636", "kind": "branch", "depth": 1, "level": 2, "basename": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_chemosynthesis_symbiosis_59b636", "label": "Vent Symbiosis", "display_label": "Vent Symbiosis", "full_label": "How Tubeworms, Clams and Yeti Crabs Live on Chemical Energy | Deep Sea Vents", "catchy_title": "How Tubeworms, Clams and Yeti Crabs Live on Chemical Energy", "url": "{{ 'how-tubeworms-clams-and-yeti-crabs-live/' | relative_url }}", "parent_id": "node-deep-sea-hydrothermal-vents-and-ch-cfb13d", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 3, "summary": "Tubeworms, clams and yeti crabs depend on chemosynthetic microbes, though the mix of symbiosis, farming and feeding differs by animal.", "image": "{{ 'assets/images/Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_chemosynthesis_symbiosis_59b636-Illustration-1-dark.svg' | relative_url }}", "cta_text": "See everything in Vent Symbiosis"}]}</script>
 </section>
 </section>
 <div class="home-adaptive-utility home-adaptive-utility--full">

@@ -3,19 +3,36 @@ layout: default
 title: "Affiliate & AI Disclosure"
 permalink: /disclosure/
 description: "How this site uses AI assistance and affiliate links."
-last_modified_at: "2026-12-23 22:27:45"
+last_modified_at: "2026-12-25 21:02:51"
 structured_data_article: false
+toc_items:
+  - level: 2
+    text: "AI assistance"
+    id: "ai-assistance"
+  - level: 2
+    text: "Affiliate links"
+    id: "affiliate-links"
+  - level: 2
+    text: "Editorial independence"
+    id: "editorial-independence"
+  - level: 2
+    text: "Corrections"
+    id: "corrections"
 ---
-Pages are researched and written with AI assistance and may contain errors. Some outbound links may earn Deep Sea Vents a commission.
+Pages are researched and written with AI assistance and may contain errors. Outbound retailer links are not affiliate-tracked.
 
-## AI assistance
+## AI assistance {#ai-assistance}
 
 Research, drafting and page assembly are assisted by AI tools, followed by automated and editorial review. Content may contain mistakes; citations to primary and secondary sources are provided so that important claims can be verified independently.
 
-## Affiliate links
+## Affiliate links {#affiliate-links}
 
-Some outbound links are affiliate links, meaning the site may earn a commission on qualifying purchases made after clicking them, at no additional cost to you. As an Amazon Associate, Deep Sea Vents earns from qualifying purchases. Some eBay links on this page may earn a commission through the eBay Partner Network.
+Outbound links on this site are ordinary links: no affiliate tracking is configured for this build, and purchases made after following them do not earn the site a commission.
 
-## Editorial independence
+## Editorial independence {#editorial-independence}
 
 Commissions never determine what topics are covered or what conclusions are reached. Products are referenced only when they are relevant to the page topic, and pages are useful without any purchase.
+
+## Corrections {#corrections}
+
+Spotting an error? Report it via [the public issue tracker](https://github.com/branchoria-sites/website-20261223_223230-hydrothermal-vents/issues) and it will be reviewed.

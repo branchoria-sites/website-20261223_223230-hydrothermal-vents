@@ -4,9 +4,9 @@
   "scroll_offset": {
     "css_constructs": {
       "custom_property_definitions": 418,
-      "declarations": 8579,
-      "rule_blocks": 2581,
-      "rules_with_declarations": 2577
+      "declarations": 8741,
+      "rule_blocks": 2625,
+      "rules_with_declarations": 2621
     },
     "custom_property_scopes": {
       "--accent": {
@@ -1208,6 +1208,8 @@
     "fixed_width_violations": 0,
     "long_word_policy_contexts": [
       "blockquote",
+      "dd",
+      "dt",
       "h1",
       "p",
       "td",
@@ -1215,7 +1217,7 @@
     ],
     "long_word_policy_present": true,
     "page_overflow_clip_present": true,
-    "rule_count": 2564,
+    "rule_count": 2608,
     "schema_version": 2,
     "small_phone_viewport_px": 320,
     "text_contexts": [
@@ -1275,6 +1277,7 @@
       ".content-enhancement--tension",
       ".ct-expand-toggle-text",
       ".ct-node-content",
+      ".ed-home-card-body",
       ".endnotes-entry",
       ".endnotes-entry-list",
       ".endnotes-entry.is-hidden-endnote",
