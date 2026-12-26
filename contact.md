@@ -3,7 +3,7 @@ layout: default
 title: "Contact"
 permalink: /contact/
 description: "How to contact the publishers of Deep Sea Vents."
-last_modified_at: "2026-12-26 00:28:13"
+last_modified_at: "2026-12-26 06:45:49"
 structured_data_article: false
 toc_items:
   - level: 2

@@ -7931,8 +7931,8 @@ body.profile-editorial .topic-card-grid-featured,
 
 /* Visual DNA overrides (deterministic per site) */
 :root {
-  --font-heading-stack: "Outfit", "Outfit Fallback", "Avenir Next", "Segoe UI", sans-serif;
-  --font-body-stack: "Newsreader", "Newsreader Fallback", Georgia, serif;
+  --font-heading-stack: "Sora", "Sora Fallback", "Avenir Next", "Segoe UI", sans-serif;
+  --font-body-stack: "Public Sans", "Public Sans Fallback", "Segoe UI", sans-serif;
   --brand: #205fa8;
   --brand-dark: #19457b;
   --accent: #b25300;

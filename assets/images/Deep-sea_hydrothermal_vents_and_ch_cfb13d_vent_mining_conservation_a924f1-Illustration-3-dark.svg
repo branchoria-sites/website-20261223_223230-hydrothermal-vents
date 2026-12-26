@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" data-theme="dark" data-semantic-intent="sequence" data-relation-type="sequence" data-site-visual-identity="signal-cobalt" role="img">
-  <title>ISA Exploration to Exploitation Path</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" data-theme="dark" data-semantic-intent="taxonomy_list" data-relation-type="taxonomy" data-site-visual-identity="signal-cobalt" role="img">
+  <title>Hydrothermal Vent Data Gaps</title>
   <style>:root {
     --background: #0f172a;
     --panel: #1e293b;
@@ -176,154 +176,172 @@
     --accent-text-12: #c2410c;
 }</style>
   <rect x="0" y="0" width="1920" height="1080" fill="#0f172a" stroke="none" id="programmatic_background"/>
-  <line id="HEADER_DECOR" x1="960.0" x2="1080.0" y1="135.0" y2="135.0" stroke="var(--accent-1)" stroke-width="6" stroke-linecap="round"/>
+  <line id="HEADER_DECOR" x1="960.0" x2="1080.0" y1="75.0" y2="75.0" stroke="var(--accent-1)" stroke-width="6" stroke-linecap="round"/>
   <defs>
-    <pattern id="svgdd078d3a-napkin-hatch" patternUnits="userSpaceOnUse" width="12" height="12">
-      <path d="M -3 12 L 12 -3 M 0 15 L 15 0" fill="none" stroke="var(--primary-text)" stroke-width="1" stroke-opacity="0.05"/>
-    </pattern>
-    <filter id="svgdd078d3a-shadow" x="-30%" y="-30%" width="160%" height="160%">
-      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="var(--shadow-color)" flood-opacity="0.08"/>
-      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="var(--shadow-color)" flood-opacity="0.12"/>
+    <filter id="svgd351cc8f-neon-glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
     </filter>
-    <marker id="svgdd078d3a-arrowhead" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
-      <path d="M 0 0 L 10 5 L 0 10 Z" fill="var(--accent-1)"/>
-    </marker>
-    <filter id="svgdd078d3a-text-glow" x="-20%" y="-20%" width="140%" height="140%">
-      <feDropShadow dx="0" dy="0" stdDeviation="2" flood-color="var(--shadow-color)" flood-opacity="0.4"/>
-    </filter>
-    <radialGradient id="svgdd078d3a-universal-edge-vignette" cx="50%" cy="50%" r="72%">
+    <radialGradient id="svgd351cc8f-universal-edge-vignette" cx="50%" cy="50%" r="72%">
       <stop offset="0%" stop-color="var(--background)" stop-opacity="0"/>
       <stop offset="72%" stop-color="var(--background)" stop-opacity="0.12"/>
       <stop offset="100%" stop-color="var(--primary-text)" stop-opacity="0.08"/>
     </radialGradient>
-    <linearGradient id="svgdd078d3a-universal-surface-sheen" x1="0%" y1="0%" x2="100%" y2="100%">
+    <linearGradient id="svgd351cc8f-universal-surface-sheen" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="var(--art-sheen)" stop-opacity="var(--art-sheen-opacity)"/>
       <stop offset="46%" stop-color="var(--art-sheen)" stop-opacity="0.035"/>
       <stop offset="100%" stop-color="var(--art-panel-tint)" stop-opacity="0.14"/>
     </linearGradient>
-    <radialGradient id="svgdd078d3a-universal-icon-aura" cx="50%" cy="42%" r="64%">
+    <radialGradient id="svgd351cc8f-universal-icon-aura" cx="50%" cy="42%" r="64%">
       <stop offset="0%" stop-color="var(--art-glow)" stop-opacity="var(--art-glow-opacity)"/>
       <stop offset="100%" stop-color="var(--background)" stop-opacity="0"/>
     </radialGradient>
-    <marker id="svgdd078d3a-PHX_SEQUENCE_DIRECTION_ARROW" markerWidth="18" markerHeight="18" refX="16" refY="9" orient="auto" markerUnits="userSpaceOnUse">
-      <path d="M 0 0 L 18 9 L 0 18 Z" fill="var(--muted-text)" opacity="0.9"/>
+    <radialGradient id="svgd351cc8f-tree-roots-art-glow" cx="50%" cy="52%" r="68%">
+      <stop offset="0%" stop-color="var(--inverse-text)" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="var(--background)" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="svgd351cc8f-tree-roots-art-sheen" x1="16%" y1="0%" x2="86%" y2="100%">
+      <stop offset="0%" stop-color="var(--inverse-text)" stop-opacity="0.22"/>
+      <stop offset="52%" stop-color="var(--inverse-text)" stop-opacity="0.035"/>
+      <stop offset="100%" stop-color="var(--background)" stop-opacity="0.14"/>
+    </linearGradient>
+    <filter id="svgd351cc8f-text-glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="0" stdDeviation="2" flood-color="var(--shadow-color)" flood-opacity="0.4"/>
+    </filter>
+    <filter id="svgd351cc8f-shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="var(--shadow-color)" flood-opacity="0.08"/>
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="var(--shadow-color)" flood-opacity="0.12"/>
+    </filter>
+    <marker id="svgd351cc8f-arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 10 3.5, 0 7" fill="var(--muted-text)" opacity="0.6"/>
     </marker>
   </defs>
   <rect width="100%" height="100%" fill="var(--background)" id="CANVAS_BG"/>
-  <rect width="100%" height="100%" fill="url(#svgdd078d3a-napkin-hatch)"/>
-  <rect id="UNIVERSAL_EDGE_VIGNETTE" width="100%" height="100%" fill="url(#svgdd078d3a-universal-edge-vignette)" opacity="0.62"/>
-  <text id="TITLE" x="960.0" y="128.0" text-anchor="middle" font-size="63" font-weight="700" fill="#f1f5f9" style="font-size: 69px; font-family: 'Segoe UI Variable Display', 'Aptos Display', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 800; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1; letter-spacing:-1.2px;" data-final-font-size="69">
-    <tspan x="960.0" dy="0.00px">ISA Exploration to Exploitation Path</tspan>
-  </text>
-  <rect id="TITLE_FRAME" x="134" y="59" width="1652" height="103" fill="none"/>
-  <g id="DIAGRAM_SCALER" transform="translate(19.2, 7.2) scale(0.98)">
-    <line x1="200" y1="330" x2="1720" y2="330" stroke="var(--muted-text)" stroke-width="1.5" opacity="0.18" stroke-linecap="round" marker-end="url(#svgdd078d3a-PHX_SEQUENCE_DIRECTION_ARROW)" data-direction-cue="forward"/>
-    <line x1="200" y1="775" x2="1720" y2="775" stroke="var(--muted-text)" stroke-width="1.5" opacity="0.18" stroke-linecap="round"/>
-    <line x1="1450" y1="574" x2="1450" y2="599" stroke="var(--muted-text)" stroke-width="1.5" opacity="0.18" stroke-linecap="round"/>
-    <rect x="688" y="316" width="54" height="28" rx="14" fill="var(--muted-text)" opacity="0.08"/>
-    <rect x="1178" y="316" width="54" height="28" rx="14" fill="var(--muted-text)" opacity="0.08"/>
-    <rect x="1436" y="572" width="28" height="30" rx="14" fill="var(--muted-text)" opacity="0.08"/>
-    <rect x="1178" y="761" width="54" height="28" rx="14" fill="var(--muted-text)" opacity="0.08"/>
-    <rect x="688" y="761" width="54" height="28" rx="14" fill="var(--muted-text)" opacity="0.08"/>
-    <g transform="translate(470.0, 330.0)">
-      <rect id="ITEM_1_BG" x="-210" y="-184" width="420" height="448" rx="28" fill="var(--panel)" fill-opacity="0.94" stroke="var(--accent-1)" stroke-width="1.8"/>
-      <rect id="ITEM_1_NODE" x="-68" y="-82" width="136" height="136" rx="40" fill="var(--background)" stroke="var(--accent-1)" stroke-width="2" stroke-opacity="0.58" data-badge-layer="outline"/>
-      <text id="ITEM_1_HEAD" x="0.0" y="95.0" text-anchor="middle" font-weight="bold" font-size="29" fill="var(--accent-text-1)" data-bg-id="ITEM_1_BG" fill-opacity="1.0" stroke="none" style="font-size: 31px; font-family: 'Segoe UI Variable Display', 'Aptos Display', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 700; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1; letter-spacing:-0.4px;" data-final-font-size="31">
-        <tspan x="0.0" dy="0.00px">Surveying Phase</tspan>
-      </text>
-      <rect id="ITEM_1_HEAD_FRAME" x="-190" y="95" width="380" height="50" fill="none"/>
-      <text id="ITEM_1_BODY" x="0.0" y="144.0" text-anchor="middle" font-size="21" fill="var(--primary-text)" data-bg-id="ITEM_1_BG" style="font-size: 23px; font-family: 'Segoe UI Variable Text', 'Aptos', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 400; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1;" data-final-font-size="23">
-        <tspan x="0.0" dy="0.00px">Remotely operated vehicles map</tspan>
-        <tspan x="0.0" dy="26.45px">deposit areas</tspan>
-      </text>
-      <rect id="ITEM_1_BODY_FRAME" x="-188" y="144" width="376" height="112" fill="none"/>
-      <g id="ITEM_1_ICON" transform="translate(-41.0, -55.0)" data-icon-size="82" fill="none" stroke="var(--accent-1)" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" data-badge-treatment="clean">
-        <circle cx="41.0" cy="41.0" r="32.800000000000004" fill="none" stroke="var(--primary-text)" stroke-width="2" opacity="0.5"/>
-      </g>
+  <ellipse id="TREE-ROOTS_ART_GLOW" cx="960" cy="600" rx="720" ry="390" fill="url(#svgd351cc8f-tree-roots-art-glow)" opacity="0.90"/>
+  <rect id="UNIVERSAL_EDGE_VIGNETTE" width="100%" height="100%" fill="url(#svgd351cc8f-universal-edge-vignette)" opacity="0.62"/>
+  <!-- Subtle dirt/background texture behind roots -->
+  <rect x="0" y="280" width="1920" height="800" fill="var(--primary-text)" opacity="0.04"/>
+  <g transform="translate(0, 0)">
+    <!-- Ground Line -->
+    <path d="M 0 280 L 1920 280" fill="none" stroke="var(--primary-text)" stroke-width="4" stroke-dasharray="10 20" opacity="0.3"/>
+    <!-- Tree Canopy -->
+    <g id="TREE_CANOPY" opacity="0.58">
+      <circle cx="900.0" cy="240" r="70" fill="var(--panel)" stroke="var(--primary-text)" stroke-width="2"/>
+      <circle cx="1020.0" cy="240" r="70" fill="var(--panel)" stroke="var(--primary-text)" stroke-width="2"/>
+      <circle cx="960.0" cy="230" r="80" fill="var(--panel)" stroke="var(--primary-text)" stroke-width="2"/>
+      <circle cx="960.0" cy="190" r="40" fill="var(--panel)" stroke="var(--primary-text)" stroke-width="2"/>
     </g>
-    <g transform="translate(960.0, 330.0)">
-      <rect id="ITEM_2_BG" x="-210" y="-184" width="420" height="448" rx="28" fill="var(--panel)" fill-opacity="0.94" stroke="var(--accent-2)" stroke-width="1.8"/>
-      <rect id="ITEM_2_NODE" x="-68" y="-82" width="136" height="136" rx="40" fill="var(--background)" stroke="var(--accent-2)" stroke-width="2" stroke-opacity="0.58" data-badge-layer="outline"/>
-      <text id="ITEM_2_HEAD" x="0.0" y="95.0" text-anchor="middle" font-weight="bold" font-size="29" fill="var(--accent-text-2)" data-bg-id="ITEM_2_BG" fill-opacity="1.0" stroke="none" style="font-size: 31px; font-family: 'Segoe UI Variable Display', 'Aptos Display', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 700; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1; letter-spacing:-0.4px;" data-final-font-size="31">
-        <tspan x="0.0" dy="0.00px">Sampling Phase</tspan>
-      </text>
-      <rect id="ITEM_2_HEAD_FRAME" x="-190" y="95" width="380" height="50" fill="none"/>
-      <text id="ITEM_2_BODY" x="0.0" y="144.0" text-anchor="middle" font-size="21" fill="var(--primary-text)" data-bg-id="ITEM_2_BG" style="font-size: 23px; font-family: 'Segoe UI Variable Text', 'Aptos', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 400; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1;" data-final-font-size="23">
-        <tspan x="0.0" dy="0.00px">Collect material to establish</tspan>
-        <tspan x="0.0" dy="26.45px">scientific baselines</tspan>
-      </text>
-      <rect id="ITEM_2_BODY_FRAME" x="-188" y="144" width="376" height="112" fill="none"/>
-      <g id="ITEM_2_ICON" transform="translate(-41.0, -55.0)" data-icon-size="82" fill="none" stroke="var(--accent-2)" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" data-badge-treatment="clean">
-        <circle cx="41.0" cy="41.0" r="32.800000000000004" fill="none" stroke="var(--primary-text)" stroke-width="2" opacity="0.5"/>
-      </g>
+    <!-- Tree Trunk -->
+    <path d="M 910.0 280 C 910.0 245, 895.0 220, 900.0 190 L 1020.0 190 C 1025.0 220, 1010.0 245, 1010.0 280 Z" fill="var(--panel)" stroke="var(--primary-text)" stroke-width="2" filter="url(#svgd351cc8f-neon-glow)"/>
+    <!-- Trunk abstract rings -->
+    <ellipse cx="960.0" cy="242" rx="34.0" ry="44" fill="none" stroke="var(--background)" stroke-width="6" opacity="0.3"/>
+    <rect id="TITLE_FRAME" x="660.0" y="20" width="600" height="80" fill="none"/>
+    <text id="TITLE" x="960.0" y="89.0" font-size="34" font-weight="900" fill="#f1f5f9" text-anchor="middle" alignment-baseline="middle" style="font-size: 69px; font-family: 'Segoe UI Variable Display', 'Aptos Display', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 800; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1; letter-spacing:-1.2px;" data-final-font-size="69">
+      <tspan x="960.0" dy="0.00px">Hydrothermal Vent Data Gaps</tspan>
+    </text>
+  </g>
+  <g transform="translate(0, 0)">
+    <!-- Root Core Line -->
+    <path d="M 900.0 280 C 822.0 400.0, 588.0 420.0, 510.0 480" fill="none" stroke="var(--accent-1)" stroke-width="10" stroke-linecap="round" filter="url(#svgd351cc8f-neon-glow)" opacity="0.9"/>
+    <path d="M 900.0 280 C 822.0 400.0, 588.0 420.0, 510.0 480" fill="none" stroke="var(--background)" stroke-width="4" stroke-linecap="round"/>
+    <!-- Secondary stylistic root tendril -->
+    <path d="M 900.0 280 C 814.0 376.0, 556.0 392.0, 470.0 440" fill="none" stroke="var(--accent-1)" stroke-width="3" filter="url(#svgd351cc8f-neon-glow)" opacity="0.45"/>
+    <!-- Deep Root Terminal -->
+    <circle cx="510.0" cy="480" r="53" fill="none" stroke="var(--accent-1)" stroke-width="2" stroke-dasharray="8 4" opacity="0.6" display="none" data-suppressed-decoration="redundant-badge-ring"/>
+    <circle cx="510.0" cy="480" r="45" fill="var(--panel)" stroke="var(--accent-1)" stroke-width="4" filter="url(#svgd351cc8f-neon-glow)"/>
+    <circle id="ITEM_1_PAD" cx="510.00" cy="480.00" r="40.00" fill="var(--icon-pad-bg)" stroke="var(--semantic-risk)" stroke-width="2" opacity="1" stroke-opacity="0.72" data-badge-layer="pad"/>
+    <circle id="ITEM_1_PAD_INNER" cx="510.00" cy="480.00" r="31.20" fill="var(--semantic-risk)" fill-opacity="0.12" stroke="none" data-badge-layer="tint"/>
+    <g id="ITEM_1_ICON" transform="translate(485.0, 455)" data-icon-size="50" fill="none" stroke="var(--accent-1)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-badge-treatment="clean">
+      <circle cx="25.0" cy="25.0" r="20.0" fill="none" stroke="var(--semantic-risk)" stroke-width="2" opacity="0.5"/>
     </g>
-    <g transform="translate(1450.0, 330.0)">
-      <rect id="ITEM_3_BG" x="-210" y="-184" width="420" height="448" rx="28" fill="var(--panel)" fill-opacity="0.94" stroke="var(--accent-3)" stroke-width="1.8"/>
-      <rect id="ITEM_3_NODE" x="-68" y="-82" width="136" height="136" rx="40" fill="var(--background)" stroke="var(--accent-3)" stroke-width="2" stroke-opacity="0.58" data-badge-layer="outline"/>
-      <text id="ITEM_3_HEAD" x="0.0" y="95.0" text-anchor="middle" font-weight="bold" font-size="29" fill="var(--accent-text-3)" data-bg-id="ITEM_3_BG" fill-opacity="1.0" stroke="none" style="font-size: 31px; font-family: 'Segoe UI Variable Display', 'Aptos Display', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 700; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1; letter-spacing:-0.4px;" data-final-font-size="31">
-        <tspan x="0.0" dy="0.00px">Rule Negotiation</tspan>
-      </text>
-      <rect id="ITEM_3_HEAD_FRAME" x="-190" y="95" width="380" height="50" fill="none"/>
-      <text id="ITEM_3_BODY" x="0.0" y="144.0" text-anchor="middle" font-size="21" fill="var(--primary-text)" data-bg-id="ITEM_3_BG" style="font-size: 23px; font-family: 'Segoe UI Variable Text', 'Aptos', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 400; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1;" data-final-font-size="23">
-        <tspan x="0.0" dy="0.00px">Member states negotiate</tspan>
-        <tspan x="0.0" dy="26.45px">exploitation regulations</tspan>
-      </text>
-      <rect id="ITEM_3_BODY_FRAME" x="-188" y="144" width="376" height="112" fill="none"/>
-      <g id="ITEM_3_ICON" transform="translate(-41.0, -55.0)" data-icon-size="82" fill="none" stroke="var(--accent-3)" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" data-badge-treatment="clean">
-        <circle cx="41.0" cy="41.0" r="32.800000000000004" fill="none" stroke="var(--primary-text)" stroke-width="2" opacity="0.5"/>
-      </g>
+    <rect id="ITEM_1_TEXT_BG" x="47.0" y="414.0" width="416.0" height="222.0" rx="22" fill="var(--panel)" fill-opacity="0.97" stroke="var(--primary-text)" stroke-opacity="0.22" stroke-width="2.2"/>
+    <text id="ITEM_1_HEAD" data-bg-id="ITEM_1_TEXT_BG" x="445.0" y="430.0" font-weight="bold" font-size="25" fill="var(--semantic-risk)" text-anchor="end" fill-opacity="1.0" stroke="none" style="font-size: 31px; font-family: 'Segoe UI Variable Display', 'Aptos Display', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 700; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1; letter-spacing:-0.4px;" data-final-font-size="31">
+      <tspan x="445.0" dy="0.00px">Patchy Baselines</tspan>
+    </text>
+    <rect id="ITEM_1_HEAD_FRAME" x="125.0" y="430" width="320" height="40" fill="none"/>
+    <text id="ITEM_1_BODY" data-bg-id="ITEM_1_TEXT_BG" x="445.0" y="500.0" font-size="17" fill="var(--primary-text)" text-anchor="end" style="font-size: 23px; font-family: 'Segoe UI Variable Text', 'Aptos', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 400; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1;" data-final-font-size="23">
+      <tspan x="445.0" dy="0.00px">Lack of fine-scale survey work</tspan>
+      <tspan x="445.0" dy="26.45px">beyond site photographs</tspan>
+    </text>
+    <rect id="ITEM_1_BODY_FRAME" x="65" y="500" width="380" height="120" fill="none"/>
+  </g>
+  <g transform="translate(0, 0)">
+    <!-- Root Core Line -->
+    <path d="M 940.0 280 C 904.0 580.0, 796.0 630.0, 760.0 780" fill="none" stroke="var(--accent-2)" stroke-width="10" stroke-linecap="round" filter="url(#svgd351cc8f-neon-glow)" opacity="0.9"/>
+    <path d="M 940.0 280 C 904.0 580.0, 796.0 630.0, 760.0 780" fill="none" stroke="var(--background)" stroke-width="4" stroke-linecap="round"/>
+    <!-- Secondary stylistic root tendril -->
+    <path d="M 940.0 280 C 896.0 556.0, 764.0 602.0, 720.0 740" fill="none" stroke="var(--accent-2)" stroke-width="3" filter="url(#svgd351cc8f-neon-glow)" opacity="0.45"/>
+    <!-- Deep Root Terminal -->
+    <circle cx="760.0" cy="780" r="53" fill="none" stroke="var(--accent-2)" stroke-width="2" stroke-dasharray="8 4" opacity="0.6" display="none" data-suppressed-decoration="redundant-badge-ring"/>
+    <circle cx="760.0" cy="780" r="45" fill="var(--panel)" stroke="var(--accent-2)" stroke-width="4" filter="url(#svgd351cc8f-neon-glow)"/>
+    <circle id="ITEM_2_PAD" cx="760.00" cy="780.00" r="40.00" fill="var(--icon-pad-bg)" stroke="var(--semantic-risk)" stroke-width="2" opacity="1" stroke-opacity="0.72" data-badge-layer="pad"/>
+    <circle id="ITEM_2_PAD_INNER" cx="760.00" cy="780.00" r="31.20" fill="var(--semantic-risk)" fill-opacity="0.12" stroke="none" data-badge-layer="tint"/>
+    <g id="ITEM_2_ICON" transform="translate(735.0, 755)" data-icon-size="50" fill="none" stroke="var(--accent-2)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-badge-treatment="clean">
+      <circle cx="25.0" cy="25.0" r="20.0" fill="none" stroke="var(--semantic-risk)" stroke-width="2" opacity="0.5"/>
     </g>
-    <g transform="translate(1450.0, 775.0)">
-      <rect id="ITEM_4_BG" x="-210" y="-184" width="420" height="448" rx="28" fill="var(--panel)" fill-opacity="0.94" stroke="var(--accent-4)" stroke-width="1.8"/>
-      <rect id="ITEM_4_NODE" x="-68" y="-82" width="136" height="136" rx="40" fill="var(--background)" stroke="var(--accent-1)" stroke-width="2" stroke-opacity="0.58" data-badge-layer="outline"/>
-      <text id="ITEM_4_HEAD" x="0.0" y="95.0" text-anchor="middle" font-weight="bold" font-size="29" fill="var(--accent-text-1)" data-bg-id="ITEM_4_BG" fill-opacity="1.0" stroke="none" style="font-size: 31px; font-family: 'Segoe UI Variable Display', 'Aptos Display', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 700; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1; letter-spacing:-0.4px;" data-final-font-size="31">
-        <tspan x="0.0" dy="0.00px">Commercial Recovery</tspan>
-      </text>
-      <rect id="ITEM_4_HEAD_FRAME" x="-190" y="95" width="380" height="50" fill="none"/>
-      <text id="ITEM_4_BODY" x="0.0" y="144.0" text-anchor="middle" font-size="21" fill="var(--primary-text)" data-bg-id="ITEM_4_BG" style="font-size: 23px; font-family: 'Segoe UI Variable Text', 'Aptos', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 400; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1;" data-final-font-size="23">
-        <tspan x="0.0" dy="0.00px">Large scale extraction</tspan>
-        <tspan x="0.0" dy="26.45px">of sulphide mounds</tspan>
-      </text>
-      <rect id="ITEM_4_BODY_FRAME" x="-188" y="144" width="376" height="112" fill="none"/>
-      <g id="ITEM_4_ICON" transform="translate(-41.0, -55.0)" data-icon-size="82" fill="none" stroke="var(--accent-4)" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" data-badge-treatment="clean">
-        <circle cx="41.0" cy="41.0" r="32.800000000000004" fill="none" stroke="var(--primary-text)" stroke-width="2" opacity="0.5"/>
-      </g>
+    <rect id="ITEM_2_TEXT_BG" x="297.0" y="714.0" width="416.0" height="222.0" rx="22" fill="var(--panel)" fill-opacity="0.97" stroke="var(--primary-text)" stroke-opacity="0.22" stroke-width="2.2"/>
+    <text id="ITEM_2_HEAD" data-bg-id="ITEM_2_TEXT_BG" x="695.0" y="730.0" font-weight="bold" font-size="25" fill="var(--semantic-risk)" text-anchor="end" fill-opacity="1.0" stroke="none" style="font-size: 28px; font-family: 'Segoe UI Variable Display', 'Aptos Display', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 700; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1; letter-spacing:-0.4px;" data-final-font-size="28" data-text-shrink-ratio="0.903">
+      <tspan x="695.0" dy="0.00px">Connectivity</tspan>
+      <tspan x="695.0" dy="32.20px">Uncertainty</tspan>
+    </text>
+    <rect id="ITEM_2_HEAD_FRAME" x="375.0" y="730" width="320" height="40" fill="none"/>
+    <text id="ITEM_2_BODY" data-bg-id="ITEM_2_TEXT_BG" x="695.0" y="800.0" font-size="17" fill="var(--primary-text)" text-anchor="end" style="font-size: 23px; font-family: 'Segoe UI Variable Text', 'Aptos', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 400; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1;" data-final-font-size="23">
+      <tspan x="695.0" dy="0.00px">Unquantified larval exchange</tspan>
+      <tspan x="695.0" dy="26.45px">between isolated vent fields</tspan>
+    </text>
+    <rect id="ITEM_2_BODY_FRAME" x="315" y="800" width="380" height="120" fill="none"/>
+  </g>
+  <g transform="translate(0, 0)">
+    <!-- Root Core Line -->
+    <path d="M 980.0 280 C 1016.0 580.0, 1124.0 630.0, 1160.0 780" fill="none" stroke="var(--accent-3)" stroke-width="10" stroke-linecap="round" filter="url(#svgd351cc8f-neon-glow)" opacity="0.9"/>
+    <path d="M 980.0 280 C 1016.0 580.0, 1124.0 630.0, 1160.0 780" fill="none" stroke="var(--background)" stroke-width="4" stroke-linecap="round"/>
+    <!-- Secondary stylistic root tendril -->
+    <path d="M 980.0 280 C 1024.0 556.0, 1156.0 602.0, 1200.0 740" fill="none" stroke="var(--accent-3)" stroke-width="3" filter="url(#svgd351cc8f-neon-glow)" opacity="0.45"/>
+    <!-- Deep Root Terminal -->
+    <circle cx="1160.0" cy="780" r="53" fill="none" stroke="var(--accent-3)" stroke-width="2" stroke-dasharray="8 4" opacity="0.6" display="none" data-suppressed-decoration="redundant-badge-ring"/>
+    <circle cx="1160.0" cy="780" r="45" fill="var(--panel)" stroke="var(--accent-3)" stroke-width="4" filter="url(#svgd351cc8f-neon-glow)"/>
+    <circle id="ITEM_3_PAD" cx="1160.00" cy="780.00" r="40.00" fill="var(--icon-pad-bg)" stroke="var(--semantic-risk)" stroke-width="2" opacity="1" stroke-opacity="0.72" data-badge-layer="pad"/>
+    <circle id="ITEM_3_PAD_INNER" cx="1160.00" cy="780.00" r="31.20" fill="var(--semantic-risk)" fill-opacity="0.12" stroke="none" data-badge-layer="tint"/>
+    <g id="ITEM_3_ICON" transform="translate(1135.0, 755)" data-icon-size="50" fill="none" stroke="var(--accent-3)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-badge-treatment="clean">
+      <circle cx="25.0" cy="25.0" r="20.0" fill="none" stroke="var(--semantic-risk)" stroke-width="2" opacity="0.5"/>
     </g>
-    <g transform="translate(960.0, 775.0)">
-      <rect id="ITEM_5_BG" x="-210" y="-184" width="420" height="448" rx="28" fill="var(--panel)" fill-opacity="0.94" stroke="var(--accent-5)" stroke-width="1.8"/>
-      <rect id="ITEM_5_NODE" x="-68" y="-82" width="136" height="136" rx="40" fill="var(--background)" stroke="var(--accent-2)" stroke-width="2" stroke-opacity="0.58" data-badge-layer="outline"/>
-      <text id="ITEM_5_HEAD" x="0.0" y="95.0" text-anchor="middle" font-weight="bold" font-size="29" fill="var(--accent-text-2)" data-bg-id="ITEM_5_BG" fill-opacity="1.0" stroke="none" style="font-size: 31px; font-family: 'Segoe UI Variable Display', 'Aptos Display', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 700; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1; letter-spacing:-0.4px;" data-final-font-size="31">
-        <tspan x="0.0" dy="0.00px">Technical Scaling</tspan>
-      </text>
-      <rect id="ITEM_5_HEAD_FRAME" x="-190" y="95" width="380" height="50" fill="none"/>
-      <text id="ITEM_5_BODY" x="0.0" y="144.0" text-anchor="middle" font-size="21" fill="var(--primary-text)" data-bg-id="ITEM_5_BG" style="font-size: 23px; font-family: 'Segoe UI Variable Text', 'Aptos', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 400; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1;" data-final-font-size="23">
-        <tspan x="0.0" dy="0.00px">Overcoming engineering hurdles</tspan>
-        <tspan x="0.0" dy="26.45px">in deep water</tspan>
-      </text>
-      <rect id="ITEM_5_BODY_FRAME" x="-188" y="144" width="376" height="112" fill="none"/>
-      <g id="ITEM_5_ICON" transform="translate(-41.0, -55.0)" data-icon-size="82" fill="none" stroke="var(--accent-5)" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" data-badge-treatment="clean">
-        <circle cx="41.0" cy="41.0" r="32.800000000000004" fill="none" stroke="var(--primary-text)" stroke-width="2" opacity="0.5"/>
-      </g>
+    <rect id="ITEM_3_TEXT_BG" x="1207.0" y="714.0" width="416.0" height="222.0" rx="22" fill="var(--panel)" fill-opacity="0.97" stroke="var(--primary-text)" stroke-opacity="0.22" stroke-width="2.2"/>
+    <text id="ITEM_3_HEAD" data-bg-id="ITEM_3_TEXT_BG" x="1225.0" y="730.0" font-weight="bold" font-size="25" fill="var(--semantic-risk)" text-anchor="start" fill-opacity="1.0" stroke="none" style="font-size: 31px; font-family: 'Segoe UI Variable Display', 'Aptos Display', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 700; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1; letter-spacing:-0.4px;" data-final-font-size="31">
+      <tspan x="1225.0" dy="0.00px">Inferred Recovery</tspan>
+    </text>
+    <rect id="ITEM_3_HEAD_FRAME" x="1225.0" y="730" width="320" height="40" fill="none"/>
+    <text id="ITEM_3_BODY" data-bg-id="ITEM_3_TEXT_BG" x="1225.0" y="800.0" font-size="17" fill="var(--primary-text)" text-anchor="start" style="font-size: 23px; font-family: 'Segoe UI Variable Text', 'Aptos', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 400; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1;" data-final-font-size="23">
+      <tspan x="1225.0" dy="0.00px">Models used instead of observed</tspan>
+      <tspan x="1225.0" dy="26.45px">commercial mining outcomes</tspan>
+    </text>
+    <rect id="ITEM_3_BODY_FRAME" x="1225" y="800" width="380" height="120" fill="none"/>
+  </g>
+  <g transform="translate(0, 0)">
+    <!-- Root Core Line -->
+    <path d="M 1020.0 280 C 1098.0 400.0, 1332.0 420.0, 1410.0 480" fill="none" stroke="var(--accent-4)" stroke-width="10" stroke-linecap="round" filter="url(#svgd351cc8f-neon-glow)" opacity="0.9"/>
+    <path d="M 1020.0 280 C 1098.0 400.0, 1332.0 420.0, 1410.0 480" fill="none" stroke="var(--background)" stroke-width="4" stroke-linecap="round"/>
+    <!-- Secondary stylistic root tendril -->
+    <path d="M 1020.0 280 C 1106.0 376.0, 1364.0 392.0, 1450.0 440" fill="none" stroke="var(--accent-4)" stroke-width="3" filter="url(#svgd351cc8f-neon-glow)" opacity="0.45"/>
+    <!-- Deep Root Terminal -->
+    <circle cx="1410.0" cy="480" r="53" fill="none" stroke="var(--accent-4)" stroke-width="2" stroke-dasharray="8 4" opacity="0.6" display="none" data-suppressed-decoration="redundant-badge-ring"/>
+    <circle cx="1410.0" cy="480" r="45" fill="var(--panel)" stroke="var(--accent-4)" stroke-width="4" filter="url(#svgd351cc8f-neon-glow)"/>
+    <circle id="ITEM_4_PAD" cx="1410.00" cy="480.00" r="40.00" fill="var(--icon-pad-bg)" stroke="var(--semantic-risk)" stroke-width="2" opacity="1" stroke-opacity="0.72" data-badge-layer="pad"/>
+    <circle id="ITEM_4_PAD_INNER" cx="1410.00" cy="480.00" r="31.20" fill="var(--semantic-risk)" fill-opacity="0.12" stroke="none" data-badge-layer="tint"/>
+    <g id="ITEM_4_ICON" transform="translate(1385.0, 455)" data-icon-size="50" fill="none" stroke="var(--accent-4)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-badge-treatment="clean">
+      <circle cx="25.0" cy="25.0" r="20.0" fill="none" stroke="var(--semantic-risk)" stroke-width="2" opacity="0.5"/>
     </g>
-    <g transform="translate(470.0, 775.0)">
-      <rect id="ITEM_6_BG" x="-210" y="-184" width="420" height="448" rx="28" fill="var(--panel)" fill-opacity="0.94" stroke="var(--accent-6)" stroke-width="1.8"/>
-      <rect id="ITEM_6_NODE" x="-68" y="-82" width="136" height="136" rx="40" fill="var(--background)" stroke="var(--accent-6)" stroke-width="2" stroke-opacity="0.58" data-badge-layer="outline"/>
-      <text id="ITEM_6_HEAD" x="0.0" y="95.0" text-anchor="middle" font-weight="bold" font-size="29" fill="var(--accent-text-6)" data-bg-id="ITEM_6_BG" fill-opacity="1.0" stroke="none" style="font-size: 31px; font-family: 'Segoe UI Variable Display', 'Aptos Display', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 700; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1; letter-spacing:-0.4px;" data-final-font-size="31">
-        <tspan x="0.0" dy="0.00px">Financial Investment</tspan>
-      </text>
-      <rect id="ITEM_6_HEAD_FRAME" x="-190" y="95" width="380" height="50" fill="none"/>
-      <text id="ITEM_6_BODY" x="0.0" y="144.0" text-anchor="middle" font-size="21" fill="var(--primary-text)" data-bg-id="ITEM_6_BG" style="font-size: 23px; font-family: 'Segoe UI Variable Text', 'Aptos', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 400; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1;" data-final-font-size="23">
-        <tspan x="0.0" dy="0.00px">Securing capital for high cost</tspan>
-        <tspan x="0.0" dy="26.45px">operations</tspan>
-      </text>
-      <rect id="ITEM_6_BODY_FRAME" x="-188" y="144" width="376" height="112" fill="none"/>
-      <g id="ITEM_6_ICON" transform="translate(-41.0, -55.0)" data-icon-size="82" fill="none" stroke="var(--accent-6)" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" data-badge-treatment="clean">
-        <circle cx="41.0" cy="41.0" r="32.800000000000004" fill="none" stroke="var(--primary-text)" stroke-width="2" opacity="0.5"/>
-      </g>
-    </g>
-    <line id="PHX_SEQUENCE_MIDROUTE_ARROW_1" x1="932.0" y1="330.0" x2="988.0" y2="330.0" stroke="var(--muted-text)" opacity="0.92" stroke-width="5" stroke-linecap="round" marker-end="url(#svgdd078d3a-PHX_SEQUENCE_DIRECTION_ARROW)" data-direction-cue="forward"/>
+    <rect id="ITEM_4_TEXT_BG" x="1457.0" y="414.0" width="416.0" height="222.0" rx="22" fill="var(--panel)" fill-opacity="0.97" stroke="var(--primary-text)" stroke-opacity="0.22" stroke-width="2.2"/>
+    <text id="ITEM_4_HEAD" data-bg-id="ITEM_4_TEXT_BG" x="1475.0" y="430.0" font-weight="bold" font-size="25" fill="var(--semantic-risk)" text-anchor="start" fill-opacity="1.0" stroke="none" style="font-size: 31px; font-family: 'Segoe UI Variable Display', 'Aptos Display', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 700; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1; letter-spacing:-0.4px;" data-final-font-size="31">
+      <tspan x="1475.0" dy="0.00px">Genomic Gaps</tspan>
+    </text>
+    <rect id="ITEM_4_HEAD_FRAME" x="1475.0" y="430" width="320" height="40" fill="none"/>
+    <text id="ITEM_4_BODY" data-bg-id="ITEM_4_TEXT_BG" x="1475.0" y="500.0" font-size="17" fill="var(--primary-text)" text-anchor="start" style="font-size: 23px; font-family: 'Segoe UI Variable Text', 'Aptos', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 400; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1;" data-final-font-size="23">
+      <tspan x="1475.0" dy="0.00px">Undescribed diversity requiring</tspan>
+      <tspan x="1475.0" dy="26.45px">peer review of preprint analyses</tspan>
+    </text>
+    <rect id="ITEM_4_BODY_FRAME" x="1475" y="500" width="380" height="120" fill="none"/>
   </g>
   <text id="SOURCE_NOTE" x="134.0" y="1058.0" fill="var(--muted-text)" opacity="1" style="font-size: 23px; font-family: 'Segoe UI Variable Text', 'Aptos', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 400; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1;" data-final-font-size="23">
-    <tspan x="134.0" dy="0.00px">Source: Deep sea hydrothermal vents and ch vent mining conservation</tspan>
+    <tspan x="134.0" dy="0.00px">Source: Deep-Sea Mining vs Vent Conservation: Who Sets the Rules?</tspan>
   </text>
 </svg>

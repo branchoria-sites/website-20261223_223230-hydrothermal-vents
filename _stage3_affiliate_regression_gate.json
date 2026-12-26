@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-26T00:28:47",
+  "generated_at": "2026-12-26T06:46:39",
   "passed": true,
   "baseline": {
-    "article_pages": 6,
+    "article_pages": 11,
     "amazon_specific_pages": 0,
     "amazon_fallback_pages": 0,
     "ebay_specific_pages": 0,
@@ -14,25 +14,55 @@
         "ebay_specific": false,
         "ebay_fallback": false
       },
+      "Deep-sea_hydrothermal_vents_and_ch_cfb13d_1977_black_smoker_discovery_049f6a": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "Deep-sea_hydrothermal_vents_and_ch_cfb13d_black_vs_white_smokers_9c1d52": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "Deep-sea_hydrothermal_vents_and_ch_cfb13d_chemosynthesis_microbes_c07bd4": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "Deep-sea_hydrothermal_vents_and_ch_cfb13d_cold_seeps_serpentinisation_84352f": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
       "Deep-sea_hydrothermal_vents_and_ch_cfb13d_index": {
         "amazon_specific": false,
         "amazon_fallback": false,
         "ebay_specific": false,
         "ebay_fallback": false
       },
-      "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_biogeography_evolution_c40cc8": {
+      "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vents_origin_of_life_debate_66cd4f": {
         "amazon_specific": false,
         "amazon_fallback": false,
         "ebay_specific": false,
         "ebay_fallback": false
       },
-      "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_chemosynthesis_symbiosis_59b636": {
+      "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_animal_symbiosis_198299": {
         "amazon_specific": false,
         "amazon_fallback": false,
         "ebay_specific": false,
         "ebay_fallback": false
       },
-      "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_chimneys_smokers_d0e284": {
+      "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_geology_settings_98bb08": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_larval_dispersal_6743f1": {
         "amazon_specific": false,
         "amazon_fallback": false,
         "ebay_specific": false,
@@ -47,7 +77,7 @@
     }
   },
   "current": {
-    "article_pages": 6,
+    "article_pages": 11,
     "amazon_specific_pages": 0,
     "amazon_fallback_pages": 0,
     "ebay_specific_pages": 0,
@@ -59,25 +89,55 @@
         "ebay_specific": false,
         "ebay_fallback": false
       },
+      "Deep-sea_hydrothermal_vents_and_ch_cfb13d_1977_black_smoker_discovery_049f6a": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "Deep-sea_hydrothermal_vents_and_ch_cfb13d_black_vs_white_smokers_9c1d52": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "Deep-sea_hydrothermal_vents_and_ch_cfb13d_chemosynthesis_microbes_c07bd4": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "Deep-sea_hydrothermal_vents_and_ch_cfb13d_cold_seeps_serpentinisation_84352f": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
       "Deep-sea_hydrothermal_vents_and_ch_cfb13d_index": {
         "amazon_specific": false,
         "amazon_fallback": false,
         "ebay_specific": false,
         "ebay_fallback": false
       },
-      "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_biogeography_evolution_c40cc8": {
+      "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vents_origin_of_life_debate_66cd4f": {
         "amazon_specific": false,
         "amazon_fallback": false,
         "ebay_specific": false,
         "ebay_fallback": false
       },
-      "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_chemosynthesis_symbiosis_59b636": {
+      "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_animal_symbiosis_198299": {
         "amazon_specific": false,
         "amazon_fallback": false,
         "ebay_specific": false,
         "ebay_fallback": false
       },
-      "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_chimneys_smokers_d0e284": {
+      "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_geology_settings_98bb08": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_larval_dispersal_6743f1": {
         "amazon_specific": false,
         "amazon_fallback": false,
         "ebay_specific": false,
@@ -91,7 +151,7 @@
       }
     }
   },
-  "shared_pages_compared": 6,
+  "shared_pages_compared": 11,
   "regressions": [],
   "commerce_intent": null,
   "commerce_intent_reason": "no_brief",

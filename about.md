@@ -3,7 +3,7 @@ layout: default
 title: "About Deep Sea Vents"
 permalink: /about/
 description: "What Deep Sea Vents covers and how its content is produced."
-last_modified_at: "2026-12-26 00:28:13"
+last_modified_at: "2026-12-26 06:45:49"
 structured_data_article: false
 toc_items:
   - level: 2

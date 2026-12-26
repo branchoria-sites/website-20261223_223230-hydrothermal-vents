@@ -1,20 +1,35 @@
 sidebar_generated:
 - title: Deep sea hydrothermal vents and chemosynthesis
-  title_full: How Deep-Sea Vents Turn Chemicals Into Sunless Ecosystems
+  title_full: How Deep-Sea Vents Build Living Worlds Without Sunlight
   url: /deep-sea-hydrothermal-vents/
   children:
+  - title: 1977 Discovery
+    title_full: How the 1977 Black Smoker Discovery Changed Marine Biology | Deep Sea Vents
+    url: /how-the-1977-black-smoker-discovery/
+  - title: Black vs White
+    title_full: 'Black Smokers vs White Smokers: Why Vent Fluids Differ | Deep Sea Vents'
+    url: /black-smokers-vs-white-smokers-why-vent/
+  - title: Chemosynthetic Microbes
+    title_full: How Vent Microbes Make Food From Chemicals, Not Sunlight | Deep Sea Vents
+    url: /chemosynthetic-microbes/
   - title: Mining and Protection
-    title_full: Can Deep-Sea Mining Be Regulated Without Losing Vent Ecosystems? | Deep Sea Vents
+    title_full: 'Deep-Sea Mining vs Vent Conservation: Who Sets the Rules? | Deep Sea Vents'
     url: /mining-and-protection/
-  - title: Vent Biogeography
-    title_full: Why Vent Species Differ Across Oceans and Recolonise New Fields | Deep Sea Vents
-    url: /why-vent-species-differ-across-oceans/
-  - title: Vent Chimneys
-    title_full: Why Black and White Smokers Build Such Different Chimneys | Deep Sea Vents
-    url: /why-black-and-white-smokers-build/
-  - title: Vent Symbiosis
-    title_full: How Tubeworms, Clams and Yeti Crabs Live on Chemical Energy | Deep Sea Vents
-    url: /how-tubeworms-clams-and-yeti-crabs-live/
+  - title: Origin of Life
+    title_full: Are Hydrothermal Vents the Cradle of Life? | Deep Sea Vents
+    url: /are-hydrothermal-vents-the-cradle/
+  - title: Seeps
+    title_full: 'Beyond Black Smokers: Cold Seeps and Serpentinisation Vents | Deep Sea Vents'
+    url: /beyond-black-smokers-cold-seeps/
+  - title: Tubeworms and Symbionts
+    title_full: 'Tubeworms, Giant Clams and Yeti Crabs: Life by Symbiosis | Deep Sea Vents'
+    url: /tubeworms-and-symbionts/
+  - title: Vent Dispersal
+    title_full: How Vent Larvae Cross Thousands of Kilometres of Seafloor | Deep Sea Vents
+    url: /how-vent-larvae-cross-thousands/
+  - title: Where Vents Form
+    title_full: 'Where Hydrothermal Vents Form: Ridges, Arcs and Back-Arc Basins | Deep Sea Vents'
+    url: /where-vents-form/
   - title: All Topics
     title_full: 'Deep sea hydrothermal vents and chemosynthesis: All Topics | Deep Sea Vents'
     url: /deep-sea-hydrothermal-vents-and-chemosynthesis/contents/

@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-26T00:28:45.496616Z",
+  "generated_at_utc": "2026-12-26T06:46:37.256425Z",
   "mode": "warn_only",
   "summary": {
-    "pages_with_stage2_metadata": 5,
+    "pages_with_stage2_metadata": 10,
     "pages_with_zero_infographics": 1,
     "pages_review_recommended": 1,
     "warning_reason_counts": {
@@ -26,22 +26,22 @@
     },
     {
       "basename": "Deep-sea_hydrothermal_vents_and_ch_cfb13d",
-      "title": "How Deep Sea Vents Turn Chemicals Into Sunless Ecosystems",
+      "title": "How Deep Sea Vents Build Living Worlds Without Sunlight",
       "infographic_count": 3,
       "templates": [
         "timeline_chain",
-        "versus",
-        "structure_petal"
+        "cards_grid",
+        "comparison_columns"
       ],
       "roles": [
         "chronology",
-        "comparison",
-        "taxonomy"
+        "summary",
+        "comparison"
       ],
       "titles": [
-        "Galápagos Rift and East Pacific Rise History",
-        "Black and White Smoker Mineralogy",
-        "Riftia pachyptila and Kiwa hirsuta Symbioses"
+        "Hydrothermal Vent Circulation Layers",
+        "Chemosynthetic Symbiosis Models",
+        "Black Smoker vs White Smoker"
       ],
       "role_diversity_count": 3,
       "max_title_similarity": 0.0,
@@ -49,61 +49,109 @@
       "warning_reasons": []
     },
     {
-      "basename": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_biogeography_evolution_c40cc8",
-      "title": "Why Vent Species Differ Across Oceans and Recolonise New Fields",
+      "basename": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_1977_black_smoker_discovery_049f6a",
+      "title": "How the 1977 Black Smoker Discovery Changed Marine Biology",
       "infographic_count": 3,
       "templates": [
-        "timeline_history",
-        "fact_box_sidebar",
-        "tree_map"
+        "timeline_staircase",
+        "quadrant",
+        "fact_box_sidebar"
       ],
       "roles": [
         "chronology",
-        "summary",
+        "comparison",
+        "summary"
+      ],
+      "titles": [
+        "Galápagos Rift to East Pacific Rise",
+        "Deep Sea Energy Pathway Transition",
+        "Rose Garden Vent Ecosystem Components"
+      ],
+      "role_diversity_count": 3,
+      "max_title_similarity": 0.0,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_black_vs_white_smokers_9c1d52",
+      "title": "Black Smokers vs White Smokers: Why Vent Fluids Differ",
+      "infographic_count": 3,
+      "templates": [
+        "tug_of_war",
+        "process_chevrons",
+        "pyramid_levels"
+      ],
+      "roles": [
+        "other",
+        "process",
         "taxonomy"
       ],
       "titles": [
-        "Life Cycle of Vent Chimneys",
-        "Drivers of Vent Provinciality",
-        "Global Vent Biogeographic Provinces"
+        "Kali Chimney and White Smoker Comparison",
+        "Endeavour Field Fluid Circulation",
+        "Lost City Alkaline System Types"
       ],
-      "role_diversity_count": 3,
-      "max_title_similarity": 0.167,
+      "role_diversity_count": 2,
+      "max_title_similarity": 0.0,
       "review_recommended": false,
       "warning_reasons": []
     },
     {
-      "basename": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_chemosynthesis_symbiosis_59b636",
-      "title": "How Tubeworms, Clams and Yeti Crabs Live on Chemical Energy",
+      "basename": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_chemosynthesis_microbes_c07bd4",
+      "title": "How Vent Microbes Make Food From Chemicals, Not Sunlight",
       "infographic_count": 3,
       "templates": [
-        "process_chevrons",
-        "myth_facts",
-        "diverging_bars"
+        "diverging_bars",
+        "cards_grid",
+        "venn"
       ],
       "roles": [
-        "process",
-        "myth_busting",
-        "data"
+        "data",
+        "summary",
+        "comparison"
       ],
       "titles": [
-        "*Riftia pachyptila* Nutrient Flow",
-        "Deep Sea Vent Feeding Strategies",
-        "Hydrothermal Vent Evidence Tiers"
+        "Fuel Oxidant Pairings in Black Smoker Fluids",
+        "Microbial Specialists of Hydrothermal Vents",
+        "Productivity Limits of Chemolithoautotrophic Vents"
       ],
       "role_diversity_count": 3,
-      "max_title_similarity": 0.125,
+      "max_title_similarity": 0.143,
       "review_recommended": false,
       "warning_reasons": []
     },
     {
-      "basename": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_chimneys_smokers_d0e284",
-      "title": "Why Black and White Smokers Build Such Different Chimneys",
+      "basename": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_cold_seeps_serpentinisation_84352f",
+      "title": "Beyond Black Smokers: Cold Seeps and Serpentinisation Vents",
       "infographic_count": 3,
       "templates": [
-        "quadrant",
-        "process_steps",
+        "comparison_columns",
+        "timeline_chain",
         "cards_grid"
+      ],
+      "roles": [
+        "comparison",
+        "chronology",
+        "summary"
+      ],
+      "titles": [
+        "Cold Seeps vs Serpentinisation",
+        "Lost City Carbonate Formation",
+        "Chemosynthetic Habitat Vulnerabilities"
+      ],
+      "role_diversity_count": 3,
+      "max_title_similarity": 0.0,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_animal_symbiosis_198299",
+      "title": "Tubeworms, Giant Clams and Yeti Crabs: Life by Symbiosis",
+      "infographic_count": 3,
+      "templates": [
+        "versus",
+        "process_steps",
+        "list_vertical"
       ],
       "roles": [
         "comparison",
@@ -111,36 +159,108 @@
         "summary"
       ],
       "titles": [
-        "Black vs White Smoker Plumes",
-        "Hydrothermal Vent Formation Cycle",
-        "Hydrothermal Vent Data Types"
+        "Hydrothermal Vent Symbiosis Strategies",
+        "Riftia pachyptila Chemical Processing",
+        "Microbial Transmission in Vent Fauna"
       ],
       "role_diversity_count": 3,
-      "max_title_similarity": 0.333,
+      "max_title_similarity": 0.143,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_geology_settings_98bb08",
+      "title": "Where Hydrothermal Vents Form: Ridges, Arcs and Back Arc Basins",
+      "infographic_count": 3,
+      "templates": [
+        "quadrant",
+        "timeline_history",
+        "fact_box_sidebar"
+      ],
+      "roles": [
+        "comparison",
+        "chronology",
+        "summary"
+      ],
+      "titles": [
+        "Lau Basin Geological Diversity",
+        "Mid ocean Ridge Vent Formation",
+        "Pacific Ring of Fire Volcanic Arcs"
+      ],
+      "role_diversity_count": 3,
+      "max_title_similarity": 0.0,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_larval_dispersal_6743f1",
+      "title": "How Vent Larvae Cross Thousands of Kilometres of Seafloor",
+      "infographic_count": 3,
+      "templates": [
+        "myth_facts",
+        "tree_map",
+        "structure_anatomy"
+      ],
+      "roles": [
+        "myth_busting",
+        "taxonomy",
+        "taxonomy"
+      ],
+      "titles": [
+        "Deep Sea Vent Larval Evidence Types",
+        "Metapopulation Strategies of Vent Species",
+        "Connectivity Risks for Deep Sea Mining"
+      ],
+      "role_diversity_count": 2,
+      "max_title_similarity": 0.222,
       "review_recommended": false,
       "warning_reasons": []
     },
     {
       "basename": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_mining_conservation_a924f1",
-      "title": "Can Deep Sea Mining Be Regulated Without Losing Vent Ecosystems?",
+      "title": "Deep Sea Mining vs Vent Conservation: Who Sets the Rules?",
       "infographic_count": 3,
       "templates": [
+        "versus",
         "list_vertical",
-        "comparison_columns",
-        "process_pipeline"
+        "tree_roots"
       ],
       "roles": [
-        "summary",
         "comparison",
-        "process"
+        "summary",
+        "taxonomy"
       ],
       "titles": [
-        "Hydrothermal Vent Habitat Disturbances",
-        "Moratorium vs Adaptive Management Debates",
-        "ISA Exploration to Exploitation Path"
+        "ISA vs National Mining Jurisdictions",
+        "IUCN Red List Species Risks",
+        "Hydrothermal Vent Data Gaps"
       ],
       "role_diversity_count": 3,
       "max_title_similarity": 0.0,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vents_origin_of_life_debate_66cd4f",
+      "title": "Are Hydrothermal Vents the Cradle of Life?",
+      "infographic_count": 3,
+      "templates": [
+        "diverging_bars",
+        "structure_anatomy",
+        "venn"
+      ],
+      "roles": [
+        "data",
+        "taxonomy",
+        "comparison"
+      ],
+      "titles": [
+        "Black Smokers vs. Alkaline Vents",
+        "Alkaline Vent Metabolic Drivers",
+        "RNA World vs. Metabolism First Models"
+      ],
+      "role_diversity_count": 3,
+      "max_title_similarity": 0.125,
       "review_recommended": false,
       "warning_reasons": []
     }

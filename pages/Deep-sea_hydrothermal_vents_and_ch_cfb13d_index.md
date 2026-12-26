@@ -10,10 +10,10 @@ page_heading_title: 'Deep sea hydrothermal vents and chemosynthesis: All Topics'
 nav_short_title: All Topics
 permalink: /deep-sea-hydrothermal-vents-and-chemosynthesis/contents/
 description: Guide to sub-topic pages of Deep sea hydrothermal vents and chemosynthesis,
-  covering Vent Biogeography, Vent Symbiosis and Vent Chimneys and more.
+  covering 1977 Discovery, Black vs White and Chemosynthetic Microbes and more.
 breadcrumb_title: 'Deep sea hydrothermal vents and chemosynthesis: All Topics'
-date: '2026-12-26 00:25:35'
-last_modified_at: '2026-12-26 00:25:35'
+date: '2026-12-26 06:44:39'
+last_modified_at: '2026-12-26 06:44:39'
 media_optional: true
 layout: default
 is_topic_index: true
@@ -26,16 +26,21 @@ parent_title: Deep sea hydrothermal vents and chemosynthesis
 parent_nav_short_title: Deep sea hydrothermal vents and chemosynthesis
 parent_permalink: /deep-sea-hydrothermal-vents/
 header:
-  og_image: /assets/images/Deep-sea_hydrothermal_vents_and_ch_cfb13d-overview-social-9b21282b1c.jpg
-social_image_alt: Preview card for "How Deep Sea Vents Turn Chemicals Into Sunless
-  Ecosystems", with A deep-sea research submersible illuminates a black-smoker chimney
-  crowded with tube worms and pale microbial mats, beside the title.
+  og_image: /assets/images/Deep-sea_hydrothermal_vents_and_ch_cfb13d-overview-social-e689cf9735.jpg
+social_image_alt: Preview card for "How Deep Sea Vents Build Living Worlds Without
+  Sunlight", with A tall dark mineral chimney on the seafloor venting a black particle-filled
+  plume into cold seawater, ringed at its beside the title.
 ---
 ## Explore Topics in Deep sea hydrothermal vents and chemosynthesis {#explore-topics-in-deep-sea-hydrothermal-vents-and-chemosynthesis}
 
 The following pages expand on the main [Deep sea hydrothermal vents and chemosynthesis]({{ '/deep-sea-hydrothermal-vents/' | relative_url }}) page and cover its key branches in.
 
-- [Vent Biogeography]({{ '/why-vent-species-differ-across-oceans/' | relative_url }})
-- [Vent Symbiosis]({{ '/how-tubeworms-clams-and-yeti-crabs-live/' | relative_url }})
-- [Vent Chimneys]({{ '/why-black-and-white-smokers-build/' | relative_url }})
+- [1977 Discovery]({{ '/how-the-1977-black-smoker-discovery/' | relative_url }})
+- [Black vs White]({{ '/black-smokers-vs-white-smokers-why-vent/' | relative_url }})
+- [Chemosynthetic Microbes]({{ '/chemosynthetic-microbes/' | relative_url }})
+- [Seeps]({{ '/beyond-black-smokers-cold-seeps/' | relative_url }})
+- [Tubeworms and Symbionts]({{ '/tubeworms-and-symbionts/' | relative_url }})
+- [Where Vents Form]({{ '/where-vents-form/' | relative_url }})
+- [Vent Dispersal]({{ '/how-vent-larvae-cross-thousands/' | relative_url }})
 - [Mining and Protection]({{ '/mining-and-protection/' | relative_url }})
+- [Origin of Life]({{ '/are-hydrothermal-vents-the-cradle/' | relative_url }})

@@ -2,42 +2,42 @@
   "selection_strategy": "legacy-resolvers",
   "ui_priority": "home-first",
   "site_shape": {
-    "report_count": 5,
+    "report_count": 10,
     "max_level": 2,
     "deep_report_count": 0,
     "level_1_count": 1,
     "level_counts": {
       "1": 1,
-      "2": 4
+      "2": 9
     },
-    "max_children_any_node": 4,
-    "p90_children": 4,
-    "p90_topic_children": 4,
-    "avg_children": 4.0,
-    "primary_branch_count": 4,
-    "visible_nodes_depth_2": 5,
-    "visible_nodes_depth_3": 5,
+    "max_children_any_node": 9,
+    "p90_children": 9,
+    "p90_topic_children": 9,
+    "avg_children": 9.0,
+    "primary_branch_count": 9,
+    "visible_nodes_depth_2": 10,
+    "visible_nodes_depth_3": 10,
     "max_depth": 1,
-    "max_breadth": 4,
+    "max_breadth": 9,
     "breadth_by_depth": {
       "0": 1,
-      "1": 4
+      "1": 9
     },
-    "p90_card_title_length": 19,
-    "p90_page_title_length": 57,
-    "root_density_tier": "sparse",
+    "p90_card_title_length": 23,
+    "p90_page_title_length": 55,
+    "root_density_tier": "balanced",
     "top_branch_density_counts": {
       "sparse": 0,
-      "balanced": 1,
-      "dense": 0,
+      "balanced": 0,
+      "dense": 1,
       "very-dense": 0
     },
     "long_card_title_branch_count": 0,
-    "p90_title_length": 19,
+    "p90_title_length": 23,
     "long_title_branch_count": 0,
     "single_root_tree": true,
     "topic_labels": [
-      "How Deep Sea Vents Turn Chemicals Into Sunless Ecosystems"
+      "How Deep Sea Vents Build Living Worlds Without Sunlight"
     ]
   },
   "selected": {
@@ -47,8 +47,8 @@
     "visual_profile": "editorial",
     "layout_archetype": "magazine",
     "home_layout_mode": "vertical",
-    "auto_home_layout_mode": "cluster",
-    "hierarchy_viz_mode": "tree-diagram",
+    "auto_home_layout_mode": "catalog",
+    "hierarchy_viz_mode": "cluster-diagram",
     "palette": "signal-cobalt",
     "motif": "horizon"
   },

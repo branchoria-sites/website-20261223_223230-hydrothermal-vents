@@ -1,7 +1,7 @@
 {
   "site_id": "deep-sea-vents",
   "status": "measured",
-  "pages_read": 6,
+  "pages_read": 11,
   "pages_with_violations": 0,
   "total_violations": 0,
   "pages": [
@@ -12,92 +12,86 @@
         "headings": [
           {
             "level": 1,
-            "text": "How Deep Sea Vents Turn Chemicals Into Sunless Ecosystems",
+            "text": "How Deep Sea Vents Build Living Worlds Without Sunlight",
             "position": 0,
             "id": null
           },
           {
             "level": 2,
-            "text": "The 1977 find—and the date that gets muddled",
-            "position": 989,
+            "text": "The 1977 discovery that made the abyss biological",
+            "position": 935,
             "id": null
           },
           {
             "level": 2,
             "text": "Follow this branch",
-            "position": 3854,
+            "position": 2617,
             "id": null
           },
           {
             "level": 3,
             "text": "More in this section",
-            "position": 3999,
+            "position": 2762,
             "id": null
           },
           {
             "level": 2,
-            "text": "Where the heat and chemicals come from",
-            "position": 5588,
+            "text": "Where the heat comes from: ridges, arcs and reducing habitats",
+            "position": 6136,
             "id": null
           },
           {
             "level": 2,
-            "text": "Black smokers, white smokers and the chimney factory",
-            "position": 12980,
+            "text": "Black smokers, white smokers and the chemistry of chimneys",
+            "position": 10539,
             "id": null
           },
           {
             "level": 2,
-            "text": "Chemosynthesis: the microbial engine",
-            "position": 16691,
+            "text": "Chemosynthesis is the food web's engine",
+            "position": 13992,
             "id": null
           },
           {
             "level": 2,
-            "text": "Symbioses: tubeworms, clams, yeti crabs and scaly-foot snails",
-            "position": 27251,
+            "text": "Symbiosis turns microbes into ecosystems",
+            "position": 19405,
             "id": null
           },
           {
             "level": 2,
-            "text": "Vent biogeography : island chains with a short memory",
-            "position": 33792,
+            "text": "How vent life finds the next chimney",
+            "position": 22835,
             "id": null
           },
           {
             "level": 2,
-            "text": "Cold seeps and serpentinisation: the wider chemosynthetic family",
-            "position": 41531,
+            "text": "Cold seeps, serpentinisation and shallow analogues",
+            "position": 27286,
             "id": null
           },
           {
             "level": 2,
-            "text": "Mining, protection and the international rulebook",
-            "position": 45796,
+            "text": "Conservation, mining and the limits of site-by-site protection",
+            "position": 30741,
             "id": null
           },
           {
             "level": 2,
-            "text": "Reading the evidence: what is measured, inferred or disputed",
-            "position": 54539,
+            "text": "What is measured, what is inferred, and what remains disputed",
+            "position": 35935,
             "id": null
           },
           {
             "level": 2,
-            "text": "Visuals that would make the mechanisms legible",
-            "position": 66990,
-            "id": null
-          },
-          {
-            "level": 2,
-            "text": "Primary and further reading worth opening",
-            "position": 68802,
+            "text": "Diagrams that would make the mechanisms legible",
+            "position": 42630,
             "id": null
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 73848,
+            "position": 44303,
             "id": null
           }
         ],
@@ -110,7 +104,307 @@
           "no_subsection_after_h1": []
         },
         "summary": {
-          "total_headings": 15,
+          "total_headings": 14,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_1977_black_smoker_discovery_049f6a.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "How the 1977 Black Smoker Discovery Changed Marine Biology",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 1015,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 1160,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 2721,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What the pre-1977 deep sea actually looked like",
+            "position": 9200,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What the 1977 dives found, and what they did not",
+            "position": 12961,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Why the biology changed: energy without sunlight",
+            "position": 16910,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Where the evidence is strong, and where the story is still loose",
+            "position": 19451,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Visuals that keep the chronology honest",
+            "position": 25936,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 28516,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 10,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_black_vs_white_smokers_9c1d52.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Black Smokers vs White Smokers: Why Vent Fluids Differ",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 1198,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 1343,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 2897,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "How metal sulphide particles darken a black smoker plume",
+            "position": 6581,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Temperature and mineralogy behind paler white smokers",
+            "position": 12774,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Why one vent field can produce both colours",
+            "position": 17170,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Measured exit conditions versus inferred subsurface chemistry",
+            "position": 23313,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 27722,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 9,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_chemosynthesis_microbes_c07bd4.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "How Vent Microbes Make Food From Chemicals, Not Sunlight",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 959,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 3728,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 3873,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Fuels and electron donors in vent fluids",
+            "position": 5427,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Sulphur, methane, hydrogen and iron specialists",
+            "position": 11733,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Genomics, vent viruses and unresolved ecology",
+            "position": 16344,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 22348,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 8,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_cold_seeps_serpentinisation_84352f.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Beyond Black Smokers: Cold Seeps and Serpentinisation Vents",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 450,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 595,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 2895,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Methane and sulphide seeps without volcanic heat",
+            "position": 4652,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Serpentinisation, hydrogen and carbonate chimneys",
+            "position": 9330,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Shared species and different geological plumbing",
+            "position": 16293,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What the comparison means for protection and evidence gaps",
+            "position": 19473,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 23924,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 9,
           "violation_count": 0,
           "h1_count": 1
         }
@@ -150,80 +444,62 @@
       }
     },
     {
-      "path": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_biogeography_evolution_c40cc8.md",
+      "path": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_animal_symbiosis_198299.md",
       "audit": {
         "schema_version": 1,
         "headings": [
           {
             "level": 1,
-            "text": "Why Vent Species Differ Across Oceans and Recolonise New Fields",
+            "text": "Tubeworms, Giant Clams and Yeti Crabs: Life by Symbiosis",
             "position": 0,
             "id": null
           },
           {
             "level": 2,
             "text": "Follow this branch",
-            "position": 1343,
+            "position": 987,
             "id": null
           },
           {
             "level": 3,
             "text": "More in this section",
-            "position": 1488,
+            "position": 1132,
             "id": null
           },
           {
             "level": 2,
             "text": "Introduction",
-            "position": 3090,
+            "position": 2691,
             "id": null
           },
           {
             "level": 2,
-            "text": "Vent fields as temporary islands on the seafloor",
-            "position": 6186,
+            "text": "How Riftia tube worms feed bacteria in a specialised organ",
+            "position": 5537,
             "id": null
           },
           {
             "level": 2,
-            "text": "What separates ocean basins?",
-            "position": 10195,
+            "text": "Giant clams, yeti crabs and filament-eating habits",
+            "position": 9743,
             "id": null
           },
           {
             "level": 2,
-            "text": "Regional provinces and stepping stones",
-            "position": 12796,
+            "text": "How symbionts are acquired across generations",
+            "position": 15365,
             "id": null
           },
           {
             "level": 2,
-            "text": "Evolution, ancient lineages and uncertain clocks",
-            "position": 21938,
-            "id": null
-          },
-          {
-            "level": 2,
-            "text": "Microbes and viruses: a parallel, poorly settled geography",
-            "position": 29394,
-            "id": null
-          },
-          {
-            "level": 2,
-            "text": "Evidence, inference and uncertainty",
-            "position": 34465,
-            "id": null
-          },
-          {
-            "level": 2,
-            "text": "Visual material and further reading",
-            "position": 41837,
+            "text": "Facultative symbiosis and blurred ecological boundaries",
+            "position": 21296,
             "id": null
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 51140,
+            "position": 25469,
             "id": null
           }
         ],
@@ -236,81 +512,69 @@
           "no_subsection_after_h1": []
         },
         "summary": {
-          "total_headings": 12,
+          "total_headings": 9,
           "violation_count": 0,
           "h1_count": 1
         }
       }
     },
     {
-      "path": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_chemosynthesis_symbiosis_59b636.md",
+      "path": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_geology_settings_98bb08.md",
       "audit": {
         "schema_version": 1,
         "headings": [
           {
             "level": 1,
-            "text": "How Tubeworms, Clams and Yeti Crabs Live on Chemical Energy",
+            "text": "Where Hydrothermal Vents Form: Ridges, Arcs and Back Arc Basins",
             "position": 0,
             "id": null
           },
           {
             "level": 2,
             "text": "Follow this branch",
-            "position": 1357,
+            "position": 1186,
             "id": null
           },
           {
             "level": 3,
             "text": "More in this section",
-            "position": 1502,
+            "position": 1331,
             "id": null
           },
           {
             "level": 2,
             "text": "Introduction",
-            "position": 3109,
+            "position": 2897,
             "id": null
           },
           {
             "level": 2,
-            "text": "Chemolithoautotrophy is the engine behind the animals",
-            "position": 5849,
+            "text": "Spreading ridges: fracture networks over a magma heat source",
+            "position": 6580,
             "id": null
           },
           {
             "level": 2,
-            "text": "How tubeworms outsource digestion",
-            "position": 13991,
+            "text": "Subduction zones, volcanic arcs and back-arc spreading centres",
+            "position": 14355,
             "id": null
           },
           {
             "level": 2,
-            "text": "Clams, crabs and the spectrum from farming to grazing",
-            "position": 18025,
+            "text": "Why geological setting changes species turnover between fields",
+            "position": 21844,
             "id": null
           },
           {
             "level": 2,
-            "text": "Mixotrophy and other cases that blur the categories",
-            "position": 25942,
-            "id": null
-          },
-          {
-            "level": 2,
-            "text": "What is measured, inferred or disputed",
-            "position": 31360,
-            "id": null
-          },
-          {
-            "level": 2,
-            "text": "Visual material and further reading",
-            "position": 40560,
+            "text": "What is measured, what is inferred, and what remains open",
+            "position": 33651,
             "id": null
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 48437,
+            "position": 39707,
             "id": null
           }
         ],
@@ -323,81 +587,81 @@
           "no_subsection_after_h1": []
         },
         "summary": {
-          "total_headings": 11,
+          "total_headings": 9,
           "violation_count": 0,
           "h1_count": 1
         }
       }
     },
     {
-      "path": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_chimneys_smokers_d0e284.md",
+      "path": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_larval_dispersal_6743f1.md",
       "audit": {
         "schema_version": 1,
         "headings": [
           {
             "level": 1,
-            "text": "Why Black and White Smokers Build Such Different Chimneys",
+            "text": "How Vent Larvae Cross Thousands of Kilometres of Seafloor",
             "position": 0,
             "id": null
           },
           {
             "level": 2,
+            "text": "Introduction",
+            "position": 968,
+            "id": null
+          },
+          {
+            "level": 2,
             "text": "Follow this branch",
-            "position": 1201,
+            "position": 4169,
             "id": null
           },
           {
             "level": 3,
             "text": "More in this section",
-            "position": 1346,
+            "position": 4314,
             "id": null
           },
           {
             "level": 2,
-            "text": "Introduction",
-            "position": 2962,
+            "text": "Why short-lived vents demand mobile young",
+            "position": 5868,
             "id": null
           },
           {
             "level": 2,
-            "text": "The practical comparison: what plume colour tells you",
-            "position": 6563,
+            "text": "What larvae can do: measured abilities versus inferred journeys",
+            "position": 9094,
             "id": null
           },
           {
             "level": 2,
-            "text": "Where the heat and chemicals come from",
-            "position": 11211,
+            "text": "Shell microchemistry points to journeys through surface waters",
+            "position": 12548,
             "id": null
           },
           {
             "level": 2,
-            "text": "Black, white and in between: the precipitation mechanism",
-            "position": 19216,
+            "text": "Currents, stepping stones and genetic connectivity",
+            "position": 15530,
             "id": null
           },
           {
             "level": 2,
-            "text": "How chimneys grow, seal themselves and collapse",
-            "position": 26204,
+            "text": "What connectivity means for protection and mining",
+            "position": 18974,
             "id": null
           },
           {
             "level": 2,
-            "text": "What is measured, inferred or disputed",
-            "position": 32893,
-            "id": null
-          },
-          {
-            "level": 2,
-            "text": "Visual material that makes the mechanism legible",
-            "position": 42386,
+            "text": "What remains unresolved",
+            "position": 22906,
             "id": null
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 44891,
+            "position": 24511,
             "id": null
           }
         ],
@@ -423,74 +687,56 @@
         "headings": [
           {
             "level": 1,
-            "text": "Can Deep Sea Mining Be Regulated Without Losing Vent Ecosystems?",
+            "text": "Deep Sea Mining vs Vent Conservation: Who Sets the Rules?",
             "position": 0,
             "id": null
           },
           {
             "level": 2,
             "text": "Follow this branch",
-            "position": 1381,
+            "position": 448,
             "id": null
           },
           {
             "level": 3,
             "text": "More in this section",
-            "position": 1526,
+            "position": 593,
             "id": null
           },
           {
             "level": 2,
             "text": "Introduction",
-            "position": 3139,
+            "position": 2894,
             "id": null
           },
           {
             "level": 2,
-            "text": "What mining would remove and disturb",
-            "position": 7434,
+            "text": "Why small, patchy vent fields are easily damaged",
+            "position": 6128,
             "id": null
           },
           {
             "level": 2,
-            "text": "Why vent ecosystems are an awkward test case",
-            "position": 15337,
+            "text": "The International Seabed Authority and the rules it has not finished",
+            "position": 10058,
             "id": null
           },
           {
             "level": 2,
-            "text": "The International Seabed Authority and exploration contracts",
-            "position": 19856,
+            "text": "Baseline data and connectivity gaps that weaken protection",
+            "position": 18662,
             "id": null
           },
           {
             "level": 2,
-            "text": "The Nautilus Minerals case and the commercial reality",
-            "position": 25496,
-            "id": null
-          },
-          {
-            "level": 2,
-            "text": "Protected areas, moratorium calls and contested evidence",
-            "position": 29301,
-            "id": null
-          },
-          {
-            "level": 2,
-            "text": "What would change the assessment",
-            "position": 39448,
-            "id": null
-          },
-          {
-            "level": 2,
-            "text": "Visual material and further reading",
-            "position": 42941,
+            "text": "What the evidence can and cannot settle",
+            "position": 23067,
             "id": null
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 53653,
+            "position": 31602,
             "id": null
           }
         ],
@@ -503,7 +749,82 @@
           "no_subsection_after_h1": []
         },
         "summary": {
-          "total_headings": 12,
+          "total_headings": 9,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vents_origin_of_life_debate_66cd4f.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Are Hydrothermal Vents the Cradle of Life?",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 951,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 3569,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 3714,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Why alkaline vent settings suit early chemotrophic metabolism",
+            "position": 6162,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What laboratory chemistry and mineral experiments can—and cannot—show",
+            "position": 11413,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Where the scientific dispute still stands",
+            "position": 14370,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Separating measured vent science from origin-of-life speculation",
+            "position": 20633,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 24169,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 9,
           "violation_count": 0,
           "h1_count": 1
         }
