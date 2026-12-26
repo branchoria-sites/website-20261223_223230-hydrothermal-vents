@@ -12,8 +12,8 @@ permalink: /deep-sea-hydrothermal-vents-and-chemosynthesis/contents/
 description: Guide to sub-topic pages of Deep sea hydrothermal vents and chemosynthesis,
   covering Vent Biogeography, Vent Symbiosis and Vent Chimneys and more.
 breadcrumb_title: 'Deep sea hydrothermal vents and chemosynthesis: All Topics'
-date: '2026-12-25 21:01:01'
-last_modified_at: '2026-12-25 21:01:01'
+date: '2026-12-26 00:25:35'
+last_modified_at: '2026-12-26 00:25:35'
 media_optional: true
 layout: default
 is_topic_index: true

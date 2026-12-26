@@ -5,7 +5,7 @@ page_heading_title: "How Deep Sea Vents Turn Chemicals Into Sunless Ecosystems"
 heading_title: "How Deep Sea Vents Turn Chemicals Into Sunless Ecosystems"
 permalink: /
 home: true
-last_modified_at: "2026-12-25 21:02:57"
+last_modified_at: "2026-12-26 00:28:15"
 structured_data_article: false
 homepage_audience_mode: production
 homepage_copy_policy: polished
@@ -379,7 +379,7 @@ social_card_layout: image
 ---
 <section class="home-structure-intro home-structure-intro--public-compact home-structure-intro--branch-explorer" data-home-public-intro>
 <div class="home-structure-intro-copy">
-<p class="home-structure-intro-kicker">Consumer guide</p>
+<p class="home-structure-intro-kicker">Guide</p>
 <h1 class="home-structure-intro-title">How Deep Sea Vents Turn Chemicals Into Sunless Ecosystems</h1>
 <p class="home-structure-intro-summary">How seafloor chemistry supports sunless ecosystems and what mining could change.</p>
 <div class="home-structure-actions" aria-label="Homepage starting points">
@@ -410,10 +410,10 @@ social_card_layout: image
 </dl>
 </section>
 
-<section class="ed-home ed-home--consumer_research" data-editorial-home data-editorial-archetype="consumer_research" aria-labelledby="ed-home-title">
+<section class="ed-home ed-home--generic" data-editorial-home data-editorial-archetype="generic" aria-labelledby="ed-home-title">
 <header class="ed-home-head">
-<h2 class="ed-home-title" id="ed-home-title">Start with the decision you are making</h2>
-<p class="ed-home-lede">These pages follow the order a buying decision is usually made in: see the options side by side, weigh the trade-offs, check what to look for, then confirm the details that apply to you.</p>
+<h2 class="ed-home-title" id="ed-home-title">Start here</h2>
+<p class="ed-home-lede">These pages are the shortest route into the subject, ordered from the overall picture to the detail.</p>
 </header>
 <ol class="ed-home-route">
 <li class="ed-home-step">
@@ -423,7 +423,7 @@ social_card_layout: image
 </figure>
 <div class="ed-home-card-body">
 <p class="ed-home-step-meta"></p>
-<h3 class="ed-home-card-title"><a href="{{ '/deep-sea-hydrothermal-vents/' | relative_url }}">Deep sea hydrothermal vents and chemosynthesis</a></h3>
+<h3 class="ed-home-card-title"><a href="{{ '/deep-sea-hydrothermal-vents/' | relative_url }}">How Deep Sea Vents Turn Chemicals Into Sunless Ecosystems</a></h3>
 <p class="ed-home-card-summary">Deep-sea hydrothermal vents are openings in the ocean floor where seawater, heated by magma or by reactions in hot rock, returns carrying hydrogen sulphide, methane, hydrogen and dissolved metals.</p>
 </div>
 </article>
@@ -435,7 +435,7 @@ social_card_layout: image
 </figure>
 <div class="ed-home-card-body">
 <p class="ed-home-step-meta"></p>
-<h3 class="ed-home-card-title"><a href="{{ '/why-black-and-white-smokers-build/' | relative_url }}">Vent Chimneys</a></h3>
+<h3 class="ed-home-card-title"><a href="{{ '/why-black-and-white-smokers-build/' | relative_url }}">Why Black and White Smokers Build Such Different Chimneys</a></h3>
 <p class="ed-home-card-summary">Hot, metal-rich fluid and cooler, pale fluid build different mineral chimneys, but plume colour alone does not reliably reveal temperature.</p>
 </div>
 </article>
@@ -447,7 +447,7 @@ social_card_layout: image
 </figure>
 <div class="ed-home-card-body">
 <p class="ed-home-step-meta"></p>
-<h3 class="ed-home-card-title"><a href="{{ '/mining-and-protection/' | relative_url }}">Mining and Protection</a></h3>
+<h3 class="ed-home-card-title"><a href="{{ '/mining-and-protection/' | relative_url }}">Can Deep Sea Mining Be Regulated Without Losing Vent Ecosystems?</a></h3>
 <p class="ed-home-card-summary">Vent chimneys host metal-rich deposits, but mining could destroy slow-recovering habitats and the international rules are still contested.</p>
 </div>
 </article>
@@ -459,7 +459,7 @@ social_card_layout: image
 </figure>
 <div class="ed-home-card-body">
 <p class="ed-home-step-meta"></p>
-<h3 class="ed-home-card-title"><a href="{{ '/why-vent-species-differ-across-oceans/' | relative_url }}">Vent Biogeography</a></h3>
+<h3 class="ed-home-card-title"><a href="{{ '/why-vent-species-differ-across-oceans/' | relative_url }}">Why Vent Species Differ Across Oceans and Recolonise New Fields</a></h3>
 <p class="ed-home-card-summary">Vent fields are patchy, short-lived islands, so species differ by ocean basin and must disperse far to recolonise new chimneys.</p>
 </div>
 </article>
@@ -471,7 +471,7 @@ social_card_layout: image
 </figure>
 <div class="ed-home-card-body">
 <p class="ed-home-step-meta"></p>
-<h3 class="ed-home-card-title"><a href="{{ '/how-tubeworms-clams-and-yeti-crabs-live/' | relative_url }}">Vent Symbiosis</a></h3>
+<h3 class="ed-home-card-title"><a href="{{ '/how-tubeworms-clams-and-yeti-crabs-live/' | relative_url }}">How Tubeworms, Clams and Yeti Crabs Live on Chemical Energy</a></h3>
 <p class="ed-home-card-summary">Tubeworms, clams and yeti crabs depend on chemosynthetic microbes, though the mix of symbiosis, farming and feeding differs by animal.</p>
 </div>
 </article>
@@ -483,7 +483,7 @@ social_card_layout: image
 <section id="home-full-index" class="home-mode-panel is-active home-adaptive-secondary" data-home-mode-panel="vertical" data-home-mode-label="Vertical">
 <section id="home-vertical-view" class="home-hierarchy-band home-vertical-shell" data-home-vertical-map aria-labelledby="home-vertical-heading" data-home-vertical-l1-count="4" data-home-vertical-top-count="1">
 <div class="home-hierarchy-band-head">
-<h2 class="home-band-heading" id="home-vertical-heading">Explore the guide</h2>
+<h2 class="home-band-heading" id="home-vertical-heading">Every page in this guide</h2>
 </div>
 <div class="home-vertical-tree" data-home-vertical-tree>
 <div class="home-vertical-node is-expanded is-locked-open" data-depth="1" data-level="1" data-node-id="node-deep-sea-hydrothermal-vents-and-ch-cfb13d" data-semantic-level="root" data-home-vertical-locked-open="true" id="topic-vertical-deep-sea-hydrothermal-vents-and-ch-cfb13d">

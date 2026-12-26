@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-25T21:03:43",
+  "generated_at": "2026-12-26T00:28:47",
   "passed": true,
   "baseline": {
-    "article_pages": 5,
+    "article_pages": 6,
     "amazon_specific_pages": 0,
     "amazon_fallback_pages": 0,
     "ebay_specific_pages": 0,
@@ -15,6 +15,12 @@
         "ebay_fallback": false
       },
       "Deep-sea_hydrothermal_vents_and_ch_cfb13d_index": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "Deep-sea_hydrothermal_vents_and_ch_cfb13d_vent_biogeography_evolution_c40cc8": {
         "amazon_specific": false,
         "amazon_fallback": false,
         "ebay_specific": false,
@@ -85,7 +91,7 @@
       }
     }
   },
-  "shared_pages_compared": 5,
+  "shared_pages_compared": 6,
   "regressions": [],
   "commerce_intent": null,
   "commerce_intent_reason": "no_brief",

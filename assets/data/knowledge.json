@@ -7,7 +7,7 @@
    "url": "/deep-sea-hydrothermal-vents/",
    "title": "How Deep Sea Vents Turn Chemicals Into Sunless Ecosystems",
    "description": "Deep-sea hydrothermal vents are openings in the ocean floor where seawater, heated by magma or by reactions in hot rock, returns carrying hydrogen sulphide,...",
-   "word_count": 2005,
+   "word_count": 2007,
    "section_count": 12,
    "sections": [
     {
@@ -73,7 +73,7 @@
    "url": "/why-vent-species-differ-across-oceans/",
    "title": "Why Vent Species Differ Across Oceans and Recolonise New Fields",
    "description": "Vent fields are patchy, short-lived islands, so species differ by ocean basin and must disperse far to recolonise new chimneys.",
-   "word_count": 1361,
+   "word_count": 1363,
    "section_count": 9,
    "sections": [
     {
@@ -127,7 +127,7 @@
    "url": "/how-tubeworms-clams-and-yeti-crabs-live/",
    "title": "How Tubeworms, Clams and Yeti Crabs Live on Chemical Energy",
    "description": "Tubeworms, clams and yeti crabs depend on chemosynthetic microbes, though the mix of symbiosis, farming and feeding differs by animal.",
-   "word_count": 1172,
+   "word_count": 1174,
    "section_count": 8,
    "sections": [
     {
@@ -176,7 +176,7 @@
    "url": "/why-black-and-white-smokers-build/",
    "title": "Why Black and White Smokers Build Such Different Chimneys",
    "description": "Hot, metal-rich fluid and cooler, pale fluid build different mineral chimneys, but plume colour alone does not reliably reveal temperature.",
-   "word_count": 1311,
+   "word_count": 1313,
    "section_count": 8,
    "sections": [
     {
@@ -225,7 +225,7 @@
    "url": "/mining-and-protection/",
    "title": "Can Deep Sea Mining Be Regulated Without Losing Vent Ecosystems?",
    "description": "Vent chimneys host metal-rich deposits, but mining could destroy slow-recovering habitats and the international rules are still contested.",
-   "word_count": 1219,
+   "word_count": 1221,
    "section_count": 9,
    "sections": [
     {
@@ -279,277 +279,277 @@
  "sources": [
   {
    "href": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
-   "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 25, 2026",
+   "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 26, 2026",
    "domain": "en.wikipedia.org",
    "cited_by": 49
   },
   {
    "href": "https://doi.org/10.5670/oceanog.2007.78",
-   "label": "Biodiversity and Biogeography of Hydrothermal Vent Species: Thirty Years of Discovery and Investigations. Oceanography. https://doi.org/10.5670/oceanog.2007.78. Accessed December 25, 2026",
+   "label": "Biodiversity and Biogeography of Hydrothermal Vent Species: Thirty Years of Discovery and Investigations. Oceanography. https://doi.org/10.5670/oceanog.2007.78. Accessed December 26, 2026",
    "domain": "doi.org",
    "cited_by": 20
   },
   {
    "href": "https://en.wikipedia.org/wiki/Marine_microbial_symbiosis",
-   "label": "Marine microbial symbiosis. Wikipedia. https://en.wikipedia.org/wiki/Marine_microbial_symbiosis. Accessed December 25, 2026",
+   "label": "Marine microbial symbiosis. Wikipedia. https://en.wikipedia.org/wiki/Marine_microbial_symbiosis. Accessed December 26, 2026",
    "domain": "en.wikipedia.org",
    "cited_by": 20
   },
   {
    "href": "https://en.wikipedia.org/wiki/Deep_sea_mining",
-   "label": "Deep sea mining. Wikipedia. https://en.wikipedia.org/wiki/Deep_sea_mining. Accessed December 25, 2026",
+   "label": "Deep sea mining. Wikipedia. https://en.wikipedia.org/wiki/Deep_sea_mining. Accessed December 26, 2026",
    "domain": "en.wikipedia.org",
    "cited_by": 13
   },
   {
    "href": "https://openalex.org/W2006048429",
-   "label": "Geomicrobiology of Deep-Sea Hydrothermal Vents. OpenAlex. https://openalex.org/W2006048429. Accessed December 25, 2026",
+   "label": "Geomicrobiology of Deep-Sea Hydrothermal Vents. OpenAlex. https://openalex.org/W2006048429. Accessed December 26, 2026",
    "domain": "openalex.org",
    "cited_by": 12
   },
   {
    "href": "https://en.wikipedia.org/wiki/Riftia",
-   "label": "Riftia. Wikipedia. https://en.wikipedia.org/wiki/Riftia. Accessed December 25, 2026",
+   "label": "Riftia. Wikipedia. https://en.wikipedia.org/wiki/Riftia. Accessed December 26, 2026",
    "domain": "en.wikipedia.org",
    "cited_by": 12
   },
   {
    "href": "https://en.wikipedia.org/wiki/Endeavour_Hydrothermal_Vents",
-   "label": "Endeavour Hydrothermal Vents. Wikipedia. https://en.wikipedia.org/wiki/Endeavour_Hydrothermal_Vents. Accessed December 25, 2026",
+   "label": "Endeavour Hydrothermal Vents. Wikipedia. https://en.wikipedia.org/wiki/Endeavour_Hydrothermal_Vents. Accessed December 26, 2026",
    "domain": "en.wikipedia.org",
    "cited_by": 10
   },
   {
    "href": "https://en.wikipedia.org/wiki/Cold_seep",
-   "label": "Cold seep. Wikipedia. https://en.wikipedia.org/wiki/Cold_seep. Accessed December 25, 2026",
+   "label": "Cold seep. Wikipedia. https://en.wikipedia.org/wiki/Cold_seep. Accessed December 26, 2026",
    "domain": "en.wikipedia.org",
    "cited_by": 10
   },
   {
    "href": "https://en.wikipedia.org/wiki/Hydrothermal_vent_microbial_communities",
-   "label": "Hydrothermal vent microbial communities. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent_microbial_communities. Accessed December 25, 2026",
+   "label": "Hydrothermal vent microbial communities. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent_microbial_communities. Accessed December 26, 2026",
    "domain": "en.wikipedia.org",
    "cited_by": 9
   },
   {
    "href": "https://en.wikipedia.org/wiki/International_Seabed_Authority",
-   "label": "International Seabed Authority. Wikipedia. https://en.wikipedia.org/wiki/International_Seabed_Authority. Accessed December 25, 2026",
+   "label": "International Seabed Authority. Wikipedia. https://en.wikipedia.org/wiki/International_Seabed_Authority. Accessed December 26, 2026",
    "domain": "en.wikipedia.org",
    "cited_by": 9
   },
   {
    "href": "https://en.wikipedia.org/wiki/Seabed_mining",
-   "label": "Seabed mining. Wikipedia. https://en.wikipedia.org/wiki/Seabed_mining. Accessed December 25, 2026",
+   "label": "Seabed mining. Wikipedia. https://en.wikipedia.org/wiki/Seabed_mining. Accessed December 26, 2026",
    "domain": "en.wikipedia.org",
    "cited_by": 8
   },
   {
    "href": "https://doi.org/10.67599/anr-21-bire-0003",
-   "label": "DEEP REST: Conservation & restoration of deep-sea ecosystems in the context of deep-sea mining. ANR. https://doi.org/10.67599/anr-21-bire-0003. Accessed December 25, 2026",
+   "label": "DEEP REST: Conservation & restoration of deep-sea ecosystems in the context of deep-sea mining. ANR. https://doi.org/10.67599/anr-21-bire-0003. Accessed December 26, 2026",
    "domain": "doi.org",
    "cited_by": 8
   },
   {
    "href": "https://en.wikipedia.org/wiki/Deep-sea_community",
-   "label": "Deep-sea community. Wikipedia. https://en.wikipedia.org/wiki/Deep-sea_community. Accessed December 25, 2026",
+   "label": "Deep-sea community. Wikipedia. https://en.wikipedia.org/wiki/Deep-sea_community. Accessed December 26, 2026",
    "domain": "en.wikipedia.org",
    "cited_by": 7
   },
   {
    "href": "https://doi.org/10.66709/news-324837",
-   "label": "UN regulator delays deep-sea mining rules, but extends criticized exploration contract. https://doi.org/10.66709/news-324837. Accessed December 25, 2026",
+   "label": "UN regulator delays deep-sea mining rules, but extends criticized exploration contract. https://doi.org/10.66709/news-324837. Accessed December 26, 2026",
    "domain": "doi.org",
    "cited_by": 7
   },
   {
    "href": "https://en.wikipedia.org/wiki/Deep_biosphere",
-   "label": "Deep biosphere. Wikipedia. https://en.wikipedia.org/wiki/Deep_biosphere. Accessed December 25, 2026",
+   "label": "Deep biosphere. Wikipedia. https://en.wikipedia.org/wiki/Deep_biosphere. Accessed December 26, 2026",
    "domain": "en.wikipedia.org",
    "cited_by": 6
   },
   {
    "href": "https://en.wikipedia.org/wiki/Marine_microorganisms",
-   "label": "Marine microorganisms. Wikipedia. https://en.wikipedia.org/wiki/Marine_microorganisms. Accessed December 25, 2026",
+   "label": "Marine microorganisms. Wikipedia. https://en.wikipedia.org/wiki/Marine_microorganisms. Accessed December 26, 2026",
    "domain": "en.wikipedia.org",
    "cited_by": 6
   },
   {
    "href": "https://doi.org/10.1016/b978-0-12-409548-9.04145-2",
-   "label": "Mid-Ocean Ridge Hydrothermal Vent Deposits. https://doi.org/10.1016/b978-0-12-409548-9.04145-2. Accessed December 25, 2026",
+   "label": "Mid-Ocean Ridge Hydrothermal Vent Deposits. https://doi.org/10.1016/b978-0-12-409548-9.04145-2. Accessed December 26, 2026",
    "domain": "doi.org",
    "cited_by": 5
   },
   {
    "href": "https://doi.org/10.64898/2026.05.12.724634",
-   "label": "The biogeography of hydrothermal vent giant viruses across the global ocean. https://doi.org/10.64898/2026.05.12.724634. Accessed December 25, 2026",
+   "label": "The biogeography of hydrothermal vent giant viruses across the global ocean. https://doi.org/10.64898/2026.05.12.724634. Accessed December 26, 2026",
    "domain": "doi.org",
    "cited_by": 5
   },
   {
    "href": "https://doi.org/10.1128/msystems.00068-21",
-   "label": "Diverse Viruses in Deep-Sea Hydrothermal Vent Fluids Have Restricted Dispersal across Ocean Basins. https://doi.org/10.1128/msystems.00068-21. Accessed December 25, 2026",
+   "label": "Diverse Viruses in Deep-Sea Hydrothermal Vent Fluids Have Restricted Dispersal across Ocean Basins. https://doi.org/10.1128/msystems.00068-21. Accessed December 26, 2026",
    "domain": "doi.org",
    "cited_by": 5
   },
   {
    "href": "https://en.wikipedia.org/wiki/Marine_microbiome",
-   "label": "Marine microbiome. Wikipedia. https://en.wikipedia.org/wiki/Marine_microbiome. Accessed December 25, 2026",
+   "label": "Marine microbiome. Wikipedia. https://en.wikipedia.org/wiki/Marine_microbiome. Accessed December 26, 2026",
    "domain": "en.wikipedia.org",
    "cited_by": 5
   },
   {
    "href": "https://en.wikipedia.org/wiki/Marine_protists",
-   "label": "Marine protists. Wikipedia. https://en.wikipedia.org/wiki/Marine_protists. Accessed December 25, 2026",
+   "label": "Marine protists. Wikipedia. https://en.wikipedia.org/wiki/Marine_protists. Accessed December 26, 2026",
    "domain": "en.wikipedia.org",
    "cited_by": 5
   },
   {
    "href": "https://en.wikipedia.org/wiki/Seabed",
-   "label": "Seabed. Wikipedia. https://en.wikipedia.org/wiki/Seabed. Accessed December 25, 2026",
+   "label": "Seabed. Wikipedia. https://en.wikipedia.org/wiki/Seabed. Accessed December 26, 2026",
    "domain": "en.wikipedia.org",
    "cited_by": 4
   },
   {
    "href": "https://doi.org/10.1186/s12915-020-00921-1",
-   "label": "Mixotrophic chemosynthesis in a deep-sea anemone from hydrothermal vents in the Pescadero Basin, Gulf of California. https://doi.org/10.1186/s12915-020-00921-1. Accessed December 25, 2026",
+   "label": "Mixotrophic chemosynthesis in a deep-sea anemone from hydrothermal vents in the Pescadero Basin, Gulf of California. https://doi.org/10.1186/s12915-020-00921-1. Accessed December 26, 2026",
    "domain": "doi.org",
    "cited_by": 4
   },
   {
    "href": "https://en.wikipedia.org/wiki/Geobiology",
-   "label": "Geobiology. Wikipedia. https://en.wikipedia.org/wiki/Geobiology. Accessed December 25, 2026",
+   "label": "Geobiology. Wikipedia. https://en.wikipedia.org/wiki/Geobiology. Accessed December 26, 2026",
    "domain": "en.wikipedia.org",
    "cited_by": 3
   },
   {
    "href": "https://en.wikipedia.org/wiki/Marine_biogeochemical_cycles",
-   "label": "Marine biogeochemical cycles. Wikipedia. https://en.wikipedia.org/wiki/Marine_biogeochemical_cycles. Accessed December 25, 2026",
+   "label": "Marine biogeochemical cycles. Wikipedia. https://en.wikipedia.org/wiki/Marine_biogeochemical_cycles. Accessed December 26, 2026",
    "domain": "en.wikipedia.org",
    "cited_by": 3
   },
   {
    "href": "https://doi.org/10.1016/j.aquatox.2017.10.004",
-   "label": "Physiological impacts of acute Cu exposure on deep-sea vent mussel Bathymodiolus azoricus under a deep-sea mining activity scenario. https://doi.org/10.1016/j.aquatox.2017.10.004. Accessed December 25, 2026",
+   "label": "Physiological impacts of acute Cu exposure on deep-sea vent mussel Bathymodiolus azoricus under a deep-sea mining activity scenario. https://doi.org/10.1016/j.aquatox.2017.10.004. Accessed December 26, 2026",
    "domain": "doi.org",
    "cited_by": 3
   },
   {
    "href": "https://en.wikipedia.org/wiki/Nautilus_Minerals",
-   "label": "Nautilus Minerals. Wikipedia. https://en.wikipedia.org/wiki/Nautilus_Minerals. Accessed December 25, 2026",
+   "label": "Nautilus Minerals. Wikipedia. https://en.wikipedia.org/wiki/Nautilus_Minerals. Accessed December 26, 2026",
    "domain": "en.wikipedia.org",
    "cited_by": 3
   },
   {
    "href": "https://en.wikipedia.org/wiki/Chemosynthesis",
-   "label": "Chemosynthesis. Wikipedia. https://en.wikipedia.org/wiki/Chemosynthesis. Accessed December 25, 2026",
+   "label": "Chemosynthesis. Wikipedia. https://en.wikipedia.org/wiki/Chemosynthesis. Accessed December 26, 2026",
    "domain": "en.wikipedia.org",
    "cited_by": 2
   },
   {
    "href": "https://en.wikipedia.org/wiki/Hydrogen_sulfide_chemosynthesis",
-   "label": "Hydrogen sulfide chemosynthesis. Wikipedia. https://en.wikipedia.org/wiki/Hydrogen_sulfide_chemosynthesis. Accessed December 25, 2026",
+   "label": "Hydrogen sulfide chemosynthesis. Wikipedia. https://en.wikipedia.org/wiki/Hydrogen_sulfide_chemosynthesis. Accessed December 26, 2026",
    "domain": "en.wikipedia.org",
    "cited_by": 2
   },
   {
    "href": "https://en.wikipedia.org/wiki/Kiwa_hirsuta",
-   "label": "Kiwa hirsuta. Wikipedia. https://en.wikipedia.org/wiki/Kiwa_hirsuta. Accessed December 25, 2026",
+   "label": "Kiwa hirsuta. Wikipedia. https://en.wikipedia.org/wiki/Kiwa_hirsuta. Accessed December 26, 2026",
    "domain": "en.wikipedia.org",
    "cited_by": 2
   },
   {
    "href": "https://en.wikipedia.org/wiki/Scaly-foot_gastropod",
-   "label": "Scaly-foot gastropod. Wikipedia. https://en.wikipedia.org/wiki/Scaly-foot_gastropod. Accessed December 25, 2026",
+   "label": "Scaly-foot gastropod. Wikipedia. https://en.wikipedia.org/wiki/Scaly-foot_gastropod. Accessed December 26, 2026",
    "domain": "en.wikipedia.org",
    "cited_by": 2
   },
   {
    "href": "https://openalex.org/W4250640405",
-   "label": "Facultative chemosynthesis in a deep-sea anemone from hydrothermal vents in the Pescadero Basin, Gulf of California. OpenAlex. https://openalex.org/W4250640405. Accessed December 25, 2026",
+   "label": "Facultative chemosynthesis in a deep-sea anemone from hydrothermal vents in the Pescadero Basin, Gulf of California. OpenAlex. https://openalex.org/W4250640405. Accessed December 26, 2026",
    "domain": "openalex.org",
    "cited_by": 2
   },
   {
    "href": "https://doi.org/10.1186/s12915-021-01067-4",
-   "label": "Author Correction to: Mixotrophic chemosynthesis in a deep-sea anemone from hydrothermal vents in the Pescadero Basin, Gulf of California. https://doi.org/10.1186/s12915-021-01067-4. Accessed December 25, 2026",
+   "label": "Author Correction to: Mixotrophic chemosynthesis in a deep-sea anemone from hydrothermal vents in the Pescadero Basin, Gulf of California. https://doi.org/10.1186/s12915-021-01067-4. Accessed December 26, 2026",
    "domain": "doi.org",
    "cited_by": 2
   },
   {
    "href": "https://openalex.org/W1975759924",
-   "label": "Deep-Sea Hydrothermal Vents: Potential Hot Spots for Natural Products Discovery? OpenAlex. https://openalex.org/W1975759924. Accessed December 25, 2026",
+   "label": "Deep-Sea Hydrothermal Vents: Potential Hot Spots for Natural Products Discovery? OpenAlex. https://openalex.org/W1975759924. Accessed December 26, 2026",
    "domain": "openalex.org",
    "cited_by": 2
   },
   {
    "href": "https://doi.org/10.1006/rwos.2001.0102",
-   "label": "Hydrothermal Vent Deposits. https://doi.org/10.1006/rwos.2001.0102. Accessed December 25, 2026",
+   "label": "Hydrothermal Vent Deposits. https://doi.org/10.1006/rwos.2001.0102. Accessed December 26, 2026",
    "domain": "doi.org",
    "cited_by": 2
   },
   {
    "href": "https://en.wikipedia.org/wiki/Marine_prokaryotes",
-   "label": "Marine prokaryotes. Wikipedia. https://en.wikipedia.org/wiki/Marine_prokaryotes. Accessed December 25, 2026",
+   "label": "Marine prokaryotes. Wikipedia. https://en.wikipedia.org/wiki/Marine_prokaryotes. Accessed December 26, 2026",
    "domain": "en.wikipedia.org",
    "cited_by": 2
   },
   {
    "href": "https://en.wikipedia.org/wiki/Manganese_nodule",
-   "label": "Manganese nodule. Wikipedia. https://en.wikipedia.org/wiki/Manganese_nodule. Accessed December 25, 2026",
+   "label": "Manganese nodule. Wikipedia. https://en.wikipedia.org/wiki/Manganese_nodule. Accessed December 26, 2026",
    "domain": "en.wikipedia.org",
    "cited_by": 2
   },
   {
    "href": "https://en.wikipedia.org/wiki/Deep_sea",
-   "label": "Deep sea. Wikipedia. https://en.wikipedia.org/wiki/Deep_sea. Accessed December 25, 2026",
+   "label": "Deep sea. Wikipedia. https://en.wikipedia.org/wiki/Deep_sea. Accessed December 26, 2026",
    "domain": "en.wikipedia.org",
    "cited_by": 1
   },
   {
    "href": "https://en.wikipedia.org/wiki/Abyssal_plain",
-   "label": "Abyssal plain. Wikipedia. https://en.wikipedia.org/wiki/Abyssal_plain. Accessed December 25, 2026",
+   "label": "Abyssal plain. Wikipedia. https://en.wikipedia.org/wiki/Abyssal_plain. Accessed December 26, 2026",
    "domain": "en.wikipedia.org",
    "cited_by": 1
   },
   {
    "href": "https://en.wikipedia.org/wiki/Viral_shunt",
-   "label": "Viral shunt. Wikipedia. https://en.wikipedia.org/wiki/Viral_shunt. Accessed December 25, 2026",
+   "label": "Viral shunt. Wikipedia. https://en.wikipedia.org/wiki/Viral_shunt. Accessed December 26, 2026",
    "domain": "en.wikipedia.org",
    "cited_by": 1
   },
   {
    "href": "https://openalex.org/W4401668637",
-   "label": "The Fatty Acid Profile of the Deep-Sea Gastropod Parvaplustrum wareni Indicates a Dominant Role of Chemosynthesis in the Nutrition of the Hydrothermal Vent Ecosystem (Piip Volcano). OpenAlex. https://openalex.org/W4401668637. Accessed December 25, 2026",
+   "label": "The Fatty Acid Profile of the Deep-Sea Gastropod Parvaplustrum wareni Indicates a Dominant Role of Chemosynthesis in the Nutrition of the Hydrothermal Vent Ecosystem (Piip Volcano). OpenAlex. https://openalex.org/W4401668637. Accessed December 26, 2026",
    "domain": "openalex.org",
    "cited_by": 1
   },
   {
    "href": "https://en.wikipedia.org/wiki/Remotely_operated_underwater_vehicle",
-   "label": "Remotely operated underwater vehicle. Wikipedia. https://en.wikipedia.org/wiki/Remotely_operated_underwater_vehicle. Accessed December 25, 2026",
+   "label": "Remotely operated underwater vehicle. Wikipedia. https://en.wikipedia.org/wiki/Remotely_operated_underwater_vehicle. Accessed December 26, 2026",
    "domain": "en.wikipedia.org",
    "cited_by": 1
   },
   {
    "href": "https://doi.org/10.66709/news-290371",
-   "label": "India advances deep-sea mining technology in the Andaman Sea. https://doi.org/10.66709/news-290371. Accessed December 25, 2026",
+   "label": "India advances deep-sea mining technology in the Andaman Sea. https://doi.org/10.66709/news-290371. Accessed December 26, 2026",
    "domain": "doi.org",
    "cited_by": 1
   },
   {
    "href": "https://en.wikipedia.org/wiki/Greenpeace",
-   "label": "Greenpeace. Wikipedia. https://en.wikipedia.org/wiki/Greenpeace. Accessed December 25, 2026",
+   "label": "Greenpeace. Wikipedia. https://en.wikipedia.org/wiki/Greenpeace. Accessed December 26, 2026",
    "domain": "en.wikipedia.org",
    "cited_by": 1
   },
   {
    "href": "https://doi.org/10.2307/j.ctv1zm2v35.5",
-   "label": "The Non-Vent Deep Sea. https://doi.org/10.2307/j.ctv1zm2v35.5. Accessed December 25, 2026",
+   "label": "The Non-Vent Deep Sea. https://doi.org/10.2307/j.ctv1zm2v35.5. Accessed December 26, 2026",
    "domain": "doi.org",
    "cited_by": 1
   },
   {
    "href": "https://doi.org/10.1515/9780691239477-003",
-   "label": "The Non-Vent Deep Sea. https://doi.org/10.1515/9780691239477-003. Accessed December 25, 2026",
+   "label": "The Non-Vent Deep Sea. https://doi.org/10.1515/9780691239477-003. Accessed December 26, 2026",
    "domain": "doi.org",
    "cited_by": 1
   }
@@ -568,13 +568,13 @@
      "marker": 1,
      "href": "https://en.wikipedia.org/wiki/Deep-sea_community",
      "domain": "en.wikipedia.org",
-     "label": "Deep-sea community. Wikipedia. https://en.wikipedia.org/wiki/Deep-sea_community. Accessed December 25, 2026"
+     "label": "Deep-sea community. Wikipedia. https://en.wikipedia.org/wiki/Deep-sea_community. Accessed December 26, 2026"
     },
     {
      "marker": 2,
      "href": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
      "domain": "en.wikipedia.org",
-     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 25, 2026"
+     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 26, 2026"
     }
    ]
   },
@@ -590,7 +590,7 @@
      "marker": 2,
      "href": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
      "domain": "en.wikipedia.org",
-     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 25, 2026"
+     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 26, 2026"
     }
    ]
   },
@@ -606,7 +606,7 @@
      "marker": 2,
      "href": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
      "domain": "en.wikipedia.org",
-     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 25, 2026"
+     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 26, 2026"
     }
    ]
   },
@@ -622,7 +622,7 @@
      "marker": 2,
      "href": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
      "domain": "en.wikipedia.org",
-     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 25, 2026"
+     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 26, 2026"
     }
    ]
   },
@@ -638,7 +638,7 @@
      "marker": 7,
      "href": "https://en.wikipedia.org/wiki/Deep_sea",
      "domain": "en.wikipedia.org",
-     "label": "Deep sea. Wikipedia. https://en.wikipedia.org/wiki/Deep_sea. Accessed December 25, 2026"
+     "label": "Deep sea. Wikipedia. https://en.wikipedia.org/wiki/Deep_sea. Accessed December 26, 2026"
     }
    ]
   },
@@ -655,13 +655,13 @@
      "marker": 11,
      "href": "https://en.wikipedia.org/wiki/Abyssal_plain",
      "domain": "en.wikipedia.org",
-     "label": "Abyssal plain. Wikipedia. https://en.wikipedia.org/wiki/Abyssal_plain. Accessed December 25, 2026"
+     "label": "Abyssal plain. Wikipedia. https://en.wikipedia.org/wiki/Abyssal_plain. Accessed December 26, 2026"
     },
     {
      "marker": 13,
      "href": "https://en.wikipedia.org/wiki/Seabed",
      "domain": "en.wikipedia.org",
-     "label": "Seabed. Wikipedia. https://en.wikipedia.org/wiki/Seabed. Accessed December 25, 2026"
+     "label": "Seabed. Wikipedia. https://en.wikipedia.org/wiki/Seabed. Accessed December 26, 2026"
     }
    ]
   },
@@ -677,7 +677,7 @@
      "marker": 2,
      "href": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
      "domain": "en.wikipedia.org",
-     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 25, 2026"
+     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 26, 2026"
     }
    ]
   },
@@ -693,7 +693,7 @@
      "marker": 10,
      "href": "https://en.wikipedia.org/wiki/Deep_biosphere",
      "domain": "en.wikipedia.org",
-     "label": "Deep biosphere. Wikipedia. https://en.wikipedia.org/wiki/Deep_biosphere. Accessed December 25, 2026"
+     "label": "Deep biosphere. Wikipedia. https://en.wikipedia.org/wiki/Deep_biosphere. Accessed December 26, 2026"
     }
    ]
   },
@@ -709,7 +709,7 @@
      "marker": 2,
      "href": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
      "domain": "en.wikipedia.org",
-     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 25, 2026"
+     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 26, 2026"
     }
    ]
   },
@@ -725,7 +725,7 @@
      "marker": 2,
      "href": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
      "domain": "en.wikipedia.org",
-     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 25, 2026"
+     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 26, 2026"
     }
    ]
   },
@@ -741,7 +741,7 @@
      "marker": 2,
      "href": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
      "domain": "en.wikipedia.org",
-     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 25, 2026"
+     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 26, 2026"
     }
    ]
   },
@@ -757,7 +757,7 @@
      "marker": 2,
      "href": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
      "domain": "en.wikipedia.org",
-     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 25, 2026"
+     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 26, 2026"
     }
    ]
   },
@@ -773,7 +773,7 @@
      "marker": 2,
      "href": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
      "domain": "en.wikipedia.org",
-     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 25, 2026"
+     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 26, 2026"
     }
    ]
   },
@@ -789,7 +789,7 @@
      "marker": 3,
      "href": "https://en.wikipedia.org/wiki/Chemosynthesis",
      "domain": "en.wikipedia.org",
-     "label": "Chemosynthesis. Wikipedia. https://en.wikipedia.org/wiki/Chemosynthesis. Accessed December 25, 2026"
+     "label": "Chemosynthesis. Wikipedia. https://en.wikipedia.org/wiki/Chemosynthesis. Accessed December 26, 2026"
     }
    ]
   },
@@ -806,13 +806,13 @@
      "marker": 5,
      "href": "https://en.wikipedia.org/wiki/Hydrothermal_vent_microbial_communities",
      "domain": "en.wikipedia.org",
-     "label": "Hydrothermal vent microbial communities. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent_microbial_communities. Accessed December 25, 2026"
+     "label": "Hydrothermal vent microbial communities. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent_microbial_communities. Accessed December 26, 2026"
     },
     {
      "marker": 17,
      "href": "https://openalex.org/W2006048429",
      "domain": "openalex.org",
-     "label": "Geomicrobiology of Deep-Sea Hydrothermal Vents. OpenAlex. https://openalex.org/W2006048429. Accessed December 25, 2026"
+     "label": "Geomicrobiology of Deep-Sea Hydrothermal Vents. OpenAlex. https://openalex.org/W2006048429. Accessed December 26, 2026"
     }
    ]
   },
@@ -828,7 +828,7 @@
      "marker": 6,
      "href": "https://en.wikipedia.org/wiki/Hydrogen_sulfide_chemosynthesis",
      "domain": "en.wikipedia.org",
-     "label": "Hydrogen sulfide chemosynthesis. Wikipedia. https://en.wikipedia.org/wiki/Hydrogen_sulfide_chemosynthesis. Accessed December 25, 2026"
+     "label": "Hydrogen sulfide chemosynthesis. Wikipedia. https://en.wikipedia.org/wiki/Hydrogen_sulfide_chemosynthesis. Accessed December 26, 2026"
     }
    ]
   },
@@ -845,13 +845,13 @@
      "marker": 5,
      "href": "https://en.wikipedia.org/wiki/Hydrothermal_vent_microbial_communities",
      "domain": "en.wikipedia.org",
-     "label": "Hydrothermal vent microbial communities. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent_microbial_communities. Accessed December 25, 2026"
+     "label": "Hydrothermal vent microbial communities. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent_microbial_communities. Accessed December 26, 2026"
     },
     {
      "marker": 17,
      "href": "https://openalex.org/W2006048429",
      "domain": "openalex.org",
-     "label": "Geomicrobiology of Deep-Sea Hydrothermal Vents. OpenAlex. https://openalex.org/W2006048429. Accessed December 25, 2026"
+     "label": "Geomicrobiology of Deep-Sea Hydrothermal Vents. OpenAlex. https://openalex.org/W2006048429. Accessed December 26, 2026"
     }
    ]
   },
@@ -867,7 +867,7 @@
      "marker": 12,
      "href": "https://en.wikipedia.org/wiki/Viral_shunt",
      "domain": "en.wikipedia.org",
-     "label": "Viral shunt. Wikipedia. https://en.wikipedia.org/wiki/Viral_shunt. Accessed December 25, 2026"
+     "label": "Viral shunt. Wikipedia. https://en.wikipedia.org/wiki/Viral_shunt. Accessed December 26, 2026"
     }
    ]
   },
@@ -883,7 +883,7 @@
      "marker": 15,
      "href": "https://doi.org/10.1186/s12915-020-00921-1",
      "domain": "doi.org",
-     "label": "Mixotrophic chemosynthesis in a deep-sea anemone from hydrothermal vents in the Pescadero Basin, Gulf of California. https://doi.org/10.1186/s12915-020-00921-1. Accessed December 25, 2026"
+     "label": "Mixotrophic chemosynthesis in a deep-sea anemone from hydrothermal vents in the Pescadero Basin, Gulf of California. https://doi.org/10.1186/s12915-020-00921-1. Accessed December 26, 2026"
     }
    ]
   },
@@ -900,13 +900,13 @@
      "marker": 5,
      "href": "https://en.wikipedia.org/wiki/Hydrothermal_vent_microbial_communities",
      "domain": "en.wikipedia.org",
-     "label": "Hydrothermal vent microbial communities. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent_microbial_communities. Accessed December 25, 2026"
+     "label": "Hydrothermal vent microbial communities. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent_microbial_communities. Accessed December 26, 2026"
     },
     {
      "marker": 17,
      "href": "https://openalex.org/W2006048429",
      "domain": "openalex.org",
-     "label": "Geomicrobiology of Deep-Sea Hydrothermal Vents. OpenAlex. https://openalex.org/W2006048429. Accessed December 25, 2026"
+     "label": "Geomicrobiology of Deep-Sea Hydrothermal Vents. OpenAlex. https://openalex.org/W2006048429. Accessed December 26, 2026"
     }
    ]
   },
@@ -922,7 +922,7 @@
      "marker": 18,
      "href": "https://openalex.org/W4401668637",
      "domain": "openalex.org",
-     "label": "The Fatty Acid Profile of the Deep-Sea Gastropod Parvaplustrum wareni Indicates a Dominant Role of Chemosynthesis in the Nutrition of the Hydrothermal Vent Ecosystem (Piip Volcano). OpenAlex. https://openalex.org/W4401668637. Accessed December 25, 2026"
+     "label": "The Fatty Acid Profile of the Deep-Sea Gastropod Parvaplustrum wareni Indicates a Dominant Role of Chemosynthesis in the Nutrition of the Hydrothermal Vent Ecosystem (Piip Volcano). OpenAlex. https://openalex.org/W4401668637. Accessed December 26, 2026"
     }
    ]
   },
@@ -938,7 +938,7 @@
      "marker": 9,
      "href": "https://en.wikipedia.org/wiki/Riftia",
      "domain": "en.wikipedia.org",
-     "label": "Riftia. Wikipedia. https://en.wikipedia.org/wiki/Riftia. Accessed December 25, 2026"
+     "label": "Riftia. Wikipedia. https://en.wikipedia.org/wiki/Riftia. Accessed December 26, 2026"
     }
    ]
   },
@@ -954,7 +954,7 @@
      "marker": 1,
      "href": "https://en.wikipedia.org/wiki/Deep-sea_community",
      "domain": "en.wikipedia.org",
-     "label": "Deep-sea community. Wikipedia. https://en.wikipedia.org/wiki/Deep-sea_community. Accessed December 25, 2026"
+     "label": "Deep-sea community. Wikipedia. https://en.wikipedia.org/wiki/Deep-sea_community. Accessed December 26, 2026"
     }
    ]
   },
@@ -970,7 +970,7 @@
      "marker": 8,
      "href": "https://en.wikipedia.org/wiki/Kiwa_hirsuta",
      "domain": "en.wikipedia.org",
-     "label": "Kiwa hirsuta. Wikipedia. https://en.wikipedia.org/wiki/Kiwa_hirsuta. Accessed December 25, 2026"
+     "label": "Kiwa hirsuta. Wikipedia. https://en.wikipedia.org/wiki/Kiwa_hirsuta. Accessed December 26, 2026"
     }
    ]
   },
@@ -986,7 +986,7 @@
      "marker": 14,
      "href": "https://en.wikipedia.org/wiki/Scaly-foot_gastropod",
      "domain": "en.wikipedia.org",
-     "label": "Scaly-foot gastropod. Wikipedia. https://en.wikipedia.org/wiki/Scaly-foot_gastropod. Accessed December 25, 2026"
+     "label": "Scaly-foot gastropod. Wikipedia. https://en.wikipedia.org/wiki/Scaly-foot_gastropod. Accessed December 26, 2026"
     }
    ]
   },
@@ -1004,19 +1004,19 @@
      "marker": 15,
      "href": "https://doi.org/10.1186/s12915-020-00921-1",
      "domain": "doi.org",
-     "label": "Mixotrophic chemosynthesis in a deep-sea anemone from hydrothermal vents in the Pescadero Basin, Gulf of California. https://doi.org/10.1186/s12915-020-00921-1. Accessed December 25, 2026"
+     "label": "Mixotrophic chemosynthesis in a deep-sea anemone from hydrothermal vents in the Pescadero Basin, Gulf of California. https://doi.org/10.1186/s12915-020-00921-1. Accessed December 26, 2026"
     },
     {
      "marker": 16,
      "href": "https://openalex.org/W4250640405",
      "domain": "openalex.org",
-     "label": "Facultative chemosynthesis in a deep-sea anemone from hydrothermal vents in the Pescadero Basin, Gulf of California. OpenAlex. https://openalex.org/W4250640405. Accessed December 25, 2026"
+     "label": "Facultative chemosynthesis in a deep-sea anemone from hydrothermal vents in the Pescadero Basin, Gulf of California. OpenAlex. https://openalex.org/W4250640405. Accessed December 26, 2026"
     },
     {
      "marker": 19,
      "href": "https://doi.org/10.1186/s12915-021-01067-4",
      "domain": "doi.org",
-     "label": "Author Correction to: Mixotrophic chemosynthesis in a deep-sea anemone from hydrothermal vents in the Pescadero Basin, Gulf of California. https://doi.org/10.1186/s12915-021-01067-4. Accessed December 25, 2026"
+     "label": "Author Correction to: Mixotrophic chemosynthesis in a deep-sea anemone from hydrothermal vents in the Pescadero Basin, Gulf of California. https://doi.org/10.1186/s12915-021-01067-4. Accessed December 26, 2026"
     }
    ]
   },
@@ -1033,13 +1033,13 @@
      "marker": 1,
      "href": "https://en.wikipedia.org/wiki/Deep-sea_community",
      "domain": "en.wikipedia.org",
-     "label": "Deep-sea community. Wikipedia. https://en.wikipedia.org/wiki/Deep-sea_community. Accessed December 25, 2026"
+     "label": "Deep-sea community. Wikipedia. https://en.wikipedia.org/wiki/Deep-sea_community. Accessed December 26, 2026"
     },
     {
      "marker": 4,
      "href": "https://en.wikipedia.org/wiki/Endeavour_Hydrothermal_Vents",
      "domain": "en.wikipedia.org",
-     "label": "Endeavour Hydrothermal Vents. Wikipedia. https://en.wikipedia.org/wiki/Endeavour_Hydrothermal_Vents. Accessed December 25, 2026"
+     "label": "Endeavour Hydrothermal Vents. Wikipedia. https://en.wikipedia.org/wiki/Endeavour_Hydrothermal_Vents. Accessed December 26, 2026"
     }
    ]
   },
@@ -1057,19 +1057,19 @@
      "marker": 1,
      "href": "https://en.wikipedia.org/wiki/Deep-sea_community",
      "domain": "en.wikipedia.org",
-     "label": "Deep-sea community. Wikipedia. https://en.wikipedia.org/wiki/Deep-sea_community. Accessed December 25, 2026"
+     "label": "Deep-sea community. Wikipedia. https://en.wikipedia.org/wiki/Deep-sea_community. Accessed December 26, 2026"
     },
     {
      "marker": 2,
      "href": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
      "domain": "en.wikipedia.org",
-     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 25, 2026"
+     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 26, 2026"
     },
     {
      "marker": 14,
      "href": "https://en.wikipedia.org/wiki/Scaly-foot_gastropod",
      "domain": "en.wikipedia.org",
-     "label": "Scaly-foot gastropod. Wikipedia. https://en.wikipedia.org/wiki/Scaly-foot_gastropod. Accessed December 25, 2026"
+     "label": "Scaly-foot gastropod. Wikipedia. https://en.wikipedia.org/wiki/Scaly-foot_gastropod. Accessed December 26, 2026"
     }
    ]
   },
@@ -1085,7 +1085,7 @@
      "marker": 4,
      "href": "https://en.wikipedia.org/wiki/Endeavour_Hydrothermal_Vents",
      "domain": "en.wikipedia.org",
-     "label": "Endeavour Hydrothermal Vents. Wikipedia. https://en.wikipedia.org/wiki/Endeavour_Hydrothermal_Vents. Accessed December 25, 2026"
+     "label": "Endeavour Hydrothermal Vents. Wikipedia. https://en.wikipedia.org/wiki/Endeavour_Hydrothermal_Vents. Accessed December 26, 2026"
     }
    ]
   },
@@ -1102,13 +1102,13 @@
      "marker": 1,
      "href": "https://en.wikipedia.org/wiki/Deep-sea_community",
      "domain": "en.wikipedia.org",
-     "label": "Deep-sea community. Wikipedia. https://en.wikipedia.org/wiki/Deep-sea_community. Accessed December 25, 2026"
+     "label": "Deep-sea community. Wikipedia. https://en.wikipedia.org/wiki/Deep-sea_community. Accessed December 26, 2026"
     },
     {
      "marker": 4,
      "href": "https://en.wikipedia.org/wiki/Endeavour_Hydrothermal_Vents",
      "domain": "en.wikipedia.org",
-     "label": "Endeavour Hydrothermal Vents. Wikipedia. https://en.wikipedia.org/wiki/Endeavour_Hydrothermal_Vents. Accessed December 25, 2026"
+     "label": "Endeavour Hydrothermal Vents. Wikipedia. https://en.wikipedia.org/wiki/Endeavour_Hydrothermal_Vents. Accessed December 26, 2026"
     }
    ]
   },
@@ -1125,13 +1125,13 @@
      "marker": 1,
      "href": "https://en.wikipedia.org/wiki/Deep-sea_community",
      "domain": "en.wikipedia.org",
-     "label": "Deep-sea community. Wikipedia. https://en.wikipedia.org/wiki/Deep-sea_community. Accessed December 25, 2026"
+     "label": "Deep-sea community. Wikipedia. https://en.wikipedia.org/wiki/Deep-sea_community. Accessed December 26, 2026"
     },
     {
      "marker": 3,
      "href": "https://en.wikipedia.org/wiki/Chemosynthesis",
      "domain": "en.wikipedia.org",
-     "label": "Chemosynthesis. Wikipedia. https://en.wikipedia.org/wiki/Chemosynthesis. Accessed December 25, 2026"
+     "label": "Chemosynthesis. Wikipedia. https://en.wikipedia.org/wiki/Chemosynthesis. Accessed December 26, 2026"
     }
    ]
   },
@@ -1148,13 +1148,13 @@
      "marker": 2,
      "href": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
      "domain": "en.wikipedia.org",
-     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 25, 2026"
+     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 26, 2026"
     },
     {
      "marker": 10,
      "href": "https://en.wikipedia.org/wiki/Deep_biosphere",
      "domain": "en.wikipedia.org",
-     "label": "Deep biosphere. Wikipedia. https://en.wikipedia.org/wiki/Deep_biosphere. Accessed December 25, 2026"
+     "label": "Deep biosphere. Wikipedia. https://en.wikipedia.org/wiki/Deep_biosphere. Accessed December 26, 2026"
     }
    ]
   },
@@ -1170,7 +1170,7 @@
      "marker": 10,
      "href": "https://en.wikipedia.org/wiki/Deep_biosphere",
      "domain": "en.wikipedia.org",
-     "label": "Deep biosphere. Wikipedia. https://en.wikipedia.org/wiki/Deep_biosphere. Accessed December 25, 2026"
+     "label": "Deep biosphere. Wikipedia. https://en.wikipedia.org/wiki/Deep_biosphere. Accessed December 26, 2026"
     }
    ]
   },
@@ -1187,13 +1187,13 @@
      "marker": 2,
      "href": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
      "domain": "en.wikipedia.org",
-     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 25, 2026"
+     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 26, 2026"
     },
     {
      "marker": 13,
      "href": "https://en.wikipedia.org/wiki/Seabed",
      "domain": "en.wikipedia.org",
-     "label": "Seabed. Wikipedia. https://en.wikipedia.org/wiki/Seabed. Accessed December 25, 2026"
+     "label": "Seabed. Wikipedia. https://en.wikipedia.org/wiki/Seabed. Accessed December 26, 2026"
     }
    ]
   },
@@ -1210,13 +1210,13 @@
      "marker": 2,
      "href": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
      "domain": "en.wikipedia.org",
-     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 25, 2026"
+     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 26, 2026"
     },
     {
      "marker": 4,
      "href": "https://en.wikipedia.org/wiki/Endeavour_Hydrothermal_Vents",
      "domain": "en.wikipedia.org",
-     "label": "Endeavour Hydrothermal Vents. Wikipedia. https://en.wikipedia.org/wiki/Endeavour_Hydrothermal_Vents. Accessed December 25, 2026"
+     "label": "Endeavour Hydrothermal Vents. Wikipedia. https://en.wikipedia.org/wiki/Endeavour_Hydrothermal_Vents. Accessed December 26, 2026"
     }
    ]
   },
@@ -1233,13 +1233,13 @@
      "marker": 2,
      "href": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
      "domain": "en.wikipedia.org",
-     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 25, 2026"
+     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 26, 2026"
     },
     {
      "marker": 13,
      "href": "https://en.wikipedia.org/wiki/Seabed",
      "domain": "en.wikipedia.org",
-     "label": "Seabed. Wikipedia. https://en.wikipedia.org/wiki/Seabed. Accessed December 25, 2026"
+     "label": "Seabed. Wikipedia. https://en.wikipedia.org/wiki/Seabed. Accessed December 26, 2026"
     }
    ]
   },
@@ -1255,7 +1255,7 @@
      "marker": 4,
      "href": "https://en.wikipedia.org/wiki/Endeavour_Hydrothermal_Vents",
      "domain": "en.wikipedia.org",
-     "label": "Endeavour Hydrothermal Vents. Wikipedia. https://en.wikipedia.org/wiki/Endeavour_Hydrothermal_Vents. Accessed December 25, 2026"
+     "label": "Endeavour Hydrothermal Vents. Wikipedia. https://en.wikipedia.org/wiki/Endeavour_Hydrothermal_Vents. Accessed December 26, 2026"
     }
    ]
   },
@@ -1271,7 +1271,7 @@
      "marker": 2,
      "href": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
      "domain": "en.wikipedia.org",
-     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 25, 2026"
+     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 26, 2026"
     }
    ]
   },
@@ -1287,7 +1287,7 @@
      "marker": 20,
      "href": "https://openalex.org/W1975759924",
      "domain": "openalex.org",
-     "label": "Deep-Sea Hydrothermal Vents: Potential Hot Spots for Natural Products Discovery? OpenAlex. https://openalex.org/W1975759924. Accessed December 25, 2026"
+     "label": "Deep-Sea Hydrothermal Vents: Potential Hot Spots for Natural Products Discovery? OpenAlex. https://openalex.org/W1975759924. Accessed December 26, 2026"
     }
    ]
   },
@@ -1305,19 +1305,19 @@
      "marker": 2,
      "href": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
      "domain": "en.wikipedia.org",
-     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 25, 2026"
+     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 26, 2026"
     },
     {
      "marker": 5,
      "href": "https://en.wikipedia.org/wiki/Hydrothermal_vent_microbial_communities",
      "domain": "en.wikipedia.org",
-     "label": "Hydrothermal vent microbial communities. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent_microbial_communities. Accessed December 25, 2026"
+     "label": "Hydrothermal vent microbial communities. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent_microbial_communities. Accessed December 26, 2026"
     },
     {
      "marker": 17,
      "href": "https://openalex.org/W2006048429",
      "domain": "openalex.org",
-     "label": "Geomicrobiology of Deep-Sea Hydrothermal Vents. OpenAlex. https://openalex.org/W2006048429. Accessed December 25, 2026"
+     "label": "Geomicrobiology of Deep-Sea Hydrothermal Vents. OpenAlex. https://openalex.org/W2006048429. Accessed December 26, 2026"
     }
    ]
   },
@@ -1335,19 +1335,19 @@
      "marker": 4,
      "href": "https://en.wikipedia.org/wiki/Endeavour_Hydrothermal_Vents",
      "domain": "en.wikipedia.org",
-     "label": "Endeavour Hydrothermal Vents. Wikipedia. https://en.wikipedia.org/wiki/Endeavour_Hydrothermal_Vents. Accessed December 25, 2026"
+     "label": "Endeavour Hydrothermal Vents. Wikipedia. https://en.wikipedia.org/wiki/Endeavour_Hydrothermal_Vents. Accessed December 26, 2026"
     },
     {
      "marker": 5,
      "href": "https://en.wikipedia.org/wiki/Hydrothermal_vent_microbial_communities",
      "domain": "en.wikipedia.org",
-     "label": "Hydrothermal vent microbial communities. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent_microbial_communities. Accessed December 25, 2026"
+     "label": "Hydrothermal vent microbial communities. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent_microbial_communities. Accessed December 26, 2026"
     },
     {
      "marker": 17,
      "href": "https://openalex.org/W2006048429",
      "domain": "openalex.org",
-     "label": "Geomicrobiology of Deep-Sea Hydrothermal Vents. OpenAlex. https://openalex.org/W2006048429. Accessed December 25, 2026"
+     "label": "Geomicrobiology of Deep-Sea Hydrothermal Vents. OpenAlex. https://openalex.org/W2006048429. Accessed December 26, 2026"
     }
    ]
   },
@@ -1368,37 +1368,37 @@
      "marker": 1,
      "href": "https://en.wikipedia.org/wiki/Deep-sea_community",
      "domain": "en.wikipedia.org",
-     "label": "Deep-sea community. Wikipedia. https://en.wikipedia.org/wiki/Deep-sea_community. Accessed December 25, 2026"
+     "label": "Deep-sea community. Wikipedia. https://en.wikipedia.org/wiki/Deep-sea_community. Accessed December 26, 2026"
     },
     {
      "marker": 2,
      "href": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
      "domain": "en.wikipedia.org",
-     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 25, 2026"
+     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 26, 2026"
     },
     {
      "marker": 4,
      "href": "https://en.wikipedia.org/wiki/Endeavour_Hydrothermal_Vents",
      "domain": "en.wikipedia.org",
-     "label": "Endeavour Hydrothermal Vents. Wikipedia. https://en.wikipedia.org/wiki/Endeavour_Hydrothermal_Vents. Accessed December 25, 2026"
+     "label": "Endeavour Hydrothermal Vents. Wikipedia. https://en.wikipedia.org/wiki/Endeavour_Hydrothermal_Vents. Accessed December 26, 2026"
     },
     {
      "marker": 8,
      "href": "https://en.wikipedia.org/wiki/Kiwa_hirsuta",
      "domain": "en.wikipedia.org",
-     "label": "Kiwa hirsuta. Wikipedia. https://en.wikipedia.org/wiki/Kiwa_hirsuta. Accessed December 25, 2026"
+     "label": "Kiwa hirsuta. Wikipedia. https://en.wikipedia.org/wiki/Kiwa_hirsuta. Accessed December 26, 2026"
     },
     {
      "marker": 15,
      "href": "https://doi.org/10.1186/s12915-020-00921-1",
      "domain": "doi.org",
-     "label": "Mixotrophic chemosynthesis in a deep-sea anemone from hydrothermal vents in the Pescadero Basin, Gulf of California. https://doi.org/10.1186/s12915-020-00921-1. Accessed December 25, 2026"
+     "label": "Mixotrophic chemosynthesis in a deep-sea anemone from hydrothermal vents in the Pescadero Basin, Gulf of California. https://doi.org/10.1186/s12915-020-00921-1. Accessed December 26, 2026"
     },
     {
      "marker": 16,
      "href": "https://openalex.org/W4250640405",
      "domain": "openalex.org",
-     "label": "Facultative chemosynthesis in a deep-sea anemone from hydrothermal vents in the Pescadero Basin, Gulf of California. OpenAlex. https://openalex.org/W4250640405. Accessed December 25, 2026"
+     "label": "Facultative chemosynthesis in a deep-sea anemone from hydrothermal vents in the Pescadero Basin, Gulf of California. OpenAlex. https://openalex.org/W4250640405. Accessed December 26, 2026"
     }
    ]
   },
@@ -1415,13 +1415,13 @@
      "marker": 2,
      "href": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
      "domain": "en.wikipedia.org",
-     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 25, 2026"
+     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 26, 2026"
     },
     {
      "marker": 10,
      "href": "https://en.wikipedia.org/wiki/Deep_biosphere",
      "domain": "en.wikipedia.org",
-     "label": "Deep biosphere. Wikipedia. https://en.wikipedia.org/wiki/Deep_biosphere. Accessed December 25, 2026"
+     "label": "Deep biosphere. Wikipedia. https://en.wikipedia.org/wiki/Deep_biosphere. Accessed December 26, 2026"
     }
    ]
   },
@@ -1440,25 +1440,25 @@
      "marker": 5,
      "href": "https://en.wikipedia.org/wiki/Hydrothermal_vent_microbial_communities",
      "domain": "en.wikipedia.org",
-     "label": "Hydrothermal vent microbial communities. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent_microbial_communities. Accessed December 25, 2026"
+     "label": "Hydrothermal vent microbial communities. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent_microbial_communities. Accessed December 26, 2026"
     },
     {
      "marker": 15,
      "href": "https://doi.org/10.1186/s12915-020-00921-1",
      "domain": "doi.org",
-     "label": "Mixotrophic chemosynthesis in a deep-sea anemone from hydrothermal vents in the Pescadero Basin, Gulf of California. https://doi.org/10.1186/s12915-020-00921-1. Accessed December 25, 2026"
+     "label": "Mixotrophic chemosynthesis in a deep-sea anemone from hydrothermal vents in the Pescadero Basin, Gulf of California. https://doi.org/10.1186/s12915-020-00921-1. Accessed December 26, 2026"
     },
     {
      "marker": 17,
      "href": "https://openalex.org/W2006048429",
      "domain": "openalex.org",
-     "label": "Geomicrobiology of Deep-Sea Hydrothermal Vents. OpenAlex. https://openalex.org/W2006048429. Accessed December 25, 2026"
+     "label": "Geomicrobiology of Deep-Sea Hydrothermal Vents. OpenAlex. https://openalex.org/W2006048429. Accessed December 26, 2026"
     },
     {
      "marker": 19,
      "href": "https://doi.org/10.1186/s12915-021-01067-4",
      "domain": "doi.org",
-     "label": "Author Correction to: Mixotrophic chemosynthesis in a deep-sea anemone from hydrothermal vents in the Pescadero Basin, Gulf of California. https://doi.org/10.1186/s12915-021-01067-4. Accessed December 25, 2026"
+     "label": "Author Correction to: Mixotrophic chemosynthesis in a deep-sea anemone from hydrothermal vents in the Pescadero Basin, Gulf of California. https://doi.org/10.1186/s12915-021-01067-4. Accessed December 26, 2026"
     }
    ]
   },
@@ -1475,13 +1475,13 @@
      "marker": 4,
      "href": "https://en.wikipedia.org/wiki/Endeavour_Hydrothermal_Vents",
      "domain": "en.wikipedia.org",
-     "label": "Endeavour Hydrothermal Vents. Wikipedia. https://en.wikipedia.org/wiki/Endeavour_Hydrothermal_Vents. Accessed December 25, 2026"
+     "label": "Endeavour Hydrothermal Vents. Wikipedia. https://en.wikipedia.org/wiki/Endeavour_Hydrothermal_Vents. Accessed December 26, 2026"
     },
     {
      "marker": 20,
      "href": "https://openalex.org/W1975759924",
      "domain": "openalex.org",
-     "label": "Deep-Sea Hydrothermal Vents: Potential Hot Spots for Natural Products Discovery? OpenAlex. https://openalex.org/W1975759924. Accessed December 25, 2026"
+     "label": "Deep-Sea Hydrothermal Vents: Potential Hot Spots for Natural Products Discovery? OpenAlex. https://openalex.org/W1975759924. Accessed December 26, 2026"
     }
    ]
   },
@@ -1497,7 +1497,7 @@
      "marker": 1,
      "href": "https://doi.org/10.5670/oceanog.2007.78",
      "domain": "doi.org",
-     "label": "Biodiversity and Biogeography of Hydrothermal Vent Species: Thirty Years of Discovery and Investigations. Oceanography. https://doi.org/10.5670/oceanog.2007.78. Accessed December 25, 2026"
+     "label": "Biodiversity and Biogeography of Hydrothermal Vent Species: Thirty Years of Discovery and Investigations. Oceanography. https://doi.org/10.5670/oceanog.2007.78. Accessed December 26, 2026"
     }
    ]
   },
@@ -1514,13 +1514,13 @@
      "marker": 1,
      "href": "https://doi.org/10.5670/oceanog.2007.78",
      "domain": "doi.org",
-     "label": "Biodiversity and Biogeography of Hydrothermal Vent Species: Thirty Years of Discovery and Investigations. Oceanography. https://doi.org/10.5670/oceanog.2007.78. Accessed December 25, 2026"
+     "label": "Biodiversity and Biogeography of Hydrothermal Vent Species: Thirty Years of Discovery and Investigations. Oceanography. https://doi.org/10.5670/oceanog.2007.78. Accessed December 26, 2026"
     },
     {
      "marker": 2,
      "href": "https://doi.org/10.1016/b978-0-12-409548-9.04145-2",
      "domain": "doi.org",
-     "label": "Mid-Ocean Ridge Hydrothermal Vent Deposits. https://doi.org/10.1016/b978-0-12-409548-9.04145-2. Accessed December 25, 2026"
+     "label": "Mid-Ocean Ridge Hydrothermal Vent Deposits. https://doi.org/10.1016/b978-0-12-409548-9.04145-2. Accessed December 26, 2026"
     }
    ]
   },
@@ -1537,13 +1537,13 @@
      "marker": 2,
      "href": "https://doi.org/10.1016/b978-0-12-409548-9.04145-2",
      "domain": "doi.org",
-     "label": "Mid-Ocean Ridge Hydrothermal Vent Deposits. https://doi.org/10.1016/b978-0-12-409548-9.04145-2. Accessed December 25, 2026"
+     "label": "Mid-Ocean Ridge Hydrothermal Vent Deposits. https://doi.org/10.1016/b978-0-12-409548-9.04145-2. Accessed December 26, 2026"
     },
     {
      "marker": 3,
      "href": "https://doi.org/10.1006/rwos.2001.0102",
      "domain": "doi.org",
-     "label": "Hydrothermal Vent Deposits. https://doi.org/10.1006/rwos.2001.0102. Accessed December 25, 2026"
+     "label": "Hydrothermal Vent Deposits. https://doi.org/10.1006/rwos.2001.0102. Accessed December 26, 2026"
     }
    ]
   },
@@ -1559,7 +1559,7 @@
      "marker": 1,
      "href": "https://doi.org/10.5670/oceanog.2007.78",
      "domain": "doi.org",
-     "label": "Biodiversity and Biogeography of Hydrothermal Vent Species: Thirty Years of Discovery and Investigations. Oceanography. https://doi.org/10.5670/oceanog.2007.78. Accessed December 25, 2026"
+     "label": "Biodiversity and Biogeography of Hydrothermal Vent Species: Thirty Years of Discovery and Investigations. Oceanography. https://doi.org/10.5670/oceanog.2007.78. Accessed December 26, 2026"
     }
    ]
   },
@@ -1575,7 +1575,7 @@
      "marker": 1,
      "href": "https://doi.org/10.5670/oceanog.2007.78",
      "domain": "doi.org",
-     "label": "Biodiversity and Biogeography of Hydrothermal Vent Species: Thirty Years of Discovery and Investigations. Oceanography. https://doi.org/10.5670/oceanog.2007.78. Accessed December 25, 2026"
+     "label": "Biodiversity and Biogeography of Hydrothermal Vent Species: Thirty Years of Discovery and Investigations. Oceanography. https://doi.org/10.5670/oceanog.2007.78. Accessed December 26, 2026"
     }
    ]
   },
@@ -1591,7 +1591,7 @@
      "marker": 4,
      "href": "https://en.wikipedia.org/wiki/Cold_seep",
      "domain": "en.wikipedia.org",
-     "label": "Cold seep. Wikipedia. https://en.wikipedia.org/wiki/Cold_seep. Accessed December 25, 2026"
+     "label": "Cold seep. Wikipedia. https://en.wikipedia.org/wiki/Cold_seep. Accessed December 26, 2026"
     }
    ]
   },
@@ -1607,7 +1607,7 @@
      "marker": 1,
      "href": "https://doi.org/10.5670/oceanog.2007.78",
      "domain": "doi.org",
-     "label": "Biodiversity and Biogeography of Hydrothermal Vent Species: Thirty Years of Discovery and Investigations. Oceanography. https://doi.org/10.5670/oceanog.2007.78. Accessed December 25, 2026"
+     "label": "Biodiversity and Biogeography of Hydrothermal Vent Species: Thirty Years of Discovery and Investigations. Oceanography. https://doi.org/10.5670/oceanog.2007.78. Accessed December 26, 2026"
     }
    ]
   },
@@ -1623,7 +1623,7 @@
      "marker": 1,
      "href": "https://doi.org/10.5670/oceanog.2007.78",
      "domain": "doi.org",
-     "label": "Biodiversity and Biogeography of Hydrothermal Vent Species: Thirty Years of Discovery and Investigations. Oceanography. https://doi.org/10.5670/oceanog.2007.78. Accessed December 25, 2026"
+     "label": "Biodiversity and Biogeography of Hydrothermal Vent Species: Thirty Years of Discovery and Investigations. Oceanography. https://doi.org/10.5670/oceanog.2007.78. Accessed December 26, 2026"
     }
    ]
   },
@@ -1639,7 +1639,7 @@
      "marker": 1,
      "href": "https://doi.org/10.5670/oceanog.2007.78",
      "domain": "doi.org",
-     "label": "Biodiversity and Biogeography of Hydrothermal Vent Species: Thirty Years of Discovery and Investigations. Oceanography. https://doi.org/10.5670/oceanog.2007.78. Accessed December 25, 2026"
+     "label": "Biodiversity and Biogeography of Hydrothermal Vent Species: Thirty Years of Discovery and Investigations. Oceanography. https://doi.org/10.5670/oceanog.2007.78. Accessed December 26, 2026"
     }
    ]
   },
@@ -1655,7 +1655,7 @@
      "marker": 1,
      "href": "https://doi.org/10.5670/oceanog.2007.78",
      "domain": "doi.org",
-     "label": "Biodiversity and Biogeography of Hydrothermal Vent Species: Thirty Years of Discovery and Investigations. Oceanography. https://doi.org/10.5670/oceanog.2007.78. Accessed December 25, 2026"
+     "label": "Biodiversity and Biogeography of Hydrothermal Vent Species: Thirty Years of Discovery and Investigations. Oceanography. https://doi.org/10.5670/oceanog.2007.78. Accessed December 26, 2026"
     }
    ]
   },
@@ -1671,7 +1671,7 @@
      "marker": 4,
      "href": "https://en.wikipedia.org/wiki/Cold_seep",
      "domain": "en.wikipedia.org",
-     "label": "Cold seep. Wikipedia. https://en.wikipedia.org/wiki/Cold_seep. Accessed December 25, 2026"
+     "label": "Cold seep. Wikipedia. https://en.wikipedia.org/wiki/Cold_seep. Accessed December 26, 2026"
     }
    ]
   },
@@ -1690,25 +1690,25 @@
      "marker": 5,
      "href": "https://doi.org/10.64898/2026.05.12.724634",
      "domain": "doi.org",
-     "label": "The biogeography of hydrothermal vent giant viruses across the global ocean. https://doi.org/10.64898/2026.05.12.724634. Accessed December 25, 2026"
+     "label": "The biogeography of hydrothermal vent giant viruses across the global ocean. https://doi.org/10.64898/2026.05.12.724634. Accessed December 26, 2026"
     },
     {
      "marker": 6,
      "href": "https://doi.org/10.1128/msystems.00068-21",
      "domain": "doi.org",
-     "label": "Diverse Viruses in Deep-Sea Hydrothermal Vent Fluids Have Restricted Dispersal across Ocean Basins. https://doi.org/10.1128/msystems.00068-21. Accessed December 25, 2026"
+     "label": "Diverse Viruses in Deep-Sea Hydrothermal Vent Fluids Have Restricted Dispersal across Ocean Basins. https://doi.org/10.1128/msystems.00068-21. Accessed December 26, 2026"
     },
     {
      "marker": 7,
      "href": "https://en.wikipedia.org/wiki/Marine_prokaryotes",
      "domain": "en.wikipedia.org",
-     "label": "Marine prokaryotes. Wikipedia. https://en.wikipedia.org/wiki/Marine_prokaryotes. Accessed December 25, 2026"
+     "label": "Marine prokaryotes. Wikipedia. https://en.wikipedia.org/wiki/Marine_prokaryotes. Accessed December 26, 2026"
     },
     {
      "marker": 8,
      "href": "https://en.wikipedia.org/wiki/Marine_microorganisms",
      "domain": "en.wikipedia.org",
-     "label": "Marine microorganisms. Wikipedia. https://en.wikipedia.org/wiki/Marine_microorganisms. Accessed December 25, 2026"
+     "label": "Marine microorganisms. Wikipedia. https://en.wikipedia.org/wiki/Marine_microorganisms. Accessed December 26, 2026"
     }
    ]
   },
@@ -1725,13 +1725,13 @@
      "marker": 1,
      "href": "https://doi.org/10.5670/oceanog.2007.78",
      "domain": "doi.org",
-     "label": "Biodiversity and Biogeography of Hydrothermal Vent Species: Thirty Years of Discovery and Investigations. Oceanography. https://doi.org/10.5670/oceanog.2007.78. Accessed December 25, 2026"
+     "label": "Biodiversity and Biogeography of Hydrothermal Vent Species: Thirty Years of Discovery and Investigations. Oceanography. https://doi.org/10.5670/oceanog.2007.78. Accessed December 26, 2026"
     },
     {
      "marker": 9,
      "href": "https://en.wikipedia.org/wiki/Geobiology",
      "domain": "en.wikipedia.org",
-     "label": "Geobiology. Wikipedia. https://en.wikipedia.org/wiki/Geobiology. Accessed December 25, 2026"
+     "label": "Geobiology. Wikipedia. https://en.wikipedia.org/wiki/Geobiology. Accessed December 26, 2026"
     }
    ]
   },
@@ -1747,7 +1747,7 @@
      "marker": 1,
      "href": "https://doi.org/10.5670/oceanog.2007.78",
      "domain": "doi.org",
-     "label": "Biodiversity and Biogeography of Hydrothermal Vent Species: Thirty Years of Discovery and Investigations. Oceanography. https://doi.org/10.5670/oceanog.2007.78. Accessed December 25, 2026"
+     "label": "Biodiversity and Biogeography of Hydrothermal Vent Species: Thirty Years of Discovery and Investigations. Oceanography. https://doi.org/10.5670/oceanog.2007.78. Accessed December 26, 2026"
     }
    ]
   },
@@ -1763,7 +1763,7 @@
      "marker": 1,
      "href": "https://doi.org/10.5670/oceanog.2007.78",
      "domain": "doi.org",
-     "label": "Biodiversity and Biogeography of Hydrothermal Vent Species: Thirty Years of Discovery and Investigations. Oceanography. https://doi.org/10.5670/oceanog.2007.78. Accessed December 25, 2026"
+     "label": "Biodiversity and Biogeography of Hydrothermal Vent Species: Thirty Years of Discovery and Investigations. Oceanography. https://doi.org/10.5670/oceanog.2007.78. Accessed December 26, 2026"
     }
    ]
   },
@@ -1779,7 +1779,7 @@
      "marker": 1,
      "href": "https://doi.org/10.5670/oceanog.2007.78",
      "domain": "doi.org",
-     "label": "Biodiversity and Biogeography of Hydrothermal Vent Species: Thirty Years of Discovery and Investigations. Oceanography. https://doi.org/10.5670/oceanog.2007.78. Accessed December 25, 2026"
+     "label": "Biodiversity and Biogeography of Hydrothermal Vent Species: Thirty Years of Discovery and Investigations. Oceanography. https://doi.org/10.5670/oceanog.2007.78. Accessed December 26, 2026"
     }
    ]
   },
@@ -1795,7 +1795,7 @@
      "marker": 1,
      "href": "https://doi.org/10.5670/oceanog.2007.78",
      "domain": "doi.org",
-     "label": "Biodiversity and Biogeography of Hydrothermal Vent Species: Thirty Years of Discovery and Investigations. Oceanography. https://doi.org/10.5670/oceanog.2007.78. Accessed December 25, 2026"
+     "label": "Biodiversity and Biogeography of Hydrothermal Vent Species: Thirty Years of Discovery and Investigations. Oceanography. https://doi.org/10.5670/oceanog.2007.78. Accessed December 26, 2026"
     }
    ]
   },
@@ -1812,13 +1812,13 @@
      "marker": 4,
      "href": "https://en.wikipedia.org/wiki/Cold_seep",
      "domain": "en.wikipedia.org",
-     "label": "Cold seep. Wikipedia. https://en.wikipedia.org/wiki/Cold_seep. Accessed December 25, 2026"
+     "label": "Cold seep. Wikipedia. https://en.wikipedia.org/wiki/Cold_seep. Accessed December 26, 2026"
     },
     {
      "marker": 9,
      "href": "https://en.wikipedia.org/wiki/Geobiology",
      "domain": "en.wikipedia.org",
-     "label": "Geobiology. Wikipedia. https://en.wikipedia.org/wiki/Geobiology. Accessed December 25, 2026"
+     "label": "Geobiology. Wikipedia. https://en.wikipedia.org/wiki/Geobiology. Accessed December 26, 2026"
     }
    ]
   },
@@ -1835,13 +1835,13 @@
      "marker": 5,
      "href": "https://doi.org/10.64898/2026.05.12.724634",
      "domain": "doi.org",
-     "label": "The biogeography of hydrothermal vent giant viruses across the global ocean. https://doi.org/10.64898/2026.05.12.724634. Accessed December 25, 2026"
+     "label": "The biogeography of hydrothermal vent giant viruses across the global ocean. https://doi.org/10.64898/2026.05.12.724634. Accessed December 26, 2026"
     },
     {
      "marker": 6,
      "href": "https://doi.org/10.1128/msystems.00068-21",
      "domain": "doi.org",
-     "label": "Diverse Viruses in Deep-Sea Hydrothermal Vent Fluids Have Restricted Dispersal across Ocean Basins. https://doi.org/10.1128/msystems.00068-21. Accessed December 25, 2026"
+     "label": "Diverse Viruses in Deep-Sea Hydrothermal Vent Fluids Have Restricted Dispersal across Ocean Basins. https://doi.org/10.1128/msystems.00068-21. Accessed December 26, 2026"
     }
    ]
   },
@@ -1858,13 +1858,13 @@
      "marker": 5,
      "href": "https://doi.org/10.64898/2026.05.12.724634",
      "domain": "doi.org",
-     "label": "The biogeography of hydrothermal vent giant viruses across the global ocean. https://doi.org/10.64898/2026.05.12.724634. Accessed December 25, 2026"
+     "label": "The biogeography of hydrothermal vent giant viruses across the global ocean. https://doi.org/10.64898/2026.05.12.724634. Accessed December 26, 2026"
     },
     {
      "marker": 6,
      "href": "https://doi.org/10.1128/msystems.00068-21",
      "domain": "doi.org",
-     "label": "Diverse Viruses in Deep-Sea Hydrothermal Vent Fluids Have Restricted Dispersal across Ocean Basins. https://doi.org/10.1128/msystems.00068-21. Accessed December 25, 2026"
+     "label": "Diverse Viruses in Deep-Sea Hydrothermal Vent Fluids Have Restricted Dispersal across Ocean Basins. https://doi.org/10.1128/msystems.00068-21. Accessed December 26, 2026"
     }
    ]
   },
@@ -1881,13 +1881,13 @@
      "marker": 1,
      "href": "https://doi.org/10.5670/oceanog.2007.78",
      "domain": "doi.org",
-     "label": "Biodiversity and Biogeography of Hydrothermal Vent Species: Thirty Years of Discovery and Investigations. Oceanography. https://doi.org/10.5670/oceanog.2007.78. Accessed December 25, 2026"
+     "label": "Biodiversity and Biogeography of Hydrothermal Vent Species: Thirty Years of Discovery and Investigations. Oceanography. https://doi.org/10.5670/oceanog.2007.78. Accessed December 26, 2026"
     },
     {
      "marker": 2,
      "href": "https://doi.org/10.1016/b978-0-12-409548-9.04145-2",
      "domain": "doi.org",
-     "label": "Mid-Ocean Ridge Hydrothermal Vent Deposits. https://doi.org/10.1016/b978-0-12-409548-9.04145-2. Accessed December 25, 2026"
+     "label": "Mid-Ocean Ridge Hydrothermal Vent Deposits. https://doi.org/10.1016/b978-0-12-409548-9.04145-2. Accessed December 26, 2026"
     }
    ]
   },
@@ -1903,7 +1903,7 @@
      "marker": 1,
      "href": "https://doi.org/10.5670/oceanog.2007.78",
      "domain": "doi.org",
-     "label": "Biodiversity and Biogeography of Hydrothermal Vent Species: Thirty Years of Discovery and Investigations. Oceanography. https://doi.org/10.5670/oceanog.2007.78. Accessed December 25, 2026"
+     "label": "Biodiversity and Biogeography of Hydrothermal Vent Species: Thirty Years of Discovery and Investigations. Oceanography. https://doi.org/10.5670/oceanog.2007.78. Accessed December 26, 2026"
     }
    ]
   },
@@ -1921,19 +1921,19 @@
      "marker": 1,
      "href": "https://doi.org/10.5670/oceanog.2007.78",
      "domain": "doi.org",
-     "label": "Biodiversity and Biogeography of Hydrothermal Vent Species: Thirty Years of Discovery and Investigations. Oceanography. https://doi.org/10.5670/oceanog.2007.78. Accessed December 25, 2026"
+     "label": "Biodiversity and Biogeography of Hydrothermal Vent Species: Thirty Years of Discovery and Investigations. Oceanography. https://doi.org/10.5670/oceanog.2007.78. Accessed December 26, 2026"
     },
     {
      "marker": 5,
      "href": "https://doi.org/10.64898/2026.05.12.724634",
      "domain": "doi.org",
-     "label": "The biogeography of hydrothermal vent giant viruses across the global ocean. https://doi.org/10.64898/2026.05.12.724634. Accessed December 25, 2026"
+     "label": "The biogeography of hydrothermal vent giant viruses across the global ocean. https://doi.org/10.64898/2026.05.12.724634. Accessed December 26, 2026"
     },
     {
      "marker": 6,
      "href": "https://doi.org/10.1128/msystems.00068-21",
      "domain": "doi.org",
-     "label": "Diverse Viruses in Deep-Sea Hydrothermal Vent Fluids Have Restricted Dispersal across Ocean Basins. https://doi.org/10.1128/msystems.00068-21. Accessed December 25, 2026"
+     "label": "Diverse Viruses in Deep-Sea Hydrothermal Vent Fluids Have Restricted Dispersal across Ocean Basins. https://doi.org/10.1128/msystems.00068-21. Accessed December 26, 2026"
     }
    ]
   },
@@ -1949,7 +1949,7 @@
      "marker": 1,
      "href": "https://doi.org/10.5670/oceanog.2007.78",
      "domain": "doi.org",
-     "label": "Biodiversity and Biogeography of Hydrothermal Vent Species: Thirty Years of Discovery and Investigations. Oceanography. https://doi.org/10.5670/oceanog.2007.78. Accessed December 25, 2026"
+     "label": "Biodiversity and Biogeography of Hydrothermal Vent Species: Thirty Years of Discovery and Investigations. Oceanography. https://doi.org/10.5670/oceanog.2007.78. Accessed December 26, 2026"
     }
    ]
   },
@@ -1965,7 +1965,7 @@
      "marker": 1,
      "href": "https://doi.org/10.5670/oceanog.2007.78",
      "domain": "doi.org",
-     "label": "Biodiversity and Biogeography of Hydrothermal Vent Species: Thirty Years of Discovery and Investigations. Oceanography. https://doi.org/10.5670/oceanog.2007.78. Accessed December 25, 2026"
+     "label": "Biodiversity and Biogeography of Hydrothermal Vent Species: Thirty Years of Discovery and Investigations. Oceanography. https://doi.org/10.5670/oceanog.2007.78. Accessed December 26, 2026"
     }
    ]
   },
@@ -1981,7 +1981,7 @@
      "marker": 2,
      "href": "https://doi.org/10.1016/b978-0-12-409548-9.04145-2",
      "domain": "doi.org",
-     "label": "Mid-Ocean Ridge Hydrothermal Vent Deposits. https://doi.org/10.1016/b978-0-12-409548-9.04145-2. Accessed December 25, 2026"
+     "label": "Mid-Ocean Ridge Hydrothermal Vent Deposits. https://doi.org/10.1016/b978-0-12-409548-9.04145-2. Accessed December 26, 2026"
     }
    ]
   },
@@ -1997,7 +1997,7 @@
      "marker": 1,
      "href": "https://doi.org/10.5670/oceanog.2007.78",
      "domain": "doi.org",
-     "label": "Biodiversity and Biogeography of Hydrothermal Vent Species: Thirty Years of Discovery and Investigations. Oceanography. https://doi.org/10.5670/oceanog.2007.78. Accessed December 25, 2026"
+     "label": "Biodiversity and Biogeography of Hydrothermal Vent Species: Thirty Years of Discovery and Investigations. Oceanography. https://doi.org/10.5670/oceanog.2007.78. Accessed December 26, 2026"
     }
    ]
   },
@@ -2013,7 +2013,7 @@
      "marker": 1,
      "href": "https://doi.org/10.5670/oceanog.2007.78",
      "domain": "doi.org",
-     "label": "Biodiversity and Biogeography of Hydrothermal Vent Species: Thirty Years of Discovery and Investigations. Oceanography. https://doi.org/10.5670/oceanog.2007.78. Accessed December 25, 2026"
+     "label": "Biodiversity and Biogeography of Hydrothermal Vent Species: Thirty Years of Discovery and Investigations. Oceanography. https://doi.org/10.5670/oceanog.2007.78. Accessed December 26, 2026"
     }
    ]
   },
@@ -2034,37 +2034,37 @@
      "marker": 2,
      "href": "https://doi.org/10.1016/b978-0-12-409548-9.04145-2",
      "domain": "doi.org",
-     "label": "Mid-Ocean Ridge Hydrothermal Vent Deposits. https://doi.org/10.1016/b978-0-12-409548-9.04145-2. Accessed December 25, 2026"
+     "label": "Mid-Ocean Ridge Hydrothermal Vent Deposits. https://doi.org/10.1016/b978-0-12-409548-9.04145-2. Accessed December 26, 2026"
     },
     {
      "marker": 3,
      "href": "https://doi.org/10.1006/rwos.2001.0102",
      "domain": "doi.org",
-     "label": "Hydrothermal Vent Deposits. https://doi.org/10.1006/rwos.2001.0102. Accessed December 25, 2026"
+     "label": "Hydrothermal Vent Deposits. https://doi.org/10.1006/rwos.2001.0102. Accessed December 26, 2026"
     },
     {
      "marker": 4,
      "href": "https://en.wikipedia.org/wiki/Cold_seep",
      "domain": "en.wikipedia.org",
-     "label": "Cold seep. Wikipedia. https://en.wikipedia.org/wiki/Cold_seep. Accessed December 25, 2026"
+     "label": "Cold seep. Wikipedia. https://en.wikipedia.org/wiki/Cold_seep. Accessed December 26, 2026"
     },
     {
      "marker": 7,
      "href": "https://en.wikipedia.org/wiki/Marine_prokaryotes",
      "domain": "en.wikipedia.org",
-     "label": "Marine prokaryotes. Wikipedia. https://en.wikipedia.org/wiki/Marine_prokaryotes. Accessed December 25, 2026"
+     "label": "Marine prokaryotes. Wikipedia. https://en.wikipedia.org/wiki/Marine_prokaryotes. Accessed December 26, 2026"
     },
     {
      "marker": 8,
      "href": "https://en.wikipedia.org/wiki/Marine_microorganisms",
      "domain": "en.wikipedia.org",
-     "label": "Marine microorganisms. Wikipedia. https://en.wikipedia.org/wiki/Marine_microorganisms. Accessed December 25, 2026"
+     "label": "Marine microorganisms. Wikipedia. https://en.wikipedia.org/wiki/Marine_microorganisms. Accessed December 26, 2026"
     },
     {
      "marker": 9,
      "href": "https://en.wikipedia.org/wiki/Geobiology",
      "domain": "en.wikipedia.org",
-     "label": "Geobiology. Wikipedia. https://en.wikipedia.org/wiki/Geobiology. Accessed December 25, 2026"
+     "label": "Geobiology. Wikipedia. https://en.wikipedia.org/wiki/Geobiology. Accessed December 26, 2026"
     }
    ]
   },
@@ -2081,13 +2081,13 @@
      "marker": 5,
      "href": "https://doi.org/10.64898/2026.05.12.724634",
      "domain": "doi.org",
-     "label": "The biogeography of hydrothermal vent giant viruses across the global ocean. https://doi.org/10.64898/2026.05.12.724634. Accessed December 25, 2026"
+     "label": "The biogeography of hydrothermal vent giant viruses across the global ocean. https://doi.org/10.64898/2026.05.12.724634. Accessed December 26, 2026"
     },
     {
      "marker": 6,
      "href": "https://doi.org/10.1128/msystems.00068-21",
      "domain": "doi.org",
-     "label": "Diverse Viruses in Deep-Sea Hydrothermal Vent Fluids Have Restricted Dispersal across Ocean Basins. https://doi.org/10.1128/msystems.00068-21. Accessed December 25, 2026"
+     "label": "Diverse Viruses in Deep-Sea Hydrothermal Vent Fluids Have Restricted Dispersal across Ocean Basins. https://doi.org/10.1128/msystems.00068-21. Accessed December 26, 2026"
     }
    ]
   },
@@ -2104,13 +2104,13 @@
      "marker": 3,
      "href": "https://en.wikipedia.org/wiki/Marine_microbial_symbiosis",
      "domain": "en.wikipedia.org",
-     "label": "Marine microbial symbiosis. Wikipedia. https://en.wikipedia.org/wiki/Marine_microbial_symbiosis. Accessed December 25, 2026"
+     "label": "Marine microbial symbiosis. Wikipedia. https://en.wikipedia.org/wiki/Marine_microbial_symbiosis. Accessed December 26, 2026"
     },
     {
      "marker": 5,
      "href": "https://en.wikipedia.org/wiki/Marine_microbiome",
      "domain": "en.wikipedia.org",
-     "label": "Marine microbiome. Wikipedia. https://en.wikipedia.org/wiki/Marine_microbiome. Accessed December 25, 2026"
+     "label": "Marine microbiome. Wikipedia. https://en.wikipedia.org/wiki/Marine_microbiome. Accessed December 26, 2026"
     }
    ]
   },
@@ -2126,7 +2126,7 @@
      "marker": 1,
      "href": "https://en.wikipedia.org/wiki/Riftia",
      "domain": "en.wikipedia.org",
-     "label": "Riftia. Wikipedia. https://en.wikipedia.org/wiki/Riftia. Accessed December 25, 2026"
+     "label": "Riftia. Wikipedia. https://en.wikipedia.org/wiki/Riftia. Accessed December 26, 2026"
     }
    ]
   },
@@ -2142,7 +2142,7 @@
      "marker": 3,
      "href": "https://en.wikipedia.org/wiki/Marine_microbial_symbiosis",
      "domain": "en.wikipedia.org",
-     "label": "Marine microbial symbiosis. Wikipedia. https://en.wikipedia.org/wiki/Marine_microbial_symbiosis. Accessed December 25, 2026"
+     "label": "Marine microbial symbiosis. Wikipedia. https://en.wikipedia.org/wiki/Marine_microbial_symbiosis. Accessed December 26, 2026"
     }
    ]
   },
@@ -2159,13 +2159,13 @@
      "marker": 2,
      "href": "https://en.wikipedia.org/wiki/Marine_microorganisms",
      "domain": "en.wikipedia.org",
-     "label": "Marine microorganisms. Wikipedia. https://en.wikipedia.org/wiki/Marine_microorganisms. Accessed December 25, 2026"
+     "label": "Marine microorganisms. Wikipedia. https://en.wikipedia.org/wiki/Marine_microorganisms. Accessed December 26, 2026"
     },
     {
      "marker": 3,
      "href": "https://en.wikipedia.org/wiki/Marine_microbial_symbiosis",
      "domain": "en.wikipedia.org",
-     "label": "Marine microbial symbiosis. Wikipedia. https://en.wikipedia.org/wiki/Marine_microbial_symbiosis. Accessed December 25, 2026"
+     "label": "Marine microbial symbiosis. Wikipedia. https://en.wikipedia.org/wiki/Marine_microbial_symbiosis. Accessed December 26, 2026"
     }
    ]
   },
@@ -2181,7 +2181,7 @@
      "marker": 5,
      "href": "https://en.wikipedia.org/wiki/Marine_microbiome",
      "domain": "en.wikipedia.org",
-     "label": "Marine microbiome. Wikipedia. https://en.wikipedia.org/wiki/Marine_microbiome. Accessed December 25, 2026"
+     "label": "Marine microbiome. Wikipedia. https://en.wikipedia.org/wiki/Marine_microbiome. Accessed December 26, 2026"
     }
    ]
   },
@@ -2198,13 +2198,13 @@
      "marker": 6,
      "href": "https://en.wikipedia.org/wiki/Marine_protists",
      "domain": "en.wikipedia.org",
-     "label": "Marine protists. Wikipedia. https://en.wikipedia.org/wiki/Marine_protists. Accessed December 25, 2026"
+     "label": "Marine protists. Wikipedia. https://en.wikipedia.org/wiki/Marine_protists. Accessed December 26, 2026"
     },
     {
      "marker": 7,
      "href": "https://en.wikipedia.org/wiki/Marine_biogeochemical_cycles",
      "domain": "en.wikipedia.org",
-     "label": "Marine biogeochemical cycles. Wikipedia. https://en.wikipedia.org/wiki/Marine_biogeochemical_cycles. Accessed December 25, 2026"
+     "label": "Marine biogeochemical cycles. Wikipedia. https://en.wikipedia.org/wiki/Marine_biogeochemical_cycles. Accessed December 26, 2026"
     }
    ]
   },
@@ -2220,7 +2220,7 @@
      "marker": 3,
      "href": "https://en.wikipedia.org/wiki/Marine_microbial_symbiosis",
      "domain": "en.wikipedia.org",
-     "label": "Marine microbial symbiosis. Wikipedia. https://en.wikipedia.org/wiki/Marine_microbial_symbiosis. Accessed December 25, 2026"
+     "label": "Marine microbial symbiosis. Wikipedia. https://en.wikipedia.org/wiki/Marine_microbial_symbiosis. Accessed December 26, 2026"
     }
    ]
   },
@@ -2237,13 +2237,13 @@
      "marker": 5,
      "href": "https://en.wikipedia.org/wiki/Marine_microbiome",
      "domain": "en.wikipedia.org",
-     "label": "Marine microbiome. Wikipedia. https://en.wikipedia.org/wiki/Marine_microbiome. Accessed December 25, 2026"
+     "label": "Marine microbiome. Wikipedia. https://en.wikipedia.org/wiki/Marine_microbiome. Accessed December 26, 2026"
     },
     {
      "marker": 7,
      "href": "https://en.wikipedia.org/wiki/Marine_biogeochemical_cycles",
      "domain": "en.wikipedia.org",
-     "label": "Marine biogeochemical cycles. Wikipedia. https://en.wikipedia.org/wiki/Marine_biogeochemical_cycles. Accessed December 25, 2026"
+     "label": "Marine biogeochemical cycles. Wikipedia. https://en.wikipedia.org/wiki/Marine_biogeochemical_cycles. Accessed December 26, 2026"
     }
    ]
   },
@@ -2259,7 +2259,7 @@
      "marker": 1,
      "href": "https://en.wikipedia.org/wiki/Riftia",
      "domain": "en.wikipedia.org",
-     "label": "Riftia. Wikipedia. https://en.wikipedia.org/wiki/Riftia. Accessed December 25, 2026"
+     "label": "Riftia. Wikipedia. https://en.wikipedia.org/wiki/Riftia. Accessed December 26, 2026"
     }
    ]
   },
@@ -2275,7 +2275,7 @@
      "marker": 1,
      "href": "https://en.wikipedia.org/wiki/Riftia",
      "domain": "en.wikipedia.org",
-     "label": "Riftia. Wikipedia. https://en.wikipedia.org/wiki/Riftia. Accessed December 25, 2026"
+     "label": "Riftia. Wikipedia. https://en.wikipedia.org/wiki/Riftia. Accessed December 26, 2026"
     }
    ]
   },
@@ -2291,7 +2291,7 @@
      "marker": 1,
      "href": "https://en.wikipedia.org/wiki/Riftia",
      "domain": "en.wikipedia.org",
-     "label": "Riftia. Wikipedia. https://en.wikipedia.org/wiki/Riftia. Accessed December 25, 2026"
+     "label": "Riftia. Wikipedia. https://en.wikipedia.org/wiki/Riftia. Accessed December 26, 2026"
     }
    ]
   },
@@ -2307,7 +2307,7 @@
      "marker": 1,
      "href": "https://en.wikipedia.org/wiki/Riftia",
      "domain": "en.wikipedia.org",
-     "label": "Riftia. Wikipedia. https://en.wikipedia.org/wiki/Riftia. Accessed December 25, 2026"
+     "label": "Riftia. Wikipedia. https://en.wikipedia.org/wiki/Riftia. Accessed December 26, 2026"
     }
    ]
   },
@@ -2323,7 +2323,7 @@
      "marker": 1,
      "href": "https://en.wikipedia.org/wiki/Riftia",
      "domain": "en.wikipedia.org",
-     "label": "Riftia. Wikipedia. https://en.wikipedia.org/wiki/Riftia. Accessed December 25, 2026"
+     "label": "Riftia. Wikipedia. https://en.wikipedia.org/wiki/Riftia. Accessed December 26, 2026"
     }
    ]
   },
@@ -2339,7 +2339,7 @@
      "marker": 3,
      "href": "https://en.wikipedia.org/wiki/Marine_microbial_symbiosis",
      "domain": "en.wikipedia.org",
-     "label": "Marine microbial symbiosis. Wikipedia. https://en.wikipedia.org/wiki/Marine_microbial_symbiosis. Accessed December 25, 2026"
+     "label": "Marine microbial symbiosis. Wikipedia. https://en.wikipedia.org/wiki/Marine_microbial_symbiosis. Accessed December 26, 2026"
     }
    ]
   },
@@ -2355,7 +2355,7 @@
      "marker": 3,
      "href": "https://en.wikipedia.org/wiki/Marine_microbial_symbiosis",
      "domain": "en.wikipedia.org",
-     "label": "Marine microbial symbiosis. Wikipedia. https://en.wikipedia.org/wiki/Marine_microbial_symbiosis. Accessed December 25, 2026"
+     "label": "Marine microbial symbiosis. Wikipedia. https://en.wikipedia.org/wiki/Marine_microbial_symbiosis. Accessed December 26, 2026"
     }
    ]
   },
@@ -2371,7 +2371,7 @@
      "marker": 3,
      "href": "https://en.wikipedia.org/wiki/Marine_microbial_symbiosis",
      "domain": "en.wikipedia.org",
-     "label": "Marine microbial symbiosis. Wikipedia. https://en.wikipedia.org/wiki/Marine_microbial_symbiosis. Accessed December 25, 2026"
+     "label": "Marine microbial symbiosis. Wikipedia. https://en.wikipedia.org/wiki/Marine_microbial_symbiosis. Accessed December 26, 2026"
     }
    ]
   },
@@ -2387,7 +2387,7 @@
      "marker": 3,
      "href": "https://en.wikipedia.org/wiki/Marine_microbial_symbiosis",
      "domain": "en.wikipedia.org",
-     "label": "Marine microbial symbiosis. Wikipedia. https://en.wikipedia.org/wiki/Marine_microbial_symbiosis. Accessed December 25, 2026"
+     "label": "Marine microbial symbiosis. Wikipedia. https://en.wikipedia.org/wiki/Marine_microbial_symbiosis. Accessed December 26, 2026"
     }
    ]
   },
@@ -2403,7 +2403,7 @@
      "marker": 3,
      "href": "https://en.wikipedia.org/wiki/Marine_microbial_symbiosis",
      "domain": "en.wikipedia.org",
-     "label": "Marine microbial symbiosis. Wikipedia. https://en.wikipedia.org/wiki/Marine_microbial_symbiosis. Accessed December 25, 2026"
+     "label": "Marine microbial symbiosis. Wikipedia. https://en.wikipedia.org/wiki/Marine_microbial_symbiosis. Accessed December 26, 2026"
     }
    ]
   },
@@ -2419,7 +2419,7 @@
      "marker": 3,
      "href": "https://en.wikipedia.org/wiki/Marine_microbial_symbiosis",
      "domain": "en.wikipedia.org",
-     "label": "Marine microbial symbiosis. Wikipedia. https://en.wikipedia.org/wiki/Marine_microbial_symbiosis. Accessed December 25, 2026"
+     "label": "Marine microbial symbiosis. Wikipedia. https://en.wikipedia.org/wiki/Marine_microbial_symbiosis. Accessed December 26, 2026"
     }
    ]
   },
@@ -2435,7 +2435,7 @@
      "marker": 3,
      "href": "https://en.wikipedia.org/wiki/Marine_microbial_symbiosis",
      "domain": "en.wikipedia.org",
-     "label": "Marine microbial symbiosis. Wikipedia. https://en.wikipedia.org/wiki/Marine_microbial_symbiosis. Accessed December 25, 2026"
+     "label": "Marine microbial symbiosis. Wikipedia. https://en.wikipedia.org/wiki/Marine_microbial_symbiosis. Accessed December 26, 2026"
     }
    ]
   },
@@ -2451,7 +2451,7 @@
      "marker": 3,
      "href": "https://en.wikipedia.org/wiki/Marine_microbial_symbiosis",
      "domain": "en.wikipedia.org",
-     "label": "Marine microbial symbiosis. Wikipedia. https://en.wikipedia.org/wiki/Marine_microbial_symbiosis. Accessed December 25, 2026"
+     "label": "Marine microbial symbiosis. Wikipedia. https://en.wikipedia.org/wiki/Marine_microbial_symbiosis. Accessed December 26, 2026"
     }
    ]
   },
@@ -2467,7 +2467,7 @@
      "marker": 3,
      "href": "https://en.wikipedia.org/wiki/Marine_microbial_symbiosis",
      "domain": "en.wikipedia.org",
-     "label": "Marine microbial symbiosis. Wikipedia. https://en.wikipedia.org/wiki/Marine_microbial_symbiosis. Accessed December 25, 2026"
+     "label": "Marine microbial symbiosis. Wikipedia. https://en.wikipedia.org/wiki/Marine_microbial_symbiosis. Accessed December 26, 2026"
     }
    ]
   },
@@ -2483,7 +2483,7 @@
      "marker": 6,
      "href": "https://en.wikipedia.org/wiki/Marine_protists",
      "domain": "en.wikipedia.org",
-     "label": "Marine protists. Wikipedia. https://en.wikipedia.org/wiki/Marine_protists. Accessed December 25, 2026"
+     "label": "Marine protists. Wikipedia. https://en.wikipedia.org/wiki/Marine_protists. Accessed December 26, 2026"
     }
    ]
   },
@@ -2500,13 +2500,13 @@
      "marker": 3,
      "href": "https://en.wikipedia.org/wiki/Marine_microbial_symbiosis",
      "domain": "en.wikipedia.org",
-     "label": "Marine microbial symbiosis. Wikipedia. https://en.wikipedia.org/wiki/Marine_microbial_symbiosis. Accessed December 25, 2026"
+     "label": "Marine microbial symbiosis. Wikipedia. https://en.wikipedia.org/wiki/Marine_microbial_symbiosis. Accessed December 26, 2026"
     },
     {
      "marker": 6,
      "href": "https://en.wikipedia.org/wiki/Marine_protists",
      "domain": "en.wikipedia.org",
-     "label": "Marine protists. Wikipedia. https://en.wikipedia.org/wiki/Marine_protists. Accessed December 25, 2026"
+     "label": "Marine protists. Wikipedia. https://en.wikipedia.org/wiki/Marine_protists. Accessed December 26, 2026"
     }
    ]
   },
@@ -2522,7 +2522,7 @@
      "marker": 4,
      "href": "https://en.wikipedia.org/wiki/Cold_seep",
      "domain": "en.wikipedia.org",
-     "label": "Cold seep. Wikipedia. https://en.wikipedia.org/wiki/Cold_seep. Accessed December 25, 2026"
+     "label": "Cold seep. Wikipedia. https://en.wikipedia.org/wiki/Cold_seep. Accessed December 26, 2026"
     }
    ]
   },
@@ -2538,7 +2538,7 @@
      "marker": 4,
      "href": "https://en.wikipedia.org/wiki/Cold_seep",
      "domain": "en.wikipedia.org",
-     "label": "Cold seep. Wikipedia. https://en.wikipedia.org/wiki/Cold_seep. Accessed December 25, 2026"
+     "label": "Cold seep. Wikipedia. https://en.wikipedia.org/wiki/Cold_seep. Accessed December 26, 2026"
     }
    ]
   },
@@ -2554,7 +2554,7 @@
      "marker": 4,
      "href": "https://en.wikipedia.org/wiki/Cold_seep",
      "domain": "en.wikipedia.org",
-     "label": "Cold seep. Wikipedia. https://en.wikipedia.org/wiki/Cold_seep. Accessed December 25, 2026"
+     "label": "Cold seep. Wikipedia. https://en.wikipedia.org/wiki/Cold_seep. Accessed December 26, 2026"
     }
    ]
   },
@@ -2572,19 +2572,19 @@
      "marker": 1,
      "href": "https://en.wikipedia.org/wiki/Riftia",
      "domain": "en.wikipedia.org",
-     "label": "Riftia. Wikipedia. https://en.wikipedia.org/wiki/Riftia. Accessed December 25, 2026"
+     "label": "Riftia. Wikipedia. https://en.wikipedia.org/wiki/Riftia. Accessed December 26, 2026"
     },
     {
      "marker": 2,
      "href": "https://en.wikipedia.org/wiki/Marine_microorganisms",
      "domain": "en.wikipedia.org",
-     "label": "Marine microorganisms. Wikipedia. https://en.wikipedia.org/wiki/Marine_microorganisms. Accessed December 25, 2026"
+     "label": "Marine microorganisms. Wikipedia. https://en.wikipedia.org/wiki/Marine_microorganisms. Accessed December 26, 2026"
     },
     {
      "marker": 4,
      "href": "https://en.wikipedia.org/wiki/Cold_seep",
      "domain": "en.wikipedia.org",
-     "label": "Cold seep. Wikipedia. https://en.wikipedia.org/wiki/Cold_seep. Accessed December 25, 2026"
+     "label": "Cold seep. Wikipedia. https://en.wikipedia.org/wiki/Cold_seep. Accessed December 26, 2026"
     }
    ]
   },
@@ -2602,19 +2602,19 @@
      "marker": 2,
      "href": "https://en.wikipedia.org/wiki/Marine_microorganisms",
      "domain": "en.wikipedia.org",
-     "label": "Marine microorganisms. Wikipedia. https://en.wikipedia.org/wiki/Marine_microorganisms. Accessed December 25, 2026"
+     "label": "Marine microorganisms. Wikipedia. https://en.wikipedia.org/wiki/Marine_microorganisms. Accessed December 26, 2026"
     },
     {
      "marker": 3,
      "href": "https://en.wikipedia.org/wiki/Marine_microbial_symbiosis",
      "domain": "en.wikipedia.org",
-     "label": "Marine microbial symbiosis. Wikipedia. https://en.wikipedia.org/wiki/Marine_microbial_symbiosis. Accessed December 25, 2026"
+     "label": "Marine microbial symbiosis. Wikipedia. https://en.wikipedia.org/wiki/Marine_microbial_symbiosis. Accessed December 26, 2026"
     },
     {
      "marker": 7,
      "href": "https://en.wikipedia.org/wiki/Marine_biogeochemical_cycles",
      "domain": "en.wikipedia.org",
-     "label": "Marine biogeochemical cycles. Wikipedia. https://en.wikipedia.org/wiki/Marine_biogeochemical_cycles. Accessed December 25, 2026"
+     "label": "Marine biogeochemical cycles. Wikipedia. https://en.wikipedia.org/wiki/Marine_biogeochemical_cycles. Accessed December 26, 2026"
     }
    ]
   },
@@ -2631,13 +2631,13 @@
      "marker": 1,
      "href": "https://en.wikipedia.org/wiki/Riftia",
      "domain": "en.wikipedia.org",
-     "label": "Riftia. Wikipedia. https://en.wikipedia.org/wiki/Riftia. Accessed December 25, 2026"
+     "label": "Riftia. Wikipedia. https://en.wikipedia.org/wiki/Riftia. Accessed December 26, 2026"
     },
     {
      "marker": 3,
      "href": "https://en.wikipedia.org/wiki/Marine_microbial_symbiosis",
      "domain": "en.wikipedia.org",
-     "label": "Marine microbial symbiosis. Wikipedia. https://en.wikipedia.org/wiki/Marine_microbial_symbiosis. Accessed December 25, 2026"
+     "label": "Marine microbial symbiosis. Wikipedia. https://en.wikipedia.org/wiki/Marine_microbial_symbiosis. Accessed December 26, 2026"
     }
    ]
   },
@@ -2654,13 +2654,13 @@
      "marker": 1,
      "href": "https://en.wikipedia.org/wiki/Riftia",
      "domain": "en.wikipedia.org",
-     "label": "Riftia. Wikipedia. https://en.wikipedia.org/wiki/Riftia. Accessed December 25, 2026"
+     "label": "Riftia. Wikipedia. https://en.wikipedia.org/wiki/Riftia. Accessed December 26, 2026"
     },
     {
      "marker": 3,
      "href": "https://en.wikipedia.org/wiki/Marine_microbial_symbiosis",
      "domain": "en.wikipedia.org",
-     "label": "Marine microbial symbiosis. Wikipedia. https://en.wikipedia.org/wiki/Marine_microbial_symbiosis. Accessed December 25, 2026"
+     "label": "Marine microbial symbiosis. Wikipedia. https://en.wikipedia.org/wiki/Marine_microbial_symbiosis. Accessed December 26, 2026"
     }
    ]
   },
@@ -2676,7 +2676,7 @@
      "marker": 3,
      "href": "https://en.wikipedia.org/wiki/Marine_microbial_symbiosis",
      "domain": "en.wikipedia.org",
-     "label": "Marine microbial symbiosis. Wikipedia. https://en.wikipedia.org/wiki/Marine_microbial_symbiosis. Accessed December 25, 2026"
+     "label": "Marine microbial symbiosis. Wikipedia. https://en.wikipedia.org/wiki/Marine_microbial_symbiosis. Accessed December 26, 2026"
     }
    ]
   },
@@ -2692,7 +2692,7 @@
      "marker": 1,
      "href": "https://en.wikipedia.org/wiki/Riftia",
      "domain": "en.wikipedia.org",
-     "label": "Riftia. Wikipedia. https://en.wikipedia.org/wiki/Riftia. Accessed December 25, 2026"
+     "label": "Riftia. Wikipedia. https://en.wikipedia.org/wiki/Riftia. Accessed December 26, 2026"
     }
    ]
   },
@@ -2708,7 +2708,7 @@
      "marker": 3,
      "href": "https://en.wikipedia.org/wiki/Marine_microbial_symbiosis",
      "domain": "en.wikipedia.org",
-     "label": "Marine microbial symbiosis. Wikipedia. https://en.wikipedia.org/wiki/Marine_microbial_symbiosis. Accessed December 25, 2026"
+     "label": "Marine microbial symbiosis. Wikipedia. https://en.wikipedia.org/wiki/Marine_microbial_symbiosis. Accessed December 26, 2026"
     }
    ]
   },
@@ -2725,13 +2725,13 @@
      "marker": 5,
      "href": "https://en.wikipedia.org/wiki/Marine_microbiome",
      "domain": "en.wikipedia.org",
-     "label": "Marine microbiome. Wikipedia. https://en.wikipedia.org/wiki/Marine_microbiome. Accessed December 25, 2026"
+     "label": "Marine microbiome. Wikipedia. https://en.wikipedia.org/wiki/Marine_microbiome. Accessed December 26, 2026"
     },
     {
      "marker": 6,
      "href": "https://en.wikipedia.org/wiki/Marine_protists",
      "domain": "en.wikipedia.org",
-     "label": "Marine protists. Wikipedia. https://en.wikipedia.org/wiki/Marine_protists. Accessed December 25, 2026"
+     "label": "Marine protists. Wikipedia. https://en.wikipedia.org/wiki/Marine_protists. Accessed December 26, 2026"
     }
    ]
   },
@@ -2747,7 +2747,7 @@
      "marker": 4,
      "href": "https://en.wikipedia.org/wiki/Cold_seep",
      "domain": "en.wikipedia.org",
-     "label": "Cold seep. Wikipedia. https://en.wikipedia.org/wiki/Cold_seep. Accessed December 25, 2026"
+     "label": "Cold seep. Wikipedia. https://en.wikipedia.org/wiki/Cold_seep. Accessed December 26, 2026"
     }
    ]
   },
@@ -2764,13 +2764,13 @@
      "marker": 1,
      "href": "https://en.wikipedia.org/wiki/Riftia",
      "domain": "en.wikipedia.org",
-     "label": "Riftia. Wikipedia. https://en.wikipedia.org/wiki/Riftia. Accessed December 25, 2026"
+     "label": "Riftia. Wikipedia. https://en.wikipedia.org/wiki/Riftia. Accessed December 26, 2026"
     },
     {
      "marker": 3,
      "href": "https://en.wikipedia.org/wiki/Marine_microbial_symbiosis",
      "domain": "en.wikipedia.org",
-     "label": "Marine microbial symbiosis. Wikipedia. https://en.wikipedia.org/wiki/Marine_microbial_symbiosis. Accessed December 25, 2026"
+     "label": "Marine microbial symbiosis. Wikipedia. https://en.wikipedia.org/wiki/Marine_microbial_symbiosis. Accessed December 26, 2026"
     }
    ]
   },
@@ -2789,25 +2789,25 @@
      "marker": 2,
      "href": "https://en.wikipedia.org/wiki/Marine_microorganisms",
      "domain": "en.wikipedia.org",
-     "label": "Marine microorganisms. Wikipedia. https://en.wikipedia.org/wiki/Marine_microorganisms. Accessed December 25, 2026"
+     "label": "Marine microorganisms. Wikipedia. https://en.wikipedia.org/wiki/Marine_microorganisms. Accessed December 26, 2026"
     },
     {
      "marker": 4,
      "href": "https://en.wikipedia.org/wiki/Cold_seep",
      "domain": "en.wikipedia.org",
-     "label": "Cold seep. Wikipedia. https://en.wikipedia.org/wiki/Cold_seep. Accessed December 25, 2026"
+     "label": "Cold seep. Wikipedia. https://en.wikipedia.org/wiki/Cold_seep. Accessed December 26, 2026"
     },
     {
      "marker": 5,
      "href": "https://en.wikipedia.org/wiki/Marine_microbiome",
      "domain": "en.wikipedia.org",
-     "label": "Marine microbiome. Wikipedia. https://en.wikipedia.org/wiki/Marine_microbiome. Accessed December 25, 2026"
+     "label": "Marine microbiome. Wikipedia. https://en.wikipedia.org/wiki/Marine_microbiome. Accessed December 26, 2026"
     },
     {
      "marker": 6,
      "href": "https://en.wikipedia.org/wiki/Marine_protists",
      "domain": "en.wikipedia.org",
-     "label": "Marine protists. Wikipedia. https://en.wikipedia.org/wiki/Marine_protists. Accessed December 25, 2026"
+     "label": "Marine protists. Wikipedia. https://en.wikipedia.org/wiki/Marine_protists. Accessed December 26, 2026"
     }
    ]
   },
@@ -2823,7 +2823,7 @@
      "marker": 1,
      "href": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
      "domain": "en.wikipedia.org",
-     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 25, 2026"
+     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 26, 2026"
     }
    ]
   },
@@ -2839,7 +2839,7 @@
      "marker": 1,
      "href": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
      "domain": "en.wikipedia.org",
-     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 25, 2026"
+     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 26, 2026"
     }
    ]
   },
@@ -2856,13 +2856,13 @@
      "marker": 6,
      "href": "https://en.wikipedia.org/wiki/Hydrogen_sulfide_chemosynthesis",
      "domain": "en.wikipedia.org",
-     "label": "Hydrogen sulfide chemosynthesis. Wikipedia. https://en.wikipedia.org/wiki/Hydrogen_sulfide_chemosynthesis. Accessed December 25, 2026"
+     "label": "Hydrogen sulfide chemosynthesis. Wikipedia. https://en.wikipedia.org/wiki/Hydrogen_sulfide_chemosynthesis. Accessed December 26, 2026"
     },
     {
      "marker": 7,
      "href": "https://en.wikipedia.org/wiki/Hydrothermal_vent_microbial_communities",
      "domain": "en.wikipedia.org",
-     "label": "Hydrothermal vent microbial communities. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent_microbial_communities. Accessed December 25, 2026"
+     "label": "Hydrothermal vent microbial communities. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent_microbial_communities. Accessed December 26, 2026"
     }
    ]
   },
@@ -2878,7 +2878,7 @@
      "marker": 1,
      "href": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
      "domain": "en.wikipedia.org",
-     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 25, 2026"
+     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 26, 2026"
     }
    ]
   },
@@ -2894,7 +2894,7 @@
      "marker": 1,
      "href": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
      "domain": "en.wikipedia.org",
-     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 25, 2026"
+     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 26, 2026"
     }
    ]
   },
@@ -2910,7 +2910,7 @@
      "marker": 1,
      "href": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
      "domain": "en.wikipedia.org",
-     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 25, 2026"
+     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 26, 2026"
     }
    ]
   },
@@ -2926,7 +2926,7 @@
      "marker": 1,
      "href": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
      "domain": "en.wikipedia.org",
-     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 25, 2026"
+     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 26, 2026"
     }
    ]
   },
@@ -2942,7 +2942,7 @@
      "marker": 1,
      "href": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
      "domain": "en.wikipedia.org",
-     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 25, 2026"
+     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 26, 2026"
     }
    ]
   },
@@ -2958,7 +2958,7 @@
      "marker": 1,
      "href": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
      "domain": "en.wikipedia.org",
-     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 25, 2026"
+     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 26, 2026"
     }
    ]
   },
@@ -2974,7 +2974,7 @@
      "marker": 1,
      "href": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
      "domain": "en.wikipedia.org",
-     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 25, 2026"
+     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 26, 2026"
     }
    ]
   },
@@ -2990,7 +2990,7 @@
      "marker": 1,
      "href": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
      "domain": "en.wikipedia.org",
-     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 25, 2026"
+     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 26, 2026"
     }
    ]
   },
@@ -3007,13 +3007,13 @@
      "marker": 1,
      "href": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
      "domain": "en.wikipedia.org",
-     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 25, 2026"
+     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 26, 2026"
     },
     {
      "marker": 3,
      "href": "https://en.wikipedia.org/wiki/Seabed",
      "domain": "en.wikipedia.org",
-     "label": "Seabed. Wikipedia. https://en.wikipedia.org/wiki/Seabed. Accessed December 25, 2026"
+     "label": "Seabed. Wikipedia. https://en.wikipedia.org/wiki/Seabed. Accessed December 26, 2026"
     }
    ]
   },
@@ -3030,13 +3030,13 @@
      "marker": 1,
      "href": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
      "domain": "en.wikipedia.org",
-     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 25, 2026"
+     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 26, 2026"
     },
     {
      "marker": 2,
      "href": "https://openalex.org/W2006048429",
      "domain": "openalex.org",
-     "label": "Geomicrobiology of Deep-Sea Hydrothermal Vents. OpenAlex. https://openalex.org/W2006048429. Accessed December 25, 2026"
+     "label": "Geomicrobiology of Deep-Sea Hydrothermal Vents. OpenAlex. https://openalex.org/W2006048429. Accessed December 26, 2026"
     }
    ]
   },
@@ -3052,7 +3052,7 @@
      "marker": 4,
      "href": "https://en.wikipedia.org/wiki/Deep_biosphere",
      "domain": "en.wikipedia.org",
-     "label": "Deep biosphere. Wikipedia. https://en.wikipedia.org/wiki/Deep_biosphere. Accessed December 25, 2026"
+     "label": "Deep biosphere. Wikipedia. https://en.wikipedia.org/wiki/Deep_biosphere. Accessed December 26, 2026"
     }
    ]
   },
@@ -3068,7 +3068,7 @@
      "marker": 1,
      "href": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
      "domain": "en.wikipedia.org",
-     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 25, 2026"
+     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 26, 2026"
     }
    ]
   },
@@ -3084,7 +3084,7 @@
      "marker": 1,
      "href": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
      "domain": "en.wikipedia.org",
-     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 25, 2026"
+     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 26, 2026"
     }
    ]
   },
@@ -3100,7 +3100,7 @@
      "marker": 1,
      "href": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
      "domain": "en.wikipedia.org",
-     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 25, 2026"
+     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 26, 2026"
     }
    ]
   },
@@ -3116,7 +3116,7 @@
      "marker": 1,
      "href": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
      "domain": "en.wikipedia.org",
-     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 25, 2026"
+     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 26, 2026"
     }
    ]
   },
@@ -3132,7 +3132,7 @@
      "marker": 1,
      "href": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
      "domain": "en.wikipedia.org",
-     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 25, 2026"
+     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 26, 2026"
     }
    ]
   },
@@ -3148,7 +3148,7 @@
      "marker": 1,
      "href": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
      "domain": "en.wikipedia.org",
-     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 25, 2026"
+     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 26, 2026"
     }
    ]
   },
@@ -3164,7 +3164,7 @@
      "marker": 1,
      "href": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
      "domain": "en.wikipedia.org",
-     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 25, 2026"
+     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 26, 2026"
     }
    ]
   },
@@ -3180,7 +3180,7 @@
      "marker": 1,
      "href": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
      "domain": "en.wikipedia.org",
-     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 25, 2026"
+     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 26, 2026"
     }
    ]
   },
@@ -3196,7 +3196,7 @@
      "marker": 1,
      "href": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
      "domain": "en.wikipedia.org",
-     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 25, 2026"
+     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 26, 2026"
     }
    ]
   },
@@ -3212,7 +3212,7 @@
      "marker": 1,
      "href": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
      "domain": "en.wikipedia.org",
-     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 25, 2026"
+     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 26, 2026"
     }
    ]
   },
@@ -3228,7 +3228,7 @@
      "marker": 1,
      "href": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
      "domain": "en.wikipedia.org",
-     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 25, 2026"
+     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 26, 2026"
     }
    ]
   },
@@ -3245,13 +3245,13 @@
      "marker": 2,
      "href": "https://openalex.org/W2006048429",
      "domain": "openalex.org",
-     "label": "Geomicrobiology of Deep-Sea Hydrothermal Vents. OpenAlex. https://openalex.org/W2006048429. Accessed December 25, 2026"
+     "label": "Geomicrobiology of Deep-Sea Hydrothermal Vents. OpenAlex. https://openalex.org/W2006048429. Accessed December 26, 2026"
     },
     {
      "marker": 7,
      "href": "https://en.wikipedia.org/wiki/Hydrothermal_vent_microbial_communities",
      "domain": "en.wikipedia.org",
-     "label": "Hydrothermal vent microbial communities. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent_microbial_communities. Accessed December 25, 2026"
+     "label": "Hydrothermal vent microbial communities. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent_microbial_communities. Accessed December 26, 2026"
     }
    ]
   },
@@ -3268,13 +3268,13 @@
      "marker": 1,
      "href": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
      "domain": "en.wikipedia.org",
-     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 25, 2026"
+     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 26, 2026"
     },
     {
      "marker": 2,
      "href": "https://openalex.org/W2006048429",
      "domain": "openalex.org",
-     "label": "Geomicrobiology of Deep-Sea Hydrothermal Vents. OpenAlex. https://openalex.org/W2006048429. Accessed December 25, 2026"
+     "label": "Geomicrobiology of Deep-Sea Hydrothermal Vents. OpenAlex. https://openalex.org/W2006048429. Accessed December 26, 2026"
     }
    ]
   },
@@ -3291,13 +3291,13 @@
      "marker": 1,
      "href": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
      "domain": "en.wikipedia.org",
-     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 25, 2026"
+     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 26, 2026"
     },
     {
      "marker": 2,
      "href": "https://openalex.org/W2006048429",
      "domain": "openalex.org",
-     "label": "Geomicrobiology of Deep-Sea Hydrothermal Vents. OpenAlex. https://openalex.org/W2006048429. Accessed December 25, 2026"
+     "label": "Geomicrobiology of Deep-Sea Hydrothermal Vents. OpenAlex. https://openalex.org/W2006048429. Accessed December 26, 2026"
     }
    ]
   },
@@ -3315,19 +3315,19 @@
      "marker": 1,
      "href": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
      "domain": "en.wikipedia.org",
-     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 25, 2026"
+     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 26, 2026"
     },
     {
      "marker": 2,
      "href": "https://openalex.org/W2006048429",
      "domain": "openalex.org",
-     "label": "Geomicrobiology of Deep-Sea Hydrothermal Vents. OpenAlex. https://openalex.org/W2006048429. Accessed December 25, 2026"
+     "label": "Geomicrobiology of Deep-Sea Hydrothermal Vents. OpenAlex. https://openalex.org/W2006048429. Accessed December 26, 2026"
     },
     {
      "marker": 7,
      "href": "https://en.wikipedia.org/wiki/Hydrothermal_vent_microbial_communities",
      "domain": "en.wikipedia.org",
-     "label": "Hydrothermal vent microbial communities. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent_microbial_communities. Accessed December 25, 2026"
+     "label": "Hydrothermal vent microbial communities. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent_microbial_communities. Accessed December 26, 2026"
     }
    ]
   },
@@ -3343,7 +3343,7 @@
      "marker": 2,
      "href": "https://openalex.org/W2006048429",
      "domain": "openalex.org",
-     "label": "Geomicrobiology of Deep-Sea Hydrothermal Vents. OpenAlex. https://openalex.org/W2006048429. Accessed December 25, 2026"
+     "label": "Geomicrobiology of Deep-Sea Hydrothermal Vents. OpenAlex. https://openalex.org/W2006048429. Accessed December 26, 2026"
     }
    ]
   },
@@ -3359,7 +3359,7 @@
      "marker": 1,
      "href": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
      "domain": "en.wikipedia.org",
-     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 25, 2026"
+     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 26, 2026"
     }
    ]
   },
@@ -3375,7 +3375,7 @@
      "marker": 4,
      "href": "https://en.wikipedia.org/wiki/Deep_biosphere",
      "domain": "en.wikipedia.org",
-     "label": "Deep biosphere. Wikipedia. https://en.wikipedia.org/wiki/Deep_biosphere. Accessed December 25, 2026"
+     "label": "Deep biosphere. Wikipedia. https://en.wikipedia.org/wiki/Deep_biosphere. Accessed December 26, 2026"
     }
    ]
   },
@@ -3391,7 +3391,7 @@
      "marker": 5,
      "href": "https://en.wikipedia.org/wiki/Endeavour_Hydrothermal_Vents",
      "domain": "en.wikipedia.org",
-     "label": "Endeavour Hydrothermal Vents. Wikipedia. https://en.wikipedia.org/wiki/Endeavour_Hydrothermal_Vents. Accessed December 25, 2026"
+     "label": "Endeavour Hydrothermal Vents. Wikipedia. https://en.wikipedia.org/wiki/Endeavour_Hydrothermal_Vents. Accessed December 26, 2026"
     }
    ]
   },
@@ -3407,7 +3407,7 @@
      "marker": 1,
      "href": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
      "domain": "en.wikipedia.org",
-     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 25, 2026"
+     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 26, 2026"
     }
    ]
   },
@@ -3423,7 +3423,7 @@
      "marker": 1,
      "href": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
      "domain": "en.wikipedia.org",
-     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 25, 2026"
+     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 26, 2026"
     }
    ]
   },
@@ -3439,7 +3439,7 @@
      "marker": 1,
      "href": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
      "domain": "en.wikipedia.org",
-     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 25, 2026"
+     "label": "Hydrothermal vent. Wikipedia. https://en.wikipedia.org/wiki/Hydrothermal_vent. Accessed December 26, 2026"
     }
    ]
   },
@@ -3456,13 +3456,13 @@
      "marker": 2,
      "href": "https://en.wikipedia.org/wiki/International_Seabed_Authority",
      "domain": "en.wikipedia.org",
-     "label": "International Seabed Authority. Wikipedia. https://en.wikipedia.org/wiki/International_Seabed_Authority. Accessed December 25, 2026"
+     "label": "International Seabed Authority. Wikipedia. https://en.wikipedia.org/wiki/International_Seabed_Authority. Accessed December 26, 2026"
     },
     {
      "marker": 8,
      "href": "https://doi.org/10.66709/news-324837",
      "domain": "doi.org",
-     "label": "UN regulator delays deep-sea mining rules, but extends criticized exploration contract. https://doi.org/10.66709/news-324837. Accessed December 25, 2026"
+     "label": "UN regulator delays deep-sea mining rules, but extends criticized exploration contract. https://doi.org/10.66709/news-324837. Accessed December 26, 2026"
     }
    ]
   },
@@ -3480,19 +3480,19 @@
      "marker": 1,
      "href": "https://en.wikipedia.org/wiki/Deep_sea_mining",
      "domain": "en.wikipedia.org",
-     "label": "Deep sea mining. Wikipedia. https://en.wikipedia.org/wiki/Deep_sea_mining. Accessed December 25, 2026"
+     "label": "Deep sea mining. Wikipedia. https://en.wikipedia.org/wiki/Deep_sea_mining. Accessed December 26, 2026"
     },
     {
      "marker": 3,
      "href": "https://en.wikipedia.org/wiki/Seabed_mining",
      "domain": "en.wikipedia.org",
-     "label": "Seabed mining. Wikipedia. https://en.wikipedia.org/wiki/Seabed_mining. Accessed December 25, 2026"
+     "label": "Seabed mining. Wikipedia. https://en.wikipedia.org/wiki/Seabed_mining. Accessed December 26, 2026"
     },
     {
      "marker": 9,
      "href": "https://doi.org/10.67599/anr-21-bire-0003",
      "domain": "doi.org",
-     "label": "DEEP REST: Conservation & restoration of deep-sea ecosystems in the context of deep-sea mining. ANR. https://doi.org/10.67599/anr-21-bire-0003. Accessed December 25, 2026"
+     "label": "DEEP REST: Conservation & restoration of deep-sea ecosystems in the context of deep-sea mining. ANR. https://doi.org/10.67599/anr-21-bire-0003. Accessed December 26, 2026"
     }
    ]
   },
@@ -3509,13 +3509,13 @@
      "marker": 1,
      "href": "https://en.wikipedia.org/wiki/Deep_sea_mining",
      "domain": "en.wikipedia.org",
-     "label": "Deep sea mining. Wikipedia. https://en.wikipedia.org/wiki/Deep_sea_mining. Accessed December 25, 2026"
+     "label": "Deep sea mining. Wikipedia. https://en.wikipedia.org/wiki/Deep_sea_mining. Accessed December 26, 2026"
     },
     {
      "marker": 3,
      "href": "https://en.wikipedia.org/wiki/Seabed_mining",
      "domain": "en.wikipedia.org",
-     "label": "Seabed mining. Wikipedia. https://en.wikipedia.org/wiki/Seabed_mining. Accessed December 25, 2026"
+     "label": "Seabed mining. Wikipedia. https://en.wikipedia.org/wiki/Seabed_mining. Accessed December 26, 2026"
     }
    ]
   },
@@ -3532,13 +3532,13 @@
      "marker": 1,
      "href": "https://en.wikipedia.org/wiki/Deep_sea_mining",
      "domain": "en.wikipedia.org",
-     "label": "Deep sea mining. Wikipedia. https://en.wikipedia.org/wiki/Deep_sea_mining. Accessed December 25, 2026"
+     "label": "Deep sea mining. Wikipedia. https://en.wikipedia.org/wiki/Deep_sea_mining. Accessed December 26, 2026"
     },
     {
      "marker": 5,
      "href": "https://en.wikipedia.org/wiki/Manganese_nodule",
      "domain": "en.wikipedia.org",
-     "label": "Manganese nodule. Wikipedia. https://en.wikipedia.org/wiki/Manganese_nodule. Accessed December 25, 2026"
+     "label": "Manganese nodule. Wikipedia. https://en.wikipedia.org/wiki/Manganese_nodule. Accessed December 26, 2026"
     }
    ]
   },
@@ -3555,13 +3555,13 @@
      "marker": 1,
      "href": "https://en.wikipedia.org/wiki/Deep_sea_mining",
      "domain": "en.wikipedia.org",
-     "label": "Deep sea mining. Wikipedia. https://en.wikipedia.org/wiki/Deep_sea_mining. Accessed December 25, 2026"
+     "label": "Deep sea mining. Wikipedia. https://en.wikipedia.org/wiki/Deep_sea_mining. Accessed December 26, 2026"
     },
     {
      "marker": 3,
      "href": "https://en.wikipedia.org/wiki/Seabed_mining",
      "domain": "en.wikipedia.org",
-     "label": "Seabed mining. Wikipedia. https://en.wikipedia.org/wiki/Seabed_mining. Accessed December 25, 2026"
+     "label": "Seabed mining. Wikipedia. https://en.wikipedia.org/wiki/Seabed_mining. Accessed December 26, 2026"
     }
    ]
   },
@@ -3578,13 +3578,13 @@
      "marker": 1,
      "href": "https://en.wikipedia.org/wiki/Deep_sea_mining",
      "domain": "en.wikipedia.org",
-     "label": "Deep sea mining. Wikipedia. https://en.wikipedia.org/wiki/Deep_sea_mining. Accessed December 25, 2026"
+     "label": "Deep sea mining. Wikipedia. https://en.wikipedia.org/wiki/Deep_sea_mining. Accessed December 26, 2026"
     },
     {
      "marker": 3,
      "href": "https://en.wikipedia.org/wiki/Seabed_mining",
      "domain": "en.wikipedia.org",
-     "label": "Seabed mining. Wikipedia. https://en.wikipedia.org/wiki/Seabed_mining. Accessed December 25, 2026"
+     "label": "Seabed mining. Wikipedia. https://en.wikipedia.org/wiki/Seabed_mining. Accessed December 26, 2026"
     }
    ]
   },
@@ -3600,7 +3600,7 @@
      "marker": 11,
      "href": "https://doi.org/10.1016/j.aquatox.2017.10.004",
      "domain": "doi.org",
-     "label": "Physiological impacts of acute Cu exposure on deep-sea vent mussel Bathymodiolus azoricus under a deep-sea mining activity scenario. https://doi.org/10.1016/j.aquatox.2017.10.004. Accessed December 25, 2026"
+     "label": "Physiological impacts of acute Cu exposure on deep-sea vent mussel Bathymodiolus azoricus under a deep-sea mining activity scenario. https://doi.org/10.1016/j.aquatox.2017.10.004. Accessed December 26, 2026"
     }
    ]
   },
@@ -3617,13 +3617,13 @@
      "marker": 1,
      "href": "https://en.wikipedia.org/wiki/Deep_sea_mining",
      "domain": "en.wikipedia.org",
-     "label": "Deep sea mining. Wikipedia. https://en.wikipedia.org/wiki/Deep_sea_mining. Accessed December 25, 2026"
+     "label": "Deep sea mining. Wikipedia. https://en.wikipedia.org/wiki/Deep_sea_mining. Accessed December 26, 2026"
     },
     {
      "marker": 3,
      "href": "https://en.wikipedia.org/wiki/Seabed_mining",
      "domain": "en.wikipedia.org",
-     "label": "Seabed mining. Wikipedia. https://en.wikipedia.org/wiki/Seabed_mining. Accessed December 25, 2026"
+     "label": "Seabed mining. Wikipedia. https://en.wikipedia.org/wiki/Seabed_mining. Accessed December 26, 2026"
     }
    ]
   },
@@ -3639,7 +3639,7 @@
      "marker": 9,
      "href": "https://doi.org/10.67599/anr-21-bire-0003",
      "domain": "doi.org",
-     "label": "DEEP REST: Conservation & restoration of deep-sea ecosystems in the context of deep-sea mining. ANR. https://doi.org/10.67599/anr-21-bire-0003. Accessed December 25, 2026"
+     "label": "DEEP REST: Conservation & restoration of deep-sea ecosystems in the context of deep-sea mining. ANR. https://doi.org/10.67599/anr-21-bire-0003. Accessed December 26, 2026"
     }
    ]
   },
@@ -3656,13 +3656,13 @@
      "marker": 1,
      "href": "https://en.wikipedia.org/wiki/Deep_sea_mining",
      "domain": "en.wikipedia.org",
-     "label": "Deep sea mining. Wikipedia. https://en.wikipedia.org/wiki/Deep_sea_mining. Accessed December 25, 2026"
+     "label": "Deep sea mining. Wikipedia. https://en.wikipedia.org/wiki/Deep_sea_mining. Accessed December 26, 2026"
     },
     {
      "marker": 9,
      "href": "https://doi.org/10.67599/anr-21-bire-0003",
      "domain": "doi.org",
-     "label": "DEEP REST: Conservation & restoration of deep-sea ecosystems in the context of deep-sea mining. ANR. https://doi.org/10.67599/anr-21-bire-0003. Accessed December 25, 2026"
+     "label": "DEEP REST: Conservation & restoration of deep-sea ecosystems in the context of deep-sea mining. ANR. https://doi.org/10.67599/anr-21-bire-0003. Accessed December 26, 2026"
     }
    ]
   },
@@ -3678,7 +3678,7 @@
      "marker": 2,
      "href": "https://en.wikipedia.org/wiki/International_Seabed_Authority",
      "domain": "en.wikipedia.org",
-     "label": "International Seabed Authority. Wikipedia. https://en.wikipedia.org/wiki/International_Seabed_Authority. Accessed December 25, 2026"
+     "label": "International Seabed Authority. Wikipedia. https://en.wikipedia.org/wiki/International_Seabed_Authority. Accessed December 26, 2026"
     }
    ]
   },
@@ -3694,7 +3694,7 @@
      "marker": 2,
      "href": "https://en.wikipedia.org/wiki/International_Seabed_Authority",
      "domain": "en.wikipedia.org",
-     "label": "International Seabed Authority. Wikipedia. https://en.wikipedia.org/wiki/International_Seabed_Authority. Accessed December 25, 2026"
+     "label": "International Seabed Authority. Wikipedia. https://en.wikipedia.org/wiki/International_Seabed_Authority. Accessed December 26, 2026"
     }
    ]
   },
@@ -3710,7 +3710,7 @@
      "marker": 8,
      "href": "https://doi.org/10.66709/news-324837",
      "domain": "doi.org",
-     "label": "UN regulator delays deep-sea mining rules, but extends criticized exploration contract. https://doi.org/10.66709/news-324837. Accessed December 25, 2026"
+     "label": "UN regulator delays deep-sea mining rules, but extends criticized exploration contract. https://doi.org/10.66709/news-324837. Accessed December 26, 2026"
     }
    ]
   },
@@ -3726,7 +3726,7 @@
      "marker": 8,
      "href": "https://doi.org/10.66709/news-324837",
      "domain": "doi.org",
-     "label": "UN regulator delays deep-sea mining rules, but extends criticized exploration contract. https://doi.org/10.66709/news-324837. Accessed December 25, 2026"
+     "label": "UN regulator delays deep-sea mining rules, but extends criticized exploration contract. https://doi.org/10.66709/news-324837. Accessed December 26, 2026"
     }
    ]
   },
@@ -3742,7 +3742,7 @@
      "marker": 2,
      "href": "https://en.wikipedia.org/wiki/International_Seabed_Authority",
      "domain": "en.wikipedia.org",
-     "label": "International Seabed Authority. Wikipedia. https://en.wikipedia.org/wiki/International_Seabed_Authority. Accessed December 25, 2026"
+     "label": "International Seabed Authority. Wikipedia. https://en.wikipedia.org/wiki/International_Seabed_Authority. Accessed December 26, 2026"
     }
    ]
   },
@@ -3758,7 +3758,7 @@
      "marker": 4,
      "href": "https://en.wikipedia.org/wiki/Nautilus_Minerals",
      "domain": "en.wikipedia.org",
-     "label": "Nautilus Minerals. Wikipedia. https://en.wikipedia.org/wiki/Nautilus_Minerals. Accessed December 25, 2026"
+     "label": "Nautilus Minerals. Wikipedia. https://en.wikipedia.org/wiki/Nautilus_Minerals. Accessed December 26, 2026"
     }
    ]
   },
@@ -3774,7 +3774,7 @@
      "marker": 4,
      "href": "https://en.wikipedia.org/wiki/Nautilus_Minerals",
      "domain": "en.wikipedia.org",
-     "label": "Nautilus Minerals. Wikipedia. https://en.wikipedia.org/wiki/Nautilus_Minerals. Accessed December 25, 2026"
+     "label": "Nautilus Minerals. Wikipedia. https://en.wikipedia.org/wiki/Nautilus_Minerals. Accessed December 26, 2026"
     }
    ]
   },
@@ -3790,7 +3790,7 @@
      "marker": 6,
      "href": "https://en.wikipedia.org/wiki/Remotely_operated_underwater_vehicle",
      "domain": "en.wikipedia.org",
-     "label": "Remotely operated underwater vehicle. Wikipedia. https://en.wikipedia.org/wiki/Remotely_operated_underwater_vehicle. Accessed December 25, 2026"
+     "label": "Remotely operated underwater vehicle. Wikipedia. https://en.wikipedia.org/wiki/Remotely_operated_underwater_vehicle. Accessed December 26, 2026"
     }
    ]
   },
@@ -3806,7 +3806,7 @@
      "marker": 10,
      "href": "https://doi.org/10.66709/news-290371",
      "domain": "doi.org",
-     "label": "India advances deep-sea mining technology in the Andaman Sea. https://doi.org/10.66709/news-290371. Accessed December 25, 2026"
+     "label": "India advances deep-sea mining technology in the Andaman Sea. https://doi.org/10.66709/news-290371. Accessed December 26, 2026"
     }
    ]
   },
@@ -3822,7 +3822,7 @@
      "marker": 7,
      "href": "https://en.wikipedia.org/wiki/Greenpeace",
      "domain": "en.wikipedia.org",
-     "label": "Greenpeace. Wikipedia. https://en.wikipedia.org/wiki/Greenpeace. Accessed December 25, 2026"
+     "label": "Greenpeace. Wikipedia. https://en.wikipedia.org/wiki/Greenpeace. Accessed December 26, 2026"
     }
    ]
   },
@@ -3839,13 +3839,13 @@
      "marker": 1,
      "href": "https://en.wikipedia.org/wiki/Deep_sea_mining",
      "domain": "en.wikipedia.org",
-     "label": "Deep sea mining. Wikipedia. https://en.wikipedia.org/wiki/Deep_sea_mining. Accessed December 25, 2026"
+     "label": "Deep sea mining. Wikipedia. https://en.wikipedia.org/wiki/Deep_sea_mining. Accessed December 26, 2026"
     },
     {
      "marker": 9,
      "href": "https://doi.org/10.67599/anr-21-bire-0003",
      "domain": "doi.org",
-     "label": "DEEP REST: Conservation & restoration of deep-sea ecosystems in the context of deep-sea mining. ANR. https://doi.org/10.67599/anr-21-bire-0003. Accessed December 25, 2026"
+     "label": "DEEP REST: Conservation & restoration of deep-sea ecosystems in the context of deep-sea mining. ANR. https://doi.org/10.67599/anr-21-bire-0003. Accessed December 26, 2026"
     }
    ]
   },
@@ -3862,13 +3862,13 @@
      "marker": 2,
      "href": "https://en.wikipedia.org/wiki/International_Seabed_Authority",
      "domain": "en.wikipedia.org",
-     "label": "International Seabed Authority. Wikipedia. https://en.wikipedia.org/wiki/International_Seabed_Authority. Accessed December 25, 2026"
+     "label": "International Seabed Authority. Wikipedia. https://en.wikipedia.org/wiki/International_Seabed_Authority. Accessed December 26, 2026"
     },
     {
      "marker": 8,
      "href": "https://doi.org/10.66709/news-324837",
      "domain": "doi.org",
-     "label": "UN regulator delays deep-sea mining rules, but extends criticized exploration contract. https://doi.org/10.66709/news-324837. Accessed December 25, 2026"
+     "label": "UN regulator delays deep-sea mining rules, but extends criticized exploration contract. https://doi.org/10.66709/news-324837. Accessed December 26, 2026"
     }
    ]
   },
@@ -3885,13 +3885,13 @@
      "marker": 1,
      "href": "https://en.wikipedia.org/wiki/Deep_sea_mining",
      "domain": "en.wikipedia.org",
-     "label": "Deep sea mining. Wikipedia. https://en.wikipedia.org/wiki/Deep_sea_mining. Accessed December 25, 2026"
+     "label": "Deep sea mining. Wikipedia. https://en.wikipedia.org/wiki/Deep_sea_mining. Accessed December 26, 2026"
     },
     {
      "marker": 9,
      "href": "https://doi.org/10.67599/anr-21-bire-0003",
      "domain": "doi.org",
-     "label": "DEEP REST: Conservation & restoration of deep-sea ecosystems in the context of deep-sea mining. ANR. https://doi.org/10.67599/anr-21-bire-0003. Accessed December 25, 2026"
+     "label": "DEEP REST: Conservation & restoration of deep-sea ecosystems in the context of deep-sea mining. ANR. https://doi.org/10.67599/anr-21-bire-0003. Accessed December 26, 2026"
     }
    ]
   },
@@ -3909,19 +3909,19 @@
      "marker": 1,
      "href": "https://en.wikipedia.org/wiki/Deep_sea_mining",
      "domain": "en.wikipedia.org",
-     "label": "Deep sea mining. Wikipedia. https://en.wikipedia.org/wiki/Deep_sea_mining. Accessed December 25, 2026"
+     "label": "Deep sea mining. Wikipedia. https://en.wikipedia.org/wiki/Deep_sea_mining. Accessed December 26, 2026"
     },
     {
      "marker": 3,
      "href": "https://en.wikipedia.org/wiki/Seabed_mining",
      "domain": "en.wikipedia.org",
-     "label": "Seabed mining. Wikipedia. https://en.wikipedia.org/wiki/Seabed_mining. Accessed December 25, 2026"
+     "label": "Seabed mining. Wikipedia. https://en.wikipedia.org/wiki/Seabed_mining. Accessed December 26, 2026"
     },
     {
      "marker": 11,
      "href": "https://doi.org/10.1016/j.aquatox.2017.10.004",
      "domain": "doi.org",
-     "label": "Physiological impacts of acute Cu exposure on deep-sea vent mussel Bathymodiolus azoricus under a deep-sea mining activity scenario. https://doi.org/10.1016/j.aquatox.2017.10.004. Accessed December 25, 2026"
+     "label": "Physiological impacts of acute Cu exposure on deep-sea vent mussel Bathymodiolus azoricus under a deep-sea mining activity scenario. https://doi.org/10.1016/j.aquatox.2017.10.004. Accessed December 26, 2026"
     }
    ]
   },
@@ -3938,13 +3938,13 @@
      "marker": 12,
      "href": "https://doi.org/10.2307/j.ctv1zm2v35.5",
      "domain": "doi.org",
-     "label": "The Non-Vent Deep Sea. https://doi.org/10.2307/j.ctv1zm2v35.5. Accessed December 25, 2026"
+     "label": "The Non-Vent Deep Sea. https://doi.org/10.2307/j.ctv1zm2v35.5. Accessed December 26, 2026"
     },
     {
      "marker": 13,
      "href": "https://doi.org/10.1515/9780691239477-003",
      "domain": "doi.org",
-     "label": "The Non-Vent Deep Sea. https://doi.org/10.1515/9780691239477-003. Accessed December 25, 2026"
+     "label": "The Non-Vent Deep Sea. https://doi.org/10.1515/9780691239477-003. Accessed December 26, 2026"
     }
    ]
   },
@@ -3961,13 +3961,13 @@
      "marker": 1,
      "href": "https://en.wikipedia.org/wiki/Deep_sea_mining",
      "domain": "en.wikipedia.org",
-     "label": "Deep sea mining. Wikipedia. https://en.wikipedia.org/wiki/Deep_sea_mining. Accessed December 25, 2026"
+     "label": "Deep sea mining. Wikipedia. https://en.wikipedia.org/wiki/Deep_sea_mining. Accessed December 26, 2026"
     },
     {
      "marker": 9,
      "href": "https://doi.org/10.67599/anr-21-bire-0003",
      "domain": "doi.org",
-     "label": "DEEP REST: Conservation & restoration of deep-sea ecosystems in the context of deep-sea mining. ANR. https://doi.org/10.67599/anr-21-bire-0003. Accessed December 25, 2026"
+     "label": "DEEP REST: Conservation & restoration of deep-sea ecosystems in the context of deep-sea mining. ANR. https://doi.org/10.67599/anr-21-bire-0003. Accessed December 26, 2026"
     }
    ]
   },
@@ -3984,13 +3984,13 @@
      "marker": 2,
      "href": "https://en.wikipedia.org/wiki/International_Seabed_Authority",
      "domain": "en.wikipedia.org",
-     "label": "International Seabed Authority. Wikipedia. https://en.wikipedia.org/wiki/International_Seabed_Authority. Accessed December 25, 2026"
+     "label": "International Seabed Authority. Wikipedia. https://en.wikipedia.org/wiki/International_Seabed_Authority. Accessed December 26, 2026"
     },
     {
      "marker": 8,
      "href": "https://doi.org/10.66709/news-324837",
      "domain": "doi.org",
-     "label": "UN regulator delays deep-sea mining rules, but extends criticized exploration contract. https://doi.org/10.66709/news-324837. Accessed December 25, 2026"
+     "label": "UN regulator delays deep-sea mining rules, but extends criticized exploration contract. https://doi.org/10.66709/news-324837. Accessed December 26, 2026"
     }
    ]
   },
@@ -4007,13 +4007,13 @@
      "marker": 1,
      "href": "https://en.wikipedia.org/wiki/Deep_sea_mining",
      "domain": "en.wikipedia.org",
-     "label": "Deep sea mining. Wikipedia. https://en.wikipedia.org/wiki/Deep_sea_mining. Accessed December 25, 2026"
+     "label": "Deep sea mining. Wikipedia. https://en.wikipedia.org/wiki/Deep_sea_mining. Accessed December 26, 2026"
     },
     {
      "marker": 3,
      "href": "https://en.wikipedia.org/wiki/Seabed_mining",
      "domain": "en.wikipedia.org",
-     "label": "Seabed mining. Wikipedia. https://en.wikipedia.org/wiki/Seabed_mining. Accessed December 25, 2026"
+     "label": "Seabed mining. Wikipedia. https://en.wikipedia.org/wiki/Seabed_mining. Accessed December 26, 2026"
     }
    ]
   },
@@ -4030,13 +4030,13 @@
      "marker": 2,
      "href": "https://en.wikipedia.org/wiki/International_Seabed_Authority",
      "domain": "en.wikipedia.org",
-     "label": "International Seabed Authority. Wikipedia. https://en.wikipedia.org/wiki/International_Seabed_Authority. Accessed December 25, 2026"
+     "label": "International Seabed Authority. Wikipedia. https://en.wikipedia.org/wiki/International_Seabed_Authority. Accessed December 26, 2026"
     },
     {
      "marker": 8,
      "href": "https://doi.org/10.66709/news-324837",
      "domain": "doi.org",
-     "label": "UN regulator delays deep-sea mining rules, but extends criticized exploration contract. https://doi.org/10.66709/news-324837. Accessed December 25, 2026"
+     "label": "UN regulator delays deep-sea mining rules, but extends criticized exploration contract. https://doi.org/10.66709/news-324837. Accessed December 26, 2026"
     }
    ]
   },
@@ -4052,7 +4052,7 @@
      "marker": 2,
      "href": "https://en.wikipedia.org/wiki/International_Seabed_Authority",
      "domain": "en.wikipedia.org",
-     "label": "International Seabed Authority. Wikipedia. https://en.wikipedia.org/wiki/International_Seabed_Authority. Accessed December 25, 2026"
+     "label": "International Seabed Authority. Wikipedia. https://en.wikipedia.org/wiki/International_Seabed_Authority. Accessed December 26, 2026"
     }
    ]
   },
@@ -4069,13 +4069,13 @@
      "marker": 8,
      "href": "https://doi.org/10.66709/news-324837",
      "domain": "doi.org",
-     "label": "UN regulator delays deep-sea mining rules, but extends criticized exploration contract. https://doi.org/10.66709/news-324837. Accessed December 25, 2026"
+     "label": "UN regulator delays deep-sea mining rules, but extends criticized exploration contract. https://doi.org/10.66709/news-324837. Accessed December 26, 2026"
     },
     {
      "marker": 9,
      "href": "https://doi.org/10.67599/anr-21-bire-0003",
      "domain": "doi.org",
-     "label": "DEEP REST: Conservation & restoration of deep-sea ecosystems in the context of deep-sea mining. ANR. https://doi.org/10.67599/anr-21-bire-0003. Accessed December 25, 2026"
+     "label": "DEEP REST: Conservation & restoration of deep-sea ecosystems in the context of deep-sea mining. ANR. https://doi.org/10.67599/anr-21-bire-0003. Accessed December 26, 2026"
     }
    ]
   },
@@ -4093,19 +4093,19 @@
      "marker": 1,
      "href": "https://en.wikipedia.org/wiki/Deep_sea_mining",
      "domain": "en.wikipedia.org",
-     "label": "Deep sea mining. Wikipedia. https://en.wikipedia.org/wiki/Deep_sea_mining. Accessed December 25, 2026"
+     "label": "Deep sea mining. Wikipedia. https://en.wikipedia.org/wiki/Deep_sea_mining. Accessed December 26, 2026"
     },
     {
      "marker": 2,
      "href": "https://en.wikipedia.org/wiki/International_Seabed_Authority",
      "domain": "en.wikipedia.org",
-     "label": "International Seabed Authority. Wikipedia. https://en.wikipedia.org/wiki/International_Seabed_Authority. Accessed December 25, 2026"
+     "label": "International Seabed Authority. Wikipedia. https://en.wikipedia.org/wiki/International_Seabed_Authority. Accessed December 26, 2026"
     },
     {
      "marker": 3,
      "href": "https://en.wikipedia.org/wiki/Seabed_mining",
      "domain": "en.wikipedia.org",
-     "label": "Seabed mining. Wikipedia. https://en.wikipedia.org/wiki/Seabed_mining. Accessed December 25, 2026"
+     "label": "Seabed mining. Wikipedia. https://en.wikipedia.org/wiki/Seabed_mining. Accessed December 26, 2026"
     }
    ]
   },
@@ -4122,13 +4122,13 @@
      "marker": 4,
      "href": "https://en.wikipedia.org/wiki/Nautilus_Minerals",
      "domain": "en.wikipedia.org",
-     "label": "Nautilus Minerals. Wikipedia. https://en.wikipedia.org/wiki/Nautilus_Minerals. Accessed December 25, 2026"
+     "label": "Nautilus Minerals. Wikipedia. https://en.wikipedia.org/wiki/Nautilus_Minerals. Accessed December 26, 2026"
     },
     {
      "marker": 5,
      "href": "https://en.wikipedia.org/wiki/Manganese_nodule",
      "domain": "en.wikipedia.org",
-     "label": "Manganese nodule. Wikipedia. https://en.wikipedia.org/wiki/Manganese_nodule. Accessed December 25, 2026"
+     "label": "Manganese nodule. Wikipedia. https://en.wikipedia.org/wiki/Manganese_nodule. Accessed December 26, 2026"
     }
    ]
   },
@@ -4145,13 +4145,13 @@
      "marker": 9,
      "href": "https://doi.org/10.67599/anr-21-bire-0003",
      "domain": "doi.org",
-     "label": "DEEP REST: Conservation & restoration of deep-sea ecosystems in the context of deep-sea mining. ANR. https://doi.org/10.67599/anr-21-bire-0003. Accessed December 25, 2026"
+     "label": "DEEP REST: Conservation & restoration of deep-sea ecosystems in the context of deep-sea mining. ANR. https://doi.org/10.67599/anr-21-bire-0003. Accessed December 26, 2026"
     },
     {
      "marker": 11,
      "href": "https://doi.org/10.1016/j.aquatox.2017.10.004",
      "domain": "doi.org",
-     "label": "Physiological impacts of acute Cu exposure on deep-sea vent mussel Bathymodiolus azoricus under a deep-sea mining activity scenario. https://doi.org/10.1016/j.aquatox.2017.10.004. Accessed December 25, 2026"
+     "label": "Physiological impacts of acute Cu exposure on deep-sea vent mussel Bathymodiolus azoricus under a deep-sea mining activity scenario. https://doi.org/10.1016/j.aquatox.2017.10.004. Accessed December 26, 2026"
     }
    ]
   }

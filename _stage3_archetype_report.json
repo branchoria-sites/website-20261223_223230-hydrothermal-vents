@@ -1,56 +1,19 @@
 {
-  "pages": [
-    {
-      "archetype": "consumer_research",
-      "item_count": 6,
-      "page_role": "overview",
-      "source": "front_matter",
-      "title": "How Deep Sea Vents Turn Chemicals Into Sunless Ecosystems"
-    },
-    {
-      "archetype": "consumer_research",
-      "item_count": 5,
-      "page_role": "overview",
-      "source": "front_matter",
-      "title": "Why Vent Species Differ Across Oceans and Recolonise New Fields"
-    },
-    {
-      "archetype": "consumer_research",
-      "item_count": 3,
-      "page_role": "overview",
-      "source": "front_matter",
-      "title": "How Tubeworms, Clams and Yeti Crabs Live on Chemical Energy"
-    },
-    {
-      "archetype": "consumer_research",
-      "item_count": 6,
-      "page_role": "overview",
-      "source": "front_matter",
-      "title": "Why Black and White Smokers Build Such Different Chimneys"
-    },
-    {
-      "archetype": "consumer_research",
-      "item_count": 6,
-      "page_role": "overview",
-      "source": "front_matter",
-      "title": "Can Deep Sea Mining Be Regulated Without Losing Vent Ecosystems?"
-    }
-  ],
-  "role_counts": {
-    "overview": 5
-  },
+  "pages": [],
+  "role_counts": {},
   "schema_version": 1,
   "site": {
-    "archetype": "consumer_research",
+    "archetype": "generic",
     "brief_chars": 1162,
-    "confidence": "medium",
+    "confidence": "low",
     "scores": {
-      "consumer_research": 3.0,
+      "consumer_research": 1.8,
       "decision": 0.0,
       "educational": 1.5,
       "historical": 0.7
     },
-    "source": "brief",
+    "site_plan_found": false,
+    "source": "default",
     "workflow_config_found": true
   }
 }
